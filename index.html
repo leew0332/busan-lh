@@ -29,6 +29,18 @@ h3 .cnt{color:var(--sub);font-weight:400;font-size:13px}
 .tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
 .tag{background:#f3f4f6;color:#374151;border-radius:6px;padding:1px 8px;font-size:13px;font-weight:600}
 .tag.warn{background:#fef3c7;color:#92400e}
+.tag.rooms{background:#111827;color:#fff}
+.tag.yes{background:#dcfce7;color:#166534}
+.feat{margin:6px 0 0;font-size:14px;color:#374151}
+.feat .yes{color:#166534} .feat .unk{color:#9ca3af}
+details.ev{font-size:13px;color:var(--sub);margin-top:2px}
+details.ev summary{cursor:pointer;color:var(--blue)}
+details.ev ul{margin:4px 0 0;padding-left:18px}
+.card.m.off{display:none}
+.kpin.off{display:none}
+.sorts .flt{border-style:dashed}
+.sorts .flt.on{background:#111827;color:#fff;border-color:#111827;border-style:solid}
+.fcount{color:var(--sub);font-size:13px;margin:4px 2px 0}
 .tag.dup{background:#e0e7ff;color:#3730a3}
 .line{margin:10px 0 0;color:#374151;font-size:14px}
 .hl{margin:4px 0 0;color:var(--sub);font-size:14px}
@@ -107,11 +119,12 @@ h2{font-size:18px}
 .rv{height:220px}
 .kdest .t{display:none} .kdest{padding:2px 5px}
 .asof{font-size:12px}
+.sorts .flt{order:-1}
 }
 </style></head>
 <body>
 <header class="topbar"><div class="topbar-in"><span class="brand">부산 LH 전세임대 매물</span><span class="asof">2026-12-13 기준 · LH 전세임대포털</span>
-<nav class="sorts" aria-label="정렬"><button type="button" data-k="dep" class="on">보증금 낮은 순</button><button type="button" data-k="wide">넓은 순</button><button type="button" data-k="ktx">부산역 가까운 순</button><button type="button" data-k="sj">송정 가까운 순</button></nav></div></header>
+<nav class="sorts" aria-label="정렬"><button type="button" data-k="dep" class="on">보증금 낮은 순</button><button type="button" data-k="wide">넓은 순</button><button type="button" data-k="ktx">부산역 가까운 순</button><button type="button" data-k="sj">송정 가까운 순</button><button type="button" class="flt" id="f-rooms" aria-pressed="false">방 2개 이상만</button></nav></div></header>
 <div class="wrap" id="top">
 <div class="notice">
 <p>⚠️ 매물은 매일 바뀌니 연락 전에 LH에서 아직 있는지 확인하세요.</p>
@@ -123,11 +136,12 @@ h2{font-size:18px}
 <p id="kmap-fail" class="kmap-fail" hidden>지도를 불러오지 못했어요. 아래 매물 카드의 '길찾기'·'로드뷰' 링크는 그대로 쓸 수 있어요.</p>
 <p class="kmap-legend">● 검은 원 = 매물 번호 · <span class="r">🚄 부산역(KTX)</span> · <span class="b">🏖 송정해수욕장</span> · <a href="https://map.kakao.com/link/map/부산역,35.1151,129.0415" target="_blank" rel="noopener">카카오맵에서 크게 보기 ›</a></p>
 </section>
+<p class="fcount" id="fcount" hidden></p>
 <div id="list">
-<section class="card m" id="m1" data-n="1" data-dep="400000" data-supply="99.26" data-ktx="41" data-sj="59">
+<section class="card m" id="m1" data-n="1" data-dep="400000" data-supply="99.26" data-ktx="41" data-sj="59" data-rooms="1">
   <div class="m-h"><span class="rank">1</span><div><h2>전세 4,000만 · 월세 없음</h2>
-  <div class="tags"><span class="tag">공급 30.0평 · 전용 5.4평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
-  <p class="line">단독 · 부산광역시 동래구 온천동 1414-10 · 4층 / 전체 6층 · 2011년 사용승인 · 관리비 9.5만원 · 방 1·욕실 1</p><p class="hl">“중층, 18m², 관리비 9.5만”</p>
+  <div class="tags"><span class="tag rooms">방 1 · 욕실 1</span><span class="tag">공급 30.0평 · 전용 5.4평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
+  <p class="line">단독 · 부산광역시 동래구 온천동 1414-10 · 4층 / 전체 6층 · 2011년 사용승인 · 관리비 9.5만원</p><p class="feat"><b>방 1개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><p class="hl">“중층, 18m², 관리비 9.5만”</p>
   <div class="m-body"><div class="m-left">
   <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
   <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 1번 · 약 41분</b> <span class="sub">(도보 15분 · 미남역(3호선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.203016,129.068563/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 2번 · 약 59분</b> <span class="sub">(도보 20분 · 미남역(3호선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.203016,129.068563/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
@@ -153,10 +167,10 @@ h2{font-size:18px}
   <div class="rv" data-lat="35.2030157145" data-lng="129.068563157" data-link="https://map.kakao.com/link/roadview/35.203016,129.068563"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m2" data-n="2" data-dep="700010" data-supply="66.92" data-ktx="73" data-sj="53">
+</section><section class="card m" id="m2" data-n="2" data-dep="700010" data-supply="66.92" data-ktx="73" data-sj="53" data-rooms="3">
   <div class="m-h"><span class="rank">2</span><div><h2>월세 보증금 7,000만 · 월세 10만</h2>
-  <div class="tags"><span class="tag">공급 20.2평 · 전용 17.7평</span></div></div></div>
-  <p class="line">다가구 · 부산 기장군 기장읍 서부리 409-1 · 5층 / 전체 5층 · 2012년 사용승인 · 관리비 3만원 · 방 3·욕실 1</p><p class="hl">“아침조은빌 5층 엘리베이터 없음”</p>
+  <div class="tags"><span class="tag rooms">방 3 · 욕실 1</span><span class="tag">공급 20.2평 · 전용 17.7평</span></div></div></div>
+  <p class="line">다가구 · 부산 기장군 기장읍 서부리 409-1 · 5층 / 전체 5층 · 2012년 사용승인 · 관리비 3만원</p><p class="feat"><b>방 3개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><p class="hl">“아침조은빌 5층 엘리베이터 없음”</p>
   <div class="m-body"><div class="m-left">
   <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
   <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 2번 · 약 1시간 13분</b> <span class="sub">(도보 20분 · 이진아파트 정류장 버스 183, 36, 188, 187에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.249759,129.210577/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 없음 · 약 53분</b> <span class="sub">(도보 23분 · 기장도서관 정류장 버스 39에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.249759,129.210577/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
@@ -170,10 +184,10 @@ h2{font-size:18px}
   <div class="rv" data-lat="35.2497588188204" data-lng="129.210577362071" data-link="https://map.kakao.com/link/roadview/35.249759,129.210577"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m3" data-n="3" data-dep="700010" data-supply="59.51" data-ktx="40" data-sj="80">
+</section><section class="card m" id="m3" data-n="3" data-dep="700010" data-supply="59.51" data-ktx="40" data-sj="80" data-rooms="3">
   <div class="m-h"><span class="rank">3</span><div><h2>월세 보증금 7,000만 · 월세 10만</h2>
-  <div class="tags"><span class="tag">공급 18.0평 · 전용 18.0평</span></div></div></div>
-  <p class="line">다가구 · 부산 영도구 청학동 84-18 · 2층 / 전체 5층 · 2012년 사용승인 · 관리비 10만원 · 방 3·욕실 2</p><p class="hl">“전,월세임대”</p>
+  <div class="tags"><span class="tag rooms">방 3 · 욕실 2</span><span class="tag">공급 18.0평 · 전용 18.0평</span></div></div></div>
+  <p class="line">다가구 · 부산 영도구 청학동 84-18 · 2층 / 전체 5층 · 2012년 사용승인 · 관리비 10만원</p><p class="feat"><b>방 3개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><p class="hl">“전,월세임대”</p>
   <div class="m-body"><div class="m-left">
   <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
   <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 없음 · 약 40분</b> <span class="sub">(도보 12분 · 나상가 정류장 버스 88-1A에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.086415,129.063342/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 1번 · 약 1시간 20분</b> <span class="sub">(도보 21분 · 일신마리나아파트 정류장 버스 9에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.086415,129.063342/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
@@ -187,10 +201,10 @@ h2{font-size:18px}
   <div class="rv" data-lat="35.0864154656487" data-lng="129.063342030123" data-link="https://map.kakao.com/link/roadview/35.086415,129.063342"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m4" data-n="4" data-dep="770000" data-supply="74.0" data-ktx="38" data-sj="117">
+</section><section class="card m" id="m4" data-n="4" data-dep="770000" data-supply="74.0" data-ktx="38" data-sj="117" data-rooms="3">
   <div class="m-h"><span class="rank">4</span><div><h2>전세 7,700만 · 월세 없음</h2>
-  <div class="tags"><span class="tag">공급 22.4평 · 전용 21.4평</span><span class="tag dup">같은 주소·같은 가격 매물이 하나 더 있어요(5번)</span></div></div></div>
-  <p class="line">아파트 · 부산 사하구 괴정동 1073-3 · 2층 / 전체 2층 · 2010년 사용승인 · 관리비 없음 · 방 3·욕실 1</p><p class="hl">“lh 가능한 전세”</p>
+  <div class="tags"><span class="tag rooms">방 3 · 욕실 1</span><span class="tag">공급 22.4평 · 전용 21.4평</span><span class="tag dup">같은 주소·같은 가격 매물이 하나 더 있어요(5번)</span></div></div></div>
+  <p class="line">아파트 · 부산 사하구 괴정동 1073-3 · 2층 / 전체 2층 · 2010년 사용승인 · 관리비 없음</p><p class="feat"><b>방 3개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><p class="hl">“lh 가능한 전세”</p>
   <div class="m-body"><div class="m-left">
   <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
   <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 없음 · 약 38분</b> <span class="sub">(도보 20분 · 사하역(1호선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.105542,128.984660/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 없음 · 약 1시간 57분</b> <span class="sub">(도보 23분 · 사하역 정류장 버스 1001에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.105542,128.984660/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
@@ -204,10 +218,10 @@ h2{font-size:18px}
   <div class="rv" data-lat="35.1055418282542" data-lng="128.984659729801" data-link="https://map.kakao.com/link/roadview/35.105542,128.984660"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m5" data-n="5" data-dep="770000" data-supply="70.65" data-ktx="38" data-sj="117">
+</section><section class="card m" id="m5" data-n="5" data-dep="770000" data-supply="70.65" data-ktx="38" data-sj="117" data-rooms="3">
   <div class="m-h"><span class="rank">5</span><div><h2>전세 7,700만 · 월세 없음</h2>
-  <div class="tags"><span class="tag">공급 21.4평 · 전용 21.4평</span><span class="tag dup">같은 주소·같은 가격 매물이 하나 더 있어요(4번)</span></div></div></div>
-  <p class="line">단독 · 부산 사하구 괴정동 1073-3 · 2층 / 전체 2층 · 2010년 사용승인 · 관리비 없음 · 방 3·욕실 1</p><p class="hl">“lh 가능한 전세”</p>
+  <div class="tags"><span class="tag rooms">방 3 · 욕실 1</span><span class="tag">공급 21.4평 · 전용 21.4평</span><span class="tag dup">같은 주소·같은 가격 매물이 하나 더 있어요(4번)</span></div></div></div>
+  <p class="line">단독 · 부산 사하구 괴정동 1073-3 · 2층 / 전체 2층 · 2010년 사용승인 · 관리비 없음</p><p class="feat"><b>방 3개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><p class="hl">“lh 가능한 전세”</p>
   <div class="m-body"><div class="m-left">
   <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
   <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 없음 · 약 38분</b> <span class="sub">(도보 20분 · 사하역(1호선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.105542,128.984660/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 없음 · 약 1시간 57분</b> <span class="sub">(도보 23분 · 사하역 정류장 버스 1001에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.105542,128.984660/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
@@ -221,10 +235,10 @@ h2{font-size:18px}
   <div class="rv" data-lat="35.1055418282542" data-lng="128.984659729801" data-link="https://map.kakao.com/link/roadview/35.105542,128.984660"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m6" data-n="6" data-dep="800000" data-supply="62.7" data-ktx="87" data-sj="67">
+</section><section class="card m" id="m6" data-n="6" data-dep="800000" data-supply="62.7" data-ktx="87" data-sj="67" data-rooms="2">
   <div class="m-h"><span class="rank">6</span><div><h2>전세 8,000만 · 월세 없음</h2>
-  <div class="tags"><span class="tag">공급 19.0평 · 전용 15.0평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
-  <p class="line">단독 · 부산 기장군 정관읍 모전리 743-1 · 2층 / 전체 3층 · 2011년 사용승인 · 관리비 3만원 · 방 2·욕실 1</p><p class="hl">“모전리 귀한 전세가능 매물”</p>
+  <div class="tags"><span class="tag rooms">방 2 · 욕실 1</span><span class="tag">공급 19.0평 · 전용 15.0평</span><span class="tag yes">베란다 있음</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
+  <p class="line">단독 · 부산 기장군 정관읍 모전리 743-1 · 2층 / 전체 3층 · 2011년 사용승인 · 관리비 3만원</p><p class="feat"><b>방 2개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <b class="yes" title="설명: …물건입니다. 방2개 화장실 1개 베란다가 넓게 조성되어 있어요.…">있음(설명에 적힘)</b> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><details class="ev"><summary>근거 보기</summary><ul><li>베란다 — 설명: …물건입니다. 방2개 화장실 1개 베란다가 넓게 조성되어 있어요.…</li></ul></details><p class="hl">“모전리 귀한 전세가능 매물”</p>
   <div class="m-body"><div class="m-left">
   <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
   <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 1번 · 약 1시간 27분</b> <span class="sub">(도보 14분 · 현진에버빌후문사거리 정류장 버스 3008에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.336246,129.168362/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 2번 · 약 1시간 7분</b> <span class="sub">(도보 17분 · 현진에버빌후문사거리 정류장 버스 3008에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.336246,129.168362/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
@@ -238,10 +252,10 @@ h2{font-size:18px}
   <div class="rv" data-lat="35.3362460142785" data-lng="129.168361655022" data-link="https://map.kakao.com/link/roadview/35.336246,129.168362"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m7" data-n="7" data-dep="800010" data-supply="105.86" data-ktx="85" data-sj="57">
+</section><section class="card m" id="m7" data-n="7" data-dep="800010" data-supply="105.86" data-ktx="85" data-sj="57" data-rooms="2">
   <div class="m-h"><span class="rank">7</span><div><h2>월세 보증금 8,000만 · 월세 10만</h2>
-  <div class="tags"><span class="tag">공급 32.0평 · 전용 18.2평</span></div></div></div>
-  <p class="line">다가구 · 부산광역시 기장군 정관읍 방곡리 390-7 · 3층 / 전체 4층 · 2017년 사용승인 · 관리비 없음 · 방 2·욕실 1</p><p class="hl">“3층, 60m², 관리비 없음”</p>
+  <div class="tags"><span class="tag rooms">방 2 · 욕실 1</span><span class="tag">공급 32.0평 · 전용 18.2평</span></div></div></div>
+  <p class="line">다가구 · 부산광역시 기장군 정관읍 방곡리 390-7 · 3층 / 전체 4층 · 2017년 사용승인 · 관리비 없음</p><p class="feat"><b>방 2개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><p class="hl">“3층, 60m², 관리비 없음”</p>
   <div class="m-body"><div class="m-left">
   <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
   <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 1번 · 약 1시간 25분</b> <span class="sub">(도보 22분 · LH4단지 정류장 버스 106에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.326157,129.190211/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 2번 · 약 57분</b> <span class="sub">(도보 21분 · 옛터어린이공원입구 정류장 버스 3008에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.326157,129.190211/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
@@ -284,10 +298,10 @@ h2{font-size:18px}
   <div class="rv" data-lat="35.326156858" data-lng="129.1902114866" data-link="https://map.kakao.com/link/roadview/35.326157,129.190211"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m8" data-n="8" data-dep="800010" data-supply="57.59" data-ktx="43" data-sj="54">
+</section><section class="card m" id="m8" data-n="8" data-dep="800010" data-supply="57.59" data-ktx="43" data-sj="54" data-rooms="2">
   <div class="m-h"><span class="rank">8</span><div><h2>월세 보증금 8,000만 · 월세 10만</h2>
-  <div class="tags"><span class="tag">공급 17.4평 · 전용 13.1평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
-  <p class="line">오피스텔 · 부산 동래구 온천동 1446-53 · 저층 / 전체 6층 · 2012년 사용승인 · 관리비 8만원 · 방 2·욕실 1</p><p class="hl">“미남역세권 조용한 o/t”</p>
+  <div class="tags"><span class="tag rooms">방 2 · 욕실 1</span><span class="tag">공급 17.4평 · 전용 13.1평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
+  <p class="line">오피스텔 · 부산 동래구 온천동 1446-53 · 저층 / 전체 6층 · 2012년 사용승인 · 관리비 8만원</p><p class="feat"><b>방 2개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><p class="hl">“미남역세권 조용한 o/t”</p>
   <div class="m-body"><div class="m-left">
   <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
   <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 없음 · 약 43분</b> <span class="sub">(도보 21분 · 동래역(1호선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.205068,129.070858/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 2번 · 약 54분</b> <span class="sub">(도보 25분 · 광혜병원.미남교차로 정류장 버스 44, 200, 307에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.205068,129.070858/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
@@ -301,10 +315,10 @@ h2{font-size:18px}
   <div class="rv" data-lat="35.2050678736833" data-lng="129.070857864285" data-link="https://map.kakao.com/link/roadview/35.205068,129.070858"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m9" data-n="9" data-dep="810010" data-supply="62.61" data-ktx="8" data-sj="85">
+</section><section class="card m" id="m9" data-n="9" data-dep="810010" data-supply="62.61" data-ktx="8" data-sj="85" data-rooms="1">
   <div class="m-h"><span class="rank">9</span><div><h2>월세 보증금 8,100만 · 월세 10만</h2>
-  <div class="tags"><span class="tag">공급 18.9평 · 전용 8.7평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
-  <p class="line">오피스텔 · 부산 동구 초량동 1226 · 고층 / 전체 16층 · 2020년 준공 · 관리비 12만원(전기료,수도 포함) · 방 1·욕실 1</p><p class="hl">“1.즉시입주가능 2.바다뷰 3.주차가능 4.깨끗하게관리된호실입니다.”</p>
+  <div class="tags"><span class="tag rooms">방 1 · 욕실 1</span><span class="tag">공급 18.9평 · 전용 8.7평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
+  <p class="line">오피스텔 · 부산 동구 초량동 1226 · 고층 / 전체 16층 · 2020년 준공 · 관리비 12만원(전기료,수도 포함)</p><p class="feat"><b>방 1개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><p class="hl">“1.즉시입주가능 2.바다뷰 3.주차가능 4.깨끗하게관리된호실입니다.”</p>
   <div class="m-body"><div class="m-left">
   <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
   <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 없음 · 약 8분</b> <span class="sub">(도보 6분 · 초량역3번출구 정류장 버스 87, 508에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.121213,129.041661/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 없음 · 약 1시간 25분</b> <span class="sub">(도보 15분 · 초량역.초량교차로 정류장 버스 1001에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.121213,129.041661/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
@@ -326,10 +340,10 @@ h2{font-size:18px}
   <div class="rv" data-lat="35.121213153349" data-lng="129.041661018536" data-link="https://map.kakao.com/link/roadview/35.121213,129.041661"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m10" data-n="10" data-dep="900000" data-supply="94.27" data-ktx="66" data-sj="66">
+</section><section class="card m" id="m10" data-n="10" data-dep="900000" data-supply="94.27" data-ktx="66" data-sj="66" data-rooms="2">
   <div class="m-h"><span class="rank">10</span><div><h2>전세 9,000만 · 월세 없음</h2>
-  <div class="tags"><span class="tag">공급 28.5평 · 전용 16.4평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
-  <p class="line">다세대 · 부산 해운대구 재송동 1158-58 · 4층 / 전체 4층 · 2018년 사용승인 · 관리비 10만원 · 방 2·욕실 1</p><p class="hl">“쓰리룸”</p>
+  <div class="tags"><span class="tag rooms">방 2 · 욕실 1</span><span class="tag">공급 28.5평 · 전용 16.4평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
+  <p class="line">다세대 · 부산 해운대구 재송동 1158-58 · 4층 / 전체 4층 · 2018년 사용승인 · 관리비 10만원</p><p class="feat"><b>방 2개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><p class="hl">“쓰리룸”</p>
   <div class="m-body"><div class="m-left">
   <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
   <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 1번 · 약 1시간 6분</b> <span class="sub">(도보 17분 · 재송그린아파트 정류장 버스 144에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.190281,129.131844/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 1번 · 약 1시간 6분</b> <span class="sub">(도보 18분 · 재송그린아파트 정류장 버스 115-1에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.190281,129.131844/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
@@ -343,10 +357,10 @@ h2{font-size:18px}
   <div class="rv" data-lat="35.1902814004467" data-lng="129.131843590065" data-link="https://map.kakao.com/link/roadview/35.190281,129.131844"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m11" data-n="11" data-dep="900000" data-supply="59.63" data-ktx="50" data-sj="86">
+</section><section class="card m" id="m11" data-n="11" data-dep="900000" data-supply="59.63" data-ktx="50" data-sj="86" data-rooms="1">
   <div class="m-h"><span class="rank">11</span><div><h2>전세 9,000만 · 월세 없음</h2>
-  <div class="tags"><span class="tag">공급 18.0평 · 전용 9.9평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
-  <p class="line">오피스텔 · 부산 사상구 모라동 1375-1 · 저층 / 전체 20층 · 2020년 사용승인 · 관리비 8만원 · 방 1·욕실 1</p><p class="hl">“원룸형 오피스텔 전세”</p>
+  <div class="tags"><span class="tag rooms">방 1 · 욕실 1</span><span class="tag">공급 18.0평 · 전용 9.9평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
+  <p class="line">오피스텔 · 부산 사상구 모라동 1375-1 · 저층 / 전체 20층 · 2020년 사용승인 · 관리비 8만원</p><p class="feat"><b>방 1개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><p class="hl">“원룸형 오피스텔 전세”</p>
   <div class="m-body"><div class="m-left">
   <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
   <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 1번 · 약 50분</b> <span class="sub">(도보 19분 · 모라역(2호선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.190528,128.984132/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 1번 · 약 1시간 26분</b> <span class="sub">(도보 22분 · 모라역(2호선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.190528,128.984132/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
@@ -362,10 +376,10 @@ h2{font-size:18px}
   <div class="rv" data-lat="35.1905282867507" data-lng="128.984131751761" data-link="https://map.kakao.com/link/roadview/35.190528,128.984132"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m12" data-n="12" data-dep="900010" data-supply="78.87" data-ktx="47" data-sj="97">
+</section><section class="card m" id="m12" data-n="12" data-dep="900010" data-supply="78.87" data-ktx="47" data-sj="97" data-rooms="3">
   <div class="m-h"><span class="rank">12</span><div><h2>반전세 보증금 9,000만 · 월세 10만</h2>
-  <div class="tags"><span class="tag">공급 23.9평 · 전용 19.2평</span></div></div></div>
-  <p class="line">다세대 · 부산 동래구 온천동 1116-26 · 저층 / 전체 5층 · 2012년 사용승인 · 관리비 7만원 · 방 3·욕실 2</p><p class="hl">“공기좋은 입지 빌라”</p>
+  <div class="tags"><span class="tag rooms">방 3 · 욕실 2</span><span class="tag">공급 23.9평 · 전용 19.2평</span></div></div></div>
+  <p class="line">다세대 · 부산 동래구 온천동 1116-26 · 저층 / 전체 5층 · 2012년 사용승인 · 관리비 7만원</p><p class="feat"><b>방 3개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><p class="hl">“공기좋은 입지 빌라”</p>
   <div class="m-body"><div class="m-left">
   <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
   <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 1번 · 약 47분</b> <span class="sub">(도보 11분 · 온천슈퍼 정류장 마을버스 동래구3에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.212213,129.063331/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 없음 · 약 1시간 37분</b> <span class="sub">(도보 22분 · 화신아파트 정류장 버스 200에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.212213,129.063331/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
@@ -379,10 +393,10 @@ h2{font-size:18px}
   <div class="rv" data-lat="35.2122131771104" data-lng="129.063330846343" data-link="https://map.kakao.com/link/roadview/35.212213,129.063331"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m13" data-n="13" data-dep="900010" data-supply="73.29" data-ktx="45" data-sj="48">
+</section><section class="card m" id="m13" data-n="13" data-dep="900010" data-supply="73.29" data-ktx="45" data-sj="48" data-rooms="2">
   <div class="m-h"><span class="rank">13</span><div><h2>월세 보증금 9,000만 · 월세 10만</h2>
-  <div class="tags"><span class="tag">공급 22.2평 · 전용 22.2평</span></div></div></div>
-  <p class="line">다가구 · 부산 연제구 거제동 760-34 · 4층 / 전체 5층 · 2014년 사용승인 · 관리비 2만원 · 방 2·욕실 1</p><p class="hl">“LH 전세임대 가능, 4층 전체를 쓰는 양쪽 베란다 투룸”</p>
+  <div class="tags"><span class="tag rooms">방 2 · 욕실 1</span><span class="tag">공급 22.2평 · 전용 22.2평</span><span class="tag yes">베란다 있음</span></div></div></div>
+  <p class="line">다가구 · 부산 연제구 거제동 760-34 · 4층 / 전체 5층 · 2014년 사용승인 · 관리비 2만원</p><p class="feat"><b>방 2개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <b class="yes" title="제목: …가능, 4층 전체를 쓰는 양쪽 베란다 투룸… / 설명: …이에 두고 나뉘어 있고, 양쪽에 베란다가 하나씩 있습니다. 주방 옆에는…">있음(설명에 적힘)</b> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><details class="ev"><summary>근거 보기</summary><ul><li>베란다 — 제목: …가능, 4층 전체를 쓰는 양쪽 베란다 투룸…</li><li>베란다 — 설명: …이에 두고 나뉘어 있고, 양쪽에 베란다가 하나씩 있습니다. 주방 옆에는…</li></ul></details><p class="hl">“LH 전세임대 가능, 4층 전체를 쓰는 양쪽 베란다 투룸”</p>
   <div class="m-body"><div class="m-left">
   <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
   <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 없음 · 약 45분</b> <span class="sub">(도보 10분 · 동해선거제해맞이역 정류장 버스 43에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.180239,129.065723/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 1번 · 약 48분</b> <span class="sub">(도보 20분 · 거제해맞이역(동해선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.180239,129.065723/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
@@ -408,10 +422,10 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
   <div class="rv" data-lat="35.1802388261632" data-lng="129.06572286213" data-link="https://map.kakao.com/link/roadview/35.180239,129.065723"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m14" data-n="14" data-dep="950015" data-supply="60.15" data-ktx="27" data-sj="64">
+</section><section class="card m" id="m14" data-n="14" data-dep="950015" data-supply="60.15" data-ktx="27" data-sj="64" data-rooms="1">
   <div class="m-h"><span class="rank">14</span><div><h2>반전세 보증금 9,500만 · 월세 15만</h2>
-  <div class="tags"><span class="tag">공급 18.2평 · 전용 9.0평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
-  <p class="line">오피스텔 · 부산 부산진구 부전동 474-51 · 12층 / 전체 19층 · 2019년 사용승인 · 관리비 10만원(전기료,수도 포함) · 방 1·욕실 1</p><p class="hl">“■LH가능 /서면역 도보4분 준신축 오피스텔■”</p>
+  <div class="tags"><span class="tag rooms">방 1 · 욕실 1</span><span class="tag">공급 18.2평 · 전용 9.0평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
+  <p class="line">오피스텔 · 부산 부산진구 부전동 474-51 · 12층 / 전체 19층 · 2019년 사용승인 · 관리비 10만원(전기료,수도 포함)</p><p class="feat"><b>방 1개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><p class="hl">“■LH가능 /서면역 도보4분 준신축 오피스텔■”</p>
   <div class="m-body"><div class="m-left">
   <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
   <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 없음 · 약 27분</b> <span class="sub">(도보 17분 · 서면역(1호선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.159654,129.054945/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 1번 · 약 1시간 4분</b> <span class="sub">(도보 21분 · 서면역(2호선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.159654,129.054945/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
@@ -441,10 +455,10 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
   <div class="rv" data-lat="35.1596536192719" data-lng="129.054945034016" data-link="https://map.kakao.com/link/roadview/35.159654,129.054945"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m15" data-n="15" data-dep="1000015" data-supply="60.0" data-ktx="36" data-sj="80">
+</section><section class="card m" id="m15" data-n="15" data-dep="1000015" data-supply="60.0" data-ktx="36" data-sj="80" data-rooms="3">
   <div class="m-h"><span class="rank">15</span><div><h2>반전세 보증금 1억 · 월세 15만</h2>
-  <div class="tags"><span class="tag">공급 18.2평 · 전용 18.2평</span></div></div></div>
-  <p class="line">다세대 · 부산 연제구 연산동 649-4 · 5층 / 전체 5층 · 2012년 사용승인 · 관리비 15만원(인터넷,TV 포함) · 방 3·욕실 2</p><p class="hl">“LH 지원건”</p>
+  <div class="tags"><span class="tag rooms">방 3 · 욕실 2</span><span class="tag">공급 18.2평 · 전용 18.2평</span><span class="tag yes">베란다 있음</span></div></div></div>
+  <p class="line">다세대 · 부산 연제구 연산동 649-4 · 5층 / 전체 5층 · 2012년 사용승인 · 관리비 15만원(인터넷,TV 포함)</p><p class="feat"><b>방 3개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <b class="yes" title="키워드: …뷰~,뒷베란다 넓음… / 설명: …*뷰 좋음, 뒷베란다 큼 *엘베 무 *주차가능 *현…">있음(설명에 적힘)</b> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><details class="ev"><summary>근거 보기</summary><ul><li>베란다 — 키워드: …뷰~,뒷베란다 넓음…</li><li>베란다 — 설명: …*뷰 좋음, 뒷베란다 큼 *엘베 무 *주차가능 *현…</li></ul></details><p class="hl">“LH 지원건”</p>
   <div class="m-body"><div class="m-left">
   <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
   <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 없음 · 약 36분</b> <span class="sub">(도보 18분 · 연산역(1호선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.182760,129.086075/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 없음 · 약 1시간 20분</b> <span class="sub">(도보 14분 · 연일시장 정류장 버스 100-1에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.182760,129.086075/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
@@ -462,10 +476,10 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
   <div class="rv" data-lat="35.182759856989" data-lng="129.086075248053" data-link="https://map.kakao.com/link/roadview/35.182760,129.086075"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m16" data-n="16" data-dep="1100000" data-supply="74.83" data-ktx="41" data-sj="120">
+</section><section class="card m" id="m16" data-n="16" data-dep="1100000" data-supply="74.83" data-ktx="41" data-sj="120" data-rooms="2">
   <div class="m-h"><span class="rank">16</span><div><h2>전세 1억 1,000만 · 월세 없음</h2>
-  <div class="tags"><span class="tag">공급 22.6평 · 전용 17.4평</span></div></div></div>
-  <p class="line">오피스텔 · 부산 사하구 당리동 33-35 · 고층 / 전체 5층 · 2019년 사용승인 · 관리비 7만원 · 방 2·욕실 1</p><p class="hl">“LH가능 전세, 방2, 거실1 준신축급깔끔한곳, 엘베O”</p>
+  <div class="tags"><span class="tag rooms">방 2 · 욕실 1</span><span class="tag">공급 22.6평 · 전용 17.4평</span></div></div></div>
+  <p class="line">오피스텔 · 부산 사하구 당리동 33-35 · 고층 / 전체 5층 · 2019년 사용승인 · 관리비 7만원</p><p class="feat"><b>방 2개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><p class="hl">“LH가능 전세, 방2, 거실1 준신축급깔끔한곳, 엘베O”</p>
   <div class="m-body"><div class="m-left">
   <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
   <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 없음 · 약 41분</b> <span class="sub">(도보 21분 · 당리역(1호선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.109427,128.977421/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 없음 · 약 2시간</b> <span class="sub">(도보 25분 · 사하구청.당리역 정류장 버스 1001에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.109427,128.977421/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
@@ -498,10 +512,10 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
   <div class="rv" data-lat="35.109426837789" data-lng="128.977421061595" data-link="https://map.kakao.com/link/roadview/35.109427,128.977421"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m17" data-n="17" data-dep="1300000" data-supply="61.91" data-ktx="43" data-sj="47">
+</section><section class="card m" id="m17" data-n="17" data-dep="1300000" data-supply="61.91" data-ktx="43" data-sj="47" data-rooms="2">
   <div class="m-h"><span class="rank">17</span><div><h2>전세 1억 3,000만 · 월세 없음</h2>
-  <div class="tags"><span class="tag">공급 18.7평 · 전용 13.0평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
-  <p class="line">오피스텔 · 부산 수영구 광안동 51-3 · 9층 / 전체 15층 · 2013년 사용승인 · 관리비 10만원 · 방 2·욕실 1</p><p class="hl">“쓰리룸”</p>
+  <div class="tags"><span class="tag rooms">방 2 · 욕실 1</span><span class="tag">공급 18.7평 · 전용 13.0평</span><span class="tag yes">베란다 있음</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
+  <p class="line">오피스텔 · 부산 수영구 광안동 51-3 · 9층 / 전체 15층 · 2013년 사용승인 · 관리비 10만원</p><p class="feat"><b>방 2개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <b class="yes" title="LH 옵션 칸에 &#x27;베란다&#x27; 표시">있음(LH 옵션 칸)</b> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><details class="ev"><summary>근거 보기</summary><ul><li>베란다 — LH 옵션 칸에 &#x27;베란다&#x27; 표시</li></ul></details><p class="hl">“쓰리룸”</p>
   <div class="m-body"><div class="m-left">
   <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
   <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 없음 · 약 43분</b> <span class="sub">(도보 7분 · 수영교차로.수영역 정류장 버스 1001에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.167160,129.116171/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 없음 · 약 47분</b> <span class="sub">(도보 12분 · 수영교차로.수영역 정류장 버스 1003에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.167160,129.116171/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
@@ -515,10 +529,10 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
   <div class="rv" data-lat="35.1671601484904" data-lng="129.116170812397" data-link="https://map.kakao.com/link/roadview/35.167160,129.116171"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m18" data-n="18" data-dep="1300000" data-supply="57.94" data-ktx="32" data-sj="111">
+</section><section class="card m" id="m18" data-n="18" data-dep="1300000" data-supply="57.94" data-ktx="32" data-sj="111" data-rooms="2">
   <div class="m-h"><span class="rank">18</span><div><h2>전세 1억 3,000만 · 월세 없음</h2>
-  <div class="tags"><span class="tag">공급 17.5평 · 전용 15.0평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
-  <p class="line">다세대 · 부산 사하구 괴정동 544-19 · 고층 / 전체 6층 · 2015년 사용승인 · 관리비 8만원 · 방 2·욕실 1</p><p class="hl">“방2화1,완전평지,에어컨2대옵션”</p>
+  <div class="tags"><span class="tag rooms">방 2 · 욕실 1</span><span class="tag">공급 17.5평 · 전용 15.0평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
+  <p class="line">다세대 · 부산 사하구 괴정동 544-19 · 고층 / 전체 6층 · 2015년 사용승인 · 관리비 8만원</p><p class="feat"><b>방 2개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><p class="hl">“방2화1,완전평지,에어컨2대옵션”</p>
   <div class="m-body"><div class="m-left">
   <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
   <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 없음 · 약 32분</b> <span class="sub">(도보 13분 · 괴정자유아파트 정류장 버스 1001에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.096121,128.986848/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 없음 · 약 1시간 51분</b> <span class="sub">(도보 20분 · 괴정자유아파트 정류장 버스 1001에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.096121,128.986848/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
@@ -610,13 +624,25 @@ LH 조건에 맞는 전국 매물 614건 → 부산 주변 25건 → 주소가 �
     var cards = [].slice.call(box.querySelectorAll('.card.m'));
     cards.sort(function(a, b){ return (keys[k](a) - keys[k](b)) || (a.dataset.n - b.dataset.n); });
     cards.forEach(function(c){ box.appendChild(c); });
-    document.querySelectorAll('.sorts button').forEach(function(b){ b.classList.toggle('on', b.dataset.k === k); });
+    document.querySelectorAll('.sorts button[data-k]').forEach(function(b){ b.classList.toggle('on', b.dataset.k === k); });
     collapse();
   }
-  document.querySelectorAll('.sorts button').forEach(function(b){
+  document.querySelectorAll('.sorts button[data-k]').forEach(function(b){
     b.addEventListener('click', function(){ sortBy(b.dataset.k); var t = document.getElementById('list'); scrollTo({top: t.getBoundingClientRect().top + scrollY - 70, behavior: 'smooth'}); });
   });
   window.__sortBy = sortBy;
+  // 3-1) 방 2개 이상만(지도 번호도 같이 숨김)
+  var fb = document.getElementById('f-rooms'), fc = document.getElementById('fcount');
+  function filt(on){
+    var shown = 0, all = 0;
+    box.querySelectorAll('.card.m').forEach(function(c){ var off = on && +c.dataset.rooms < 2; c.classList.toggle('off', off); all++; if (!off) shown++;
+      var pin = document.querySelector('.kpin[data-n="' + c.dataset.n + '"]'); if (pin) pin.classList.toggle('off', off); });
+    fb.classList.toggle('on', on); fb.setAttribute('aria-pressed', on ? 'true' : 'false');
+    fc.hidden = !on; fc.textContent = '방 2개 이상만 보는 중: ' + shown + '건 / 전체 ' + all + '건';
+    collapse();
+  }
+  fb.addEventListener('click', function(){ filt(!fb.classList.contains('on')); });
+  window.__filt = filt;
 
   // 4) 맨 위로
   var top = document.getElementById('totop');
@@ -672,7 +698,7 @@ LH 조건에 맞는 전국 매물 614건 → 부산 주변 25건 → 주소가 �
         var b = new kakao.maps.LatLngBounds();
         function add(lat, lng, node, z){ var pos = new kakao.maps.LatLng(lat, lng); new kakao.maps.CustomOverlay({position: pos, content: node, yAnchor: 0.5, xAnchor: 0.5, map: map, zIndex: z}); b.extend(pos); }
         P.forEach(function(p){
-          var a = document.createElement('button'); a.type = 'button'; a.className = 'kpin'; a.textContent = p.n; a.title = p.n + '번 ' + p.t;
+          var a = document.createElement('button'); a.type = 'button'; a.className = 'kpin'; a.textContent = p.n; a.dataset.n = p.n; var cc = document.getElementById('m' + p.n); if (cc && cc.classList.contains('off')) a.classList.add('off'); a.title = p.n + '번 ' + p.t;
           a.addEventListener('click', function(){ var c = document.getElementById('m' + p.n); if (c) c.scrollIntoView({behavior: 'smooth'}); });
           add(p.lat, p.lng, a, 2);
         });
