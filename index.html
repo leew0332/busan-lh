@@ -41,6 +41,14 @@ details.ev ul{margin:4px 0 0;padding-left:18px}
 .sorts .flt{border-style:dashed}
 .sorts .flt.on{background:#111827;color:#fff;border-color:#111827;border-style:solid}
 .fcount{color:var(--sub);font-size:13px;margin:4px 2px 0}
+.tag.new{background:#dc2626;color:#fff}
+.btn.sms{background:#fef3c7;color:#92400e;margin:10px auto 0;max-width:320px}
+.nophoto .ask{margin-top:6px}
+.newbox ul{list-style:none;margin:8px 0 0;padding:0}
+.newbox li{padding:6px 0;border-top:1px solid #f0f1f3;font-size:15px}
+.newbox li:first-child{border-top:0}
+.newbox .none{color:var(--sub)}
+.ph figcaption{padding:4px 8px;font-size:12px}
 .tag.dup{background:#e0e7ff;color:#3730a3}
 .line{margin:10px 0 0;color:#374151;font-size:14px}
 .hl{margin:4px 0 0;color:var(--sub);font-size:14px}
@@ -124,13 +132,14 @@ h2{font-size:18px}
 </style></head>
 <body>
 <header class="topbar"><div class="topbar-in"><span class="brand">부산 LH 전세임대 매물</span><span class="asof">2026-12-13 기준 · LH 전세임대포털</span>
-<nav class="sorts" aria-label="정렬"><button type="button" data-k="dep" class="on">보증금 낮은 순</button><button type="button" data-k="wide">넓은 순</button><button type="button" data-k="ktx">부산역 가까운 순</button><button type="button" data-k="sj">송정 가까운 순</button><button type="button" class="flt" id="f-rooms" aria-pressed="false">방 2개 이상만</button></nav></div></header>
+<nav class="sorts" aria-label="정렬"><button type="button" data-k="dep" class="on">보증금 낮은 순</button><button type="button" data-k="wide">넓은 순</button><button type="button" data-k="ktx">부산역 가까운 순</button><button type="button" data-k="sj">송정 가까운 순</button><button type="button" class="flt" id="f-new" aria-pressed="false">새 매물만 보기</button><button type="button" class="flt" id="f-rooms" aria-pressed="false">방 2개 이상만</button></nav></div></header>
 <div class="wrap" id="top">
 <div class="notice">
 <p>⚠️ 매물은 매일 바뀌니 연락 전에 LH에서 아직 있는지 확인하세요.</p>
 <p>⚠️ LH 목록에 있어도 권리분석에서 안 될 수 있어요.</p>
 <p>⚠️ 오피스텔은 주거용(전입신고 가능)만 지원돼요.</p>
 </div>
+<section class="card newbox" id="new"><h2>새 매물</h2><p class="none">최근 7일 새 매물 없음</p></section>
 <section class="card" id="map"><h2>위치 지도 <span class="cnt" style="font-size:14px;font-weight:400;color:var(--sub)">매물 9건 · 번호를 누르면 그 매물로 갑니다</span></h2>
 <div id="kmap" class="kmap" aria-label="매물 위치 지도"></div>
 <p id="kmap-fail" class="kmap-fail" hidden>지도를 불러오지 못했어요. 아래 매물 카드의 '길찾기'·'로드뷰' 링크는 그대로 쓸 수 있어요.</p>
@@ -138,7 +147,7 @@ h2{font-size:18px}
 </section>
 <p class="fcount" id="fcount" hidden></p>
 <div id="list">
-<section class="card m" id="m1" data-n="1" data-dep="700010" data-supply="66.92" data-ktx="73" data-sj="53" data-rooms="3">
+<section class="card m" id="m1" data-n="1" data-dep="700010" data-supply="66.92" data-ktx="73" data-sj="53" data-rooms="3" data-new="0">
   <div class="m-h"><span class="rank">1</span><div><h2>월세 보증금 7,000만 · 월세 10만</h2>
   <div class="tags"><span class="tag rooms">방 3 · 욕실 1</span><span class="tag">공급 20.2평 · 전용 17.7평</span></div></div></div>
   <p class="line">다가구 · 부산 기장군 기장읍 서부리 409-1 · 5층 / 전체 5층 · 2012년 사용승인 · 관리비 3만원</p><p class="feat"><b>방 3개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><p class="hl">“아침조은빌 5층 엘리베이터 없음”</p>
@@ -150,12 +159,12 @@ h2{font-size:18px}
   <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="a2bccc63e3a5451e989fcff1ad29e5bc"><button type="submit" class="btn lh">LH 원본 보기</button></form>
   <a class="btn" href="https://map.kakao.com/link/roadview/35.249759,129.210577" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
   </div><div class="m-right">
-  <div class="nophoto">LH에 사진 없음</div>
+  <div class="nophoto">LH에 사진 없음<div class=ask><a class="btn sms" href="sms:01027024766?&amp;body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20LH%20%EC%A0%84%EC%84%B8%EC%9E%84%EB%8C%80%ED%8F%AC%ED%84%B8%EC%97%90%20%EC%98%AC%EB%A6%AC%EC%8B%A0%20%EC%84%9C%EB%B6%80%EB%A6%AC%207%2C000%EB%A7%8C%20%EB%A7%A4%EB%AC%BC%20%EC%8B%A4%EB%82%B4%20%EC%82%AC%EC%A7%84%EC%9D%84%20%EB%B0%9B%EC%95%84%20%EB%B3%BC%20%EC%88%98%20%EC%9E%88%EC%9D%84%EA%B9%8C%EC%9A%94%3F">💬 중개사에게 사진 요청(문자)</a></div></div>
   <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
   <div class="rv" data-lat="35.2497588188204" data-lng="129.210577362071" data-link="https://map.kakao.com/link/roadview/35.249759,129.210577"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m2" data-n="2" data-dep="700010" data-supply="59.51" data-ktx="40" data-sj="80" data-rooms="3">
+</section><section class="card m" id="m2" data-n="2" data-dep="700010" data-supply="59.51" data-ktx="40" data-sj="80" data-rooms="3" data-new="0">
   <div class="m-h"><span class="rank">2</span><div><h2>월세 보증금 7,000만 · 월세 10만</h2>
   <div class="tags"><span class="tag rooms">방 3 · 욕실 2</span><span class="tag">공급 18.0평 · 전용 18.0평</span></div></div></div>
   <p class="line">다가구 · 부산 영도구 청학동 84-18 · 2층 / 전체 5층 · 2012년 사용승인 · 관리비 10만원</p><p class="feat"><b>방 3개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><p class="hl">“전,월세임대”</p>
@@ -167,12 +176,12 @@ h2{font-size:18px}
   <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="06a4fe11149046819e0f21873b3eec52"><button type="submit" class="btn lh">LH 원본 보기</button></form>
   <a class="btn" href="https://map.kakao.com/link/roadview/35.086415,129.063342" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
   </div><div class="m-right">
-  <div class="nophoto">LH에 사진 없음</div>
+  <div class="nophoto">LH에 사진 없음<div class=ask><span class="sub">사진은 중개사에게 전화로 요청 · <a href="tel:0514031995">051-403-1995</a></span></div></div>
   <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
   <div class="rv" data-lat="35.0864154656487" data-lng="129.063342030123" data-link="https://map.kakao.com/link/roadview/35.086415,129.063342"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m3" data-n="3" data-dep="770000" data-supply="74.0" data-ktx="38" data-sj="117" data-rooms="3">
+</section><section class="card m" id="m3" data-n="3" data-dep="770000" data-supply="74.0" data-ktx="38" data-sj="117" data-rooms="3" data-new="0">
   <div class="m-h"><span class="rank">3</span><div><h2>전세 7,700만 · 월세 없음</h2>
   <div class="tags"><span class="tag rooms">방 3 · 욕실 1</span><span class="tag">공급 22.4평 · 전용 21.4평</span><span class="tag dup">같은 주소·같은 가격 매물이 하나 더 있어요(4번)</span></div></div></div>
   <p class="line">아파트 · 부산 사하구 괴정동 1073-3 · 2층 / 전체 2층 · 2010년 사용승인 · 관리비 없음</p><p class="feat"><b>방 3개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><p class="hl">“lh 가능한 전세”</p>
@@ -184,12 +193,12 @@ h2{font-size:18px}
   <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="3940dc71f18a4494b04050e748b2f4b5"><button type="submit" class="btn lh">LH 원본 보기</button></form>
   <a class="btn" href="https://map.kakao.com/link/roadview/35.105542,128.984660" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
   </div><div class="m-right">
-  <div class="nophoto">LH에 사진 없음</div>
+  <div class="nophoto">LH에 사진 없음<div class=ask><span class="sub">사진은 중개사에게 전화로 요청 · <a href="tel:0519462580">051-946-2580</a></span></div></div>
   <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
   <div class="rv" data-lat="35.1055418282542" data-lng="128.984659729801" data-link="https://map.kakao.com/link/roadview/35.105542,128.984660"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m4" data-n="4" data-dep="770000" data-supply="70.65" data-ktx="38" data-sj="117" data-rooms="3">
+</section><section class="card m" id="m4" data-n="4" data-dep="770000" data-supply="70.65" data-ktx="38" data-sj="117" data-rooms="3" data-new="0">
   <div class="m-h"><span class="rank">4</span><div><h2>전세 7,700만 · 월세 없음</h2>
   <div class="tags"><span class="tag rooms">방 3 · 욕실 1</span><span class="tag">공급 21.4평 · 전용 21.4평</span><span class="tag dup">같은 주소·같은 가격 매물이 하나 더 있어요(3번)</span></div></div></div>
   <p class="line">단독 · 부산 사하구 괴정동 1073-3 · 2층 / 전체 2층 · 2010년 사용승인 · 관리비 없음</p><p class="feat"><b>방 3개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><p class="hl">“lh 가능한 전세”</p>
@@ -201,12 +210,12 @@ h2{font-size:18px}
   <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="043f39eb2f034761b78aaec634f15b7d"><button type="submit" class="btn lh">LH 원본 보기</button></form>
   <a class="btn" href="https://map.kakao.com/link/roadview/35.105542,128.984660" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
   </div><div class="m-right">
-  <div class="nophoto">LH에 사진 없음</div>
+  <div class="nophoto">LH에 사진 없음<div class=ask><span class="sub">사진은 중개사에게 전화로 요청 · <a href="tel:0512035118">051-203-5118</a></span></div></div>
   <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
   <div class="rv" data-lat="35.1055418282542" data-lng="128.984659729801" data-link="https://map.kakao.com/link/roadview/35.105542,128.984660"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m5" data-n="5" data-dep="800010" data-supply="105.86" data-ktx="85" data-sj="57" data-rooms="2">
+</section><section class="card m" id="m5" data-n="5" data-dep="800010" data-supply="105.86" data-ktx="85" data-sj="57" data-rooms="2" data-new="0">
   <div class="m-h"><span class="rank">5</span><div><h2>월세 보증금 8,000만 · 월세 10만</h2>
   <div class="tags"><span class="tag rooms">방 2 · 욕실 1</span><span class="tag">공급 32.0평 · 전용 18.2평</span></div></div></div>
   <p class="line">다가구 · 부산광역시 기장군 정관읍 방곡리 390-7 · 3층 / 전체 4층 · 2017년 사용승인 · 관리비 없음</p><p class="feat"><b>방 2개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><p class="hl">“3층, 60m², 관리비 없음”</p>
@@ -252,7 +261,7 @@ h2{font-size:18px}
   <div class="rv" data-lat="35.326156858" data-lng="129.1902114866" data-link="https://map.kakao.com/link/roadview/35.326157,129.190211"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m6" data-n="6" data-dep="900010" data-supply="78.87" data-ktx="47" data-sj="97" data-rooms="3">
+</section><section class="card m" id="m6" data-n="6" data-dep="900010" data-supply="78.87" data-ktx="47" data-sj="97" data-rooms="3" data-new="0">
   <div class="m-h"><span class="rank">6</span><div><h2>반전세 보증금 9,000만 · 월세 10만</h2>
   <div class="tags"><span class="tag rooms">방 3 · 욕실 2</span><span class="tag">공급 23.9평 · 전용 19.2평</span></div></div></div>
   <p class="line">다세대 · 부산 동래구 온천동 1116-26 · 저층 / 전체 5층 · 2012년 사용승인 · 관리비 7만원</p><p class="feat"><b>방 3개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><p class="hl">“공기좋은 입지 빌라”</p>
@@ -264,12 +273,12 @@ h2{font-size:18px}
   <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="59d3fe9a1ed64d20807deadb9a1bc282"><button type="submit" class="btn lh">LH 원본 보기</button></form>
   <a class="btn" href="https://map.kakao.com/link/roadview/35.212213,129.063331" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
   </div><div class="m-right">
-  <div class="nophoto">LH에 사진 없음</div>
+  <div class="nophoto">LH에 사진 없음<div class=ask><a class="btn sms" href="sms:01074641064?&amp;body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20LH%20%EC%A0%84%EC%84%B8%EC%9E%84%EB%8C%80%ED%8F%AC%ED%84%B8%EC%97%90%20%EC%98%AC%EB%A6%AC%EC%8B%A0%20%EC%98%A8%EC%B2%9C%EB%8F%99%209%2C000%EB%A7%8C%20%EB%A7%A4%EB%AC%BC%20%EC%8B%A4%EB%82%B4%20%EC%82%AC%EC%A7%84%EC%9D%84%20%EB%B0%9B%EC%95%84%20%EB%B3%BC%20%EC%88%98%20%EC%9E%88%EC%9D%84%EA%B9%8C%EC%9A%94%3F">💬 중개사에게 사진 요청(문자)</a></div></div>
   <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
   <div class="rv" data-lat="35.2122131771104" data-lng="129.063330846343" data-link="https://map.kakao.com/link/roadview/35.212213,129.063331"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m7" data-n="7" data-dep="900010" data-supply="73.29" data-ktx="45" data-sj="48" data-rooms="2">
+</section><section class="card m" id="m7" data-n="7" data-dep="900010" data-supply="73.29" data-ktx="45" data-sj="48" data-rooms="2" data-new="0">
   <div class="m-h"><span class="rank">7</span><div><h2>월세 보증금 9,000만 · 월세 10만</h2>
   <div class="tags"><span class="tag rooms">방 2 · 욕실 1</span><span class="tag">공급 22.2평 · 전용 22.2평</span><span class="tag yes">베란다 있음</span></div></div></div>
   <p class="line">다가구 · 부산 연제구 거제동 760-34 · 4층 / 전체 5층 · 2014년 사용승인 · 관리비 2만원</p><p class="feat"><b>방 2개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <b class="yes" title="제목: …가능, 4층 전체를 쓰는 양쪽 베란다 투룸… / 설명: …이에 두고 나뉘어 있고, 양쪽에 베란다가 하나씩 있습니다. 주방 옆에는…">있음(설명에 적힘)</b> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><details class="ev"><summary>근거 보기</summary><ul><li>베란다 — 제목: …가능, 4층 전체를 쓰는 양쪽 베란다 투룸…</li><li>베란다 — 설명: …이에 두고 나뉘어 있고, 양쪽에 베란다가 하나씩 있습니다. 주방 옆에는…</li></ul></details><p class="hl">“LH 전세임대 가능, 4층 전체를 쓰는 양쪽 베란다 투룸”</p>
@@ -298,7 +307,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
   <div class="rv" data-lat="35.1802388261632" data-lng="129.06572286213" data-link="https://map.kakao.com/link/roadview/35.180239,129.065723"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m8" data-n="8" data-dep="1000015" data-supply="60.0" data-ktx="36" data-sj="80" data-rooms="3">
+</section><section class="card m" id="m8" data-n="8" data-dep="1000015" data-supply="60.0" data-ktx="36" data-sj="80" data-rooms="3" data-new="0">
   <div class="m-h"><span class="rank">8</span><div><h2>반전세 보증금 1억 · 월세 15만</h2>
   <div class="tags"><span class="tag rooms">방 3 · 욕실 2</span><span class="tag">공급 18.2평 · 전용 18.2평</span><span class="tag yes">베란다 있음</span></div></div></div>
   <p class="line">다세대 · 부산 연제구 연산동 649-4 · 5층 / 전체 5층 · 2012년 사용승인 · 관리비 15만원(인터넷,TV 포함)</p><p class="feat"><b>방 3개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <b class="yes" title="키워드: …뷰~,뒷베란다 넓음… / 설명: …*뷰 좋음, 뒷베란다 큼 *엘베 무 *주차가능 *현…">있음(설명에 적힘)</b> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><details class="ev"><summary>근거 보기</summary><ul><li>베란다 — 키워드: …뷰~,뒷베란다 넓음…</li><li>베란다 — 설명: …*뷰 좋음, 뒷베란다 큼 *엘베 무 *주차가능 *현…</li></ul></details><p class="hl">“LH 지원건”</p>
@@ -314,12 +323,12 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
   <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="b6733d40e7cd4fb8a444697f474bac9d"><button type="submit" class="btn lh">LH 원본 보기</button></form>
   <a class="btn" href="https://map.kakao.com/link/roadview/35.182760,129.086075" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
   </div><div class="m-right">
-  <div class="nophoto">LH에 사진 없음</div>
+  <div class="nophoto">LH에 사진 없음<div class=ask><a class="btn sms" href="sms:01097997921?&amp;body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20LH%20%EC%A0%84%EC%84%B8%EC%9E%84%EB%8C%80%ED%8F%AC%ED%84%B8%EC%97%90%20%EC%98%AC%EB%A6%AC%EC%8B%A0%20%EC%97%B0%EC%82%B0%EB%8F%99%201%EC%96%B5%20%EB%A7%A4%EB%AC%BC%20%EC%8B%A4%EB%82%B4%20%EC%82%AC%EC%A7%84%EC%9D%84%20%EB%B0%9B%EC%95%84%20%EB%B3%BC%20%EC%88%98%20%EC%9E%88%EC%9D%84%EA%B9%8C%EC%9A%94%3F">💬 중개사에게 사진 요청(문자)</a></div></div>
   <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
   <div class="rv" data-lat="35.182759856989" data-lng="129.086075248053" data-link="https://map.kakao.com/link/roadview/35.182760,129.086075"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
   </div></div>
-</section><section class="card m" id="m9" data-n="9" data-dep="1100000" data-supply="74.83" data-ktx="41" data-sj="120" data-rooms="2">
+</section><section class="card m" id="m9" data-n="9" data-dep="1100000" data-supply="74.83" data-ktx="41" data-sj="120" data-rooms="2" data-new="0">
   <div class="m-h"><span class="rank">9</span><div><h2>전세 1억 1,000만 · 월세 없음</h2>
   <div class="tags"><span class="tag rooms">방 2 · 욕실 1</span><span class="tag">공급 22.6평 · 전용 17.4평</span></div></div></div>
   <p class="line">오피스텔 · 부산 사하구 당리동 33-35 · 고층 / 전체 5층 · 2019년 사용승인 · 관리비 7만원</p><p class="feat"><b>방 2개</b> · 복층 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 베란다 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span> · 테라스 <span class="unk">적혀 있지 않음(사진·중개사 확인)</span></p><p class="hl">“LH가능 전세, 방2, 거실1 준신축급깔끔한곳, 엘베O”</p>
@@ -350,7 +359,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
   <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="2cf79857e15e4517a042b65b0c393ad2"><button type="submit" class="btn lh">LH 원본 보기</button></form>
   <a class="btn" href="https://map.kakao.com/link/roadview/35.109427,128.977421" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
   </div><div class="m-right">
-  <div class="nophoto">LH에 사진 없음</div>
+  <div class="nophoto">LH에 사진 없음<div class=ask><a class="btn sms" href="sms:01034518445?&amp;body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20LH%20%EC%A0%84%EC%84%B8%EC%9E%84%EB%8C%80%ED%8F%AC%ED%84%B8%EC%97%90%20%EC%98%AC%EB%A6%AC%EC%8B%A0%20%EB%8B%B9%EB%A6%AC%EB%8F%99%201%EC%96%B5%201%2C000%EB%A7%8C%20%EB%A7%A4%EB%AC%BC%20%EC%8B%A4%EB%82%B4%20%EC%82%AC%EC%A7%84%EC%9D%84%20%EB%B0%9B%EC%95%84%20%EB%B3%BC%20%EC%88%98%20%EC%9E%88%EC%9D%84%EA%B9%8C%EC%9A%94%3F">💬 중개사에게 사진 요청(문자)</a></div></div>
   <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
   <div class="rv" data-lat="35.109426837789" data-lng="128.977421061595" data-link="https://map.kakao.com/link/roadview/35.109427,128.977421"><div class="rv-in"></div>
   <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
@@ -441,7 +450,8 @@ LH 조건에 맞는 전국 매물 614건 → 부산 주변 25건 → 주소가 �
   });
   window.__sortBy = sortBy;
   // 3-1) 거르기 2개(함께 켤 수 있음, 지도 번호도 같이 숨김)
-  var F = {rooms: {b: document.getElementById('f-rooms'), on: false, ok: function(c){ return +c.dataset.rooms >= 2; }, t: '방 2개 이상'}},
+  var F = {nw: {b: document.getElementById('f-new'), on: false, ok: function(c){ return c.dataset.new === '1'; }, t: '새 매물'},
+           rooms: {b: document.getElementById('f-rooms'), on: false, ok: function(c){ return +c.dataset.rooms >= 2; }, t: '방 2개 이상'}},
       fc = document.getElementById('fcount');
   function apply(){
     var shown = 0, all = 0, ks = Object.keys(F);
