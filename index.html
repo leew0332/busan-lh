@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>부산 LH 전세임대 매물</title>
+<style>
+*{box-sizing:border-box}
+:root{--bar:56px;--blue:#2563eb;--line:#e6e8eb;--sub:#6b7280;--r:16px}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f3f4f6;color:#111827;font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;line-height:1.55;word-break:keep-all;font-size:15px}
+a{color:var(--blue)}
+.topbar{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.07);min-height:var(--bar)}
+.topbar-in{width:min(96vw,1500px);margin:0 auto;padding:8px 24px;min-height:var(--bar);display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:17px;white-space:nowrap}
+.asof{color:var(--sub);font-size:13px}
+.sorts{display:flex;gap:6px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.sorts::-webkit-scrollbar{display:none}
+.sorts button{flex:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font:inherit;font-size:14px;color:#374151;cursor:pointer;white-space:nowrap}
+.sorts button.on{background:#eff4ff;border-color:#c7d7fe;color:var(--blue);font-weight:700}
+.wrap{width:min(96vw,1500px);margin:0 auto;padding:12px 24px 40px}
+.notice{background:#fff7ed;border:1px solid #fed7aa;border-radius:12px;padding:10px 14px;margin:12px 0;font-size:14px}
+.notice p{margin:2px 0}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px;margin:16px 0;scroll-margin-top:calc(var(--bar) + 12px)}
+h2{margin:0;font-size:20px} h3{font-size:15px;margin:16px 0 8px;color:#374151}
+h3 .cnt{color:var(--sub);font-weight:400;font-size:13px}
+.m-h{display:flex;gap:12px;align-items:flex-start}
+.rank{flex:none;width:36px;height:36px;border-radius:50%;background:#111827;color:#fff;display:grid;place-items:center;font-weight:700}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{background:#f3f4f6;color:#374151;border-radius:6px;padding:1px 8px;font-size:13px;font-weight:600}
+.tag.warn{background:#fef3c7;color:#92400e}
+.tag.dup{background:#e0e7ff;color:#3730a3}
+.line{margin:10px 0 0;color:#374151;font-size:14px}
+.hl{margin:4px 0 0;color:var(--sub);font-size:14px}
+.transit{list-style:none;margin:0;padding:0}
+.transit li{padding:7px 0;border-top:1px solid #f0f1f3;font-size:14px}
+.transit li:first-child{border-top:0}
+.dest{display:inline-block;min-width:92px;color:var(--sub)}
+.transit .sub{color:var(--sub)} .transit .na{color:#9ca3af}
+.go{color:var(--blue);text-decoration:none;font-weight:600;white-space:nowrap;margin-left:4px}
+.info{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0 0}
+.info th{color:var(--sub);font-weight:400;text-align:left;white-space:nowrap;padding:5px 12px 5px 0;vertical-align:top;width:1%}
+.info td{padding:5px 0;border-bottom:1px solid #f1f2f4}
+.info tr:last-child td{border-bottom:0}
+details.desc{margin-top:10px;font-size:14px;background:#f9fafb;border-radius:10px;padding:8px 12px}
+details.desc summary{cursor:pointer;color:var(--blue);font-weight:600}
+details.desc p{white-space:pre-line;margin:8px 0 0;color:#374151}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btns form{display:contents}
+.btn{flex:1 1 160px;display:flex;align-items:center;justify-content:center;min-height:44px;text-decoration:none;padding:8px 12px;border-radius:12px;background:#f3f4f6;color:#111827;font-weight:600;border:0;font:inherit;font-weight:600;cursor:pointer}
+.btn.lh{background:#0f766e;color:#fff}
+.nophoto{background:#f6f7f9;border-radius:12px;padding:18px;color:var(--sub);text-align:center;margin-top:16px;font-size:14px}
+.ph-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
+.ph{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#f3f4f6}
+.ph.hide{display:none}
+.ph a{display:block;cursor:zoom-in}
+.ph img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.ph-broken{display:none;color:var(--sub);font-size:14px}
+.ph-part.broken .ph-grid{display:none} .ph-part.broken .ph-broken{display:block}
+.more-btn{margin-top:10px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:0 18px;min-height:40px;font:inherit;font-size:14px;font-weight:600;color:var(--blue);cursor:pointer}
+.rv{position:relative;width:100%;height:260px;border-radius:12px;overflow:hidden;background:#eef0f3}
+.rv-in{position:absolute;inset:0}
+.rv-open{position:absolute;inset:0;margin:auto;width:220px;height:46px;border:0;border-radius:999px;background:#111827;color:#fff;font:inherit;font-weight:700;cursor:pointer;z-index:2}
+.rv.loaded .rv-open{display:none}
+.rv-msg{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:12px;color:var(--sub);font-size:14px;z-index:3;background:#eef0f3}
+.kmap{position:relative;width:100%;height:460px;border-radius:12px;margin-top:12px;background:#eef0f3;overflow:hidden}
+.kmap[hidden]{display:none}
+.kpin{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#111827;color:#fff;border:2px solid #fff;font:700 12px/1 inherit;box-shadow:0 1px 4px rgba(0,0,0,.35);cursor:pointer;padding:0}
+.kdest{display:inline-flex;align-items:center;gap:5px;background:#fff;border:2px solid #dc2626;border-radius:8px;padding:3px 8px;font:700 13px/1.2 inherit;color:#b91c1c;box-shadow:0 1px 4px rgba(0,0,0,.25);white-space:nowrap}
+.kdest.sj{border-color:#0284c7;color:#0369a1}
+.kmap-legend{margin:8px 2px 0;font-size:14px;color:#374151}
+.kmap-legend .r{color:#b91c1c;font-weight:700} .kmap-legend .b{color:#0369a1;font-weight:700}
+.kmap-fail{margin-top:12px;color:var(--sub)}
+footer{color:var(--sub);font-size:13px;margin-top:24px;text-align:center;line-height:1.8}
+.totop{position:fixed;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.12);font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s;z-index:40;color:#111827}
+.totop.show{opacity:1;pointer-events:auto}
+.lb{position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.97);display:flex;flex-direction:column;color:#fff}
+.lb[hidden]{display:none}
+.lb-top{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;font-size:15px}
+.lb-x{background:none;border:0;color:#fff;font-size:26px;width:48px;height:48px;cursor:pointer}
+.lb-stage{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;position:relative;padding:0 64px}
+.lb-stage img{max-width:100%;max-height:100%;object-fit:contain;display:block;user-select:none}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:72px;border:0;border-radius:12px;background:rgba(255,255,255,.12);color:#fff;font-size:34px;cursor:pointer}
+.lb-prev{left:8px} .lb-next{right:8px}
+.lb-cap{padding:12px 16px 20px;text-align:center}
+.lb-cap b{display:block;font-size:16px}
+.lb-cap div{color:#cbd5e1;font-size:14px;margin-top:2px}
+body.lb-open{overflow:hidden}
+@media (min-width:1100px){
+.top-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.m-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.m-right>.ph-part h3,.m-right>.nophoto{margin-top:16px}
+}
+@media (max-width:599px){
+body{font-size:16px}
+.topbar-in{padding:6px 10px;gap:4px 10px}
+.brand{font-size:16px}
+.sorts{margin-left:0;width:100%}
+.wrap{width:auto;padding:8px 10px 32px}
+.card{padding:16px}
+h2{font-size:18px}
+.kmap{height:340px}
+.ph-grid{grid-template-columns:1fr 1fr;gap:8px}
+.lb-stage{padding:0} .lb-nav{display:none}
+.more-btn{width:100%;min-height:44px}
+.dest{display:block;min-width:0;font-weight:600;color:#374151}
+.rv{height:220px}
+.kdest .t{display:none} .kdest{padding:2px 5px}
+.asof{font-size:12px}
+}
+</style></head>
+<body>
+<header class="topbar"><div class="topbar-in"><span class="brand">부산 LH 전세임대 매물</span><span class="asof">2026-12-13 기준 · LH 전세임대포털</span>
+<nav class="sorts" aria-label="정렬"><button type="button" data-k="dep" class="on">보증금 낮은 순</button><button type="button" data-k="wide">넓은 순</button><button type="button" data-k="ktx">부산역 가까운 순</button><button type="button" data-k="sj">송정 가까운 순</button></nav></div></header>
+<div class="wrap" id="top">
+<div class="notice">
+<p>⚠️ 매물은 매일 바뀌니 연락 전에 LH에서 아직 있는지 확인하세요.</p>
+<p>⚠️ LH 목록에 있어도 권리분석에서 안 될 수 있어요.</p>
+<p>⚠️ 오피스텔은 주거용(전입신고 가능)만 지원돼요.</p>
+</div>
+<section class="card" id="map"><h2>위치 지도 <span class="cnt" style="font-size:14px;font-weight:400;color:var(--sub)">매물 18건 · 번호를 누르면 그 매물로 갑니다</span></h2>
+<div id="kmap" class="kmap" aria-label="매물 위치 지도"></div>
+<p id="kmap-fail" class="kmap-fail" hidden>지도를 불러오지 못했어요. 아래 매물 카드의 '길찾기'·'로드뷰' 링크는 그대로 쓸 수 있어요.</p>
+<p class="kmap-legend">● 검은 원 = 매물 번호 · <span class="r">🚄 부산역(KTX)</span> · <span class="b">🏖 송정해수욕장</span> · <a href="https://map.kakao.com/link/map/부산역,35.1151,129.0415" target="_blank" rel="noopener">카카오맵에서 크게 보기 ›</a></p>
+</section>
+<div id="list">
+<section class="card m" id="m1" data-n="1" data-dep="400000" data-supply="99.26" data-ktx="41" data-sj="59">
+  <div class="m-h"><span class="rank">1</span><div><h2>전세 4,000만 · 월세 없음</h2>
+  <div class="tags"><span class="tag">공급 30.0평 · 전용 5.4평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
+  <p class="line">단독 · 부산광역시 동래구 온천동 1414-10 · 4층 / 전체 6층 · 2011년 사용승인 · 관리비 9.5만원 · 방 1·욕실 1</p><p class="hl">“중층, 18m², 관리비 9.5만”</p>
+  <div class="m-body"><div class="m-left">
+  <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
+  <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 1번 · 약 41분</b> <span class="sub">(도보 15분 · 미남역(3호선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.203016,129.068563/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 2번 · 약 59분</b> <span class="sub">(도보 20분 · 미남역(3호선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.203016,129.068563/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
+  <table class="info"><tr><th>방향</th><td>동향 (거실 기준)</td></tr><tr><th>입주 가능일</th><td>2026-12-06</td></tr><tr><th>주차</th><td>총 6 대 (가구 당 0 대)</td></tr><tr><th>건축물 용도</th><td>단독주택</td></tr><tr><th>사용승인일</th><td>2011-03-10</td></tr><tr><th>연락처</th><td>다방 매물이라 연락처는 <a href="https://www.dabangapp.com/room/6b14f9e2f2abe5463205a426" target="_blank" rel="noopener">다방</a>에서 확인</td></tr></table>
+  <details class="desc"><summary>중개사 설명 펼치기</summary><p>리모델링 전의 사진입니다.
+☉방구조 ☉
+- 분리형 원룸
+- 창문이 남향이여서 햇빛이 너무나도 잘 들어온답니다.
+☉주변환경 및 교통편 ☉
+-대로변과 인접되어 버스 및 지하철 이용이 용이합니다~
+-집 주변에 편의시설이 다양하게 있습니다.
+(24시편의점,약국,병원,은행,대형마트,세탁소,카페,맛집등)
+-건물내 CCTV시스템이 현관과 각층에 설치되어있습니다.
+☉옵션 ☉
+✔옵션은 풀옵션이여서 몸만 들어오시면 됩니다!^^★★
+✔ 인터넷,케이블,수도세,각종 건물수선 유지비 등이 포함되어있습니다.
+✔1층현관디지털도어락설치 및 각층별 CCTV 설치 되어 있어매우 안전하답니다.^^</p></details>
+  <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="bdf0f2f4b0f84310876f906e79516d25"><button type="submit" class="btn lh">LH 원본 보기</button></form>
+  <a class="btn" href="https://map.kakao.com/link/roadview/35.203016,129.068563" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
+  </div><div class="m-right">
+  <div class="nophoto">LH에 사진 없음 · <a href="https://www.dabangapp.com/room/6b14f9e2f2abe5463205a426" target="_blank" rel="noopener">다방에서 사진 보기 ›</a></div>
+  <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
+  <div class="rv" data-lat="35.2030157145" data-lng="129.068563157" data-link="https://map.kakao.com/link/roadview/35.203016,129.068563"><div class="rv-in"></div>
+  <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
+  </div></div>
+</section><section class="card m" id="m2" data-n="2" data-dep="700010" data-supply="66.92" data-ktx="73" data-sj="53">
+  <div class="m-h"><span class="rank">2</span><div><h2>월세 보증금 7,000만 · 월세 10만</h2>
+  <div class="tags"><span class="tag">공급 20.2평 · 전용 17.7평</span></div></div></div>
+  <p class="line">다가구 · 부산 기장군 기장읍 서부리 409-1 · 5층 / 전체 5층 · 2012년 사용승인 · 관리비 3만원 · 방 3·욕실 1</p><p class="hl">“아침조은빌 5층 엘리베이터 없음”</p>
+  <div class="m-body"><div class="m-left">
+  <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
+  <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 2번 · 약 1시간 13분</b> <span class="sub">(도보 20분 · 이진아파트 정류장 버스 183, 36, 188, 187에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.249759,129.210577/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 없음 · 약 53분</b> <span class="sub">(도보 23분 · 기장도서관 정류장 버스 39에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.249759,129.210577/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
+  <table class="info"><tr><th>방향</th><td>남동향 (거실 기준)</td></tr><tr><th>입주 가능일</th><td>2026-12-15</td></tr><tr><th>주차</th><td>총 -대(가구 당 -대)</td></tr><tr><th>건축물 용도</th><td>공동주택</td></tr><tr><th>사용승인일</th><td>2012-10-25</td></tr><tr><th>연락처</th><td>NEW한신공인중개사사무소 · <a href="tel:01027024766">010-2702-4766</a></td></tr></table>
+  
+  <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="a2bccc63e3a5451e989fcff1ad29e5bc"><button type="submit" class="btn lh">LH 원본 보기</button></form>
+  <a class="btn" href="https://map.kakao.com/link/roadview/35.249759,129.210577" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
+  </div><div class="m-right">
+  <div class="nophoto">LH에 사진 없음</div>
+  <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
+  <div class="rv" data-lat="35.2497588188204" data-lng="129.210577362071" data-link="https://map.kakao.com/link/roadview/35.249759,129.210577"><div class="rv-in"></div>
+  <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
+  </div></div>
+</section><section class="card m" id="m3" data-n="3" data-dep="700010" data-supply="59.51" data-ktx="40" data-sj="80">
+  <div class="m-h"><span class="rank">3</span><div><h2>월세 보증금 7,000만 · 월세 10만</h2>
+  <div class="tags"><span class="tag">공급 18.0평 · 전용 18.0평</span></div></div></div>
+  <p class="line">다가구 · 부산 영도구 청학동 84-18 · 2층 / 전체 5층 · 2012년 사용승인 · 관리비 10만원 · 방 3·욕실 2</p><p class="hl">“전,월세임대”</p>
+  <div class="m-body"><div class="m-left">
+  <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
+  <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 없음 · 약 40분</b> <span class="sub">(도보 12분 · 나상가 정류장 버스 88-1A에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.086415,129.063342/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 1번 · 약 1시간 20분</b> <span class="sub">(도보 21분 · 일신마리나아파트 정류장 버스 9에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.086415,129.063342/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
+  <table class="info"><tr><th>방향</th><td>북동향 (거실 기준)</td></tr><tr><th>입주 가능일</th><td>2026-01-01 (즉시입주)</td></tr><tr><th>주차</th><td>총 5 대 (가구 당 0.5 대)</td></tr><tr><th>건축물 용도</th><td>공동주택</td></tr><tr><th>사용승인일</th><td>2012-08-21</td></tr><tr><th>동</th><td>1 동</td></tr><tr><th>연락처</th><td>우리공인중개사사무소 · <a href="tel:0514031995">051-403-1995</a></td></tr></table>
+  
+  <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="06a4fe11149046819e0f21873b3eec52"><button type="submit" class="btn lh">LH 원본 보기</button></form>
+  <a class="btn" href="https://map.kakao.com/link/roadview/35.086415,129.063342" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
+  </div><div class="m-right">
+  <div class="nophoto">LH에 사진 없음</div>
+  <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
+  <div class="rv" data-lat="35.0864154656487" data-lng="129.063342030123" data-link="https://map.kakao.com/link/roadview/35.086415,129.063342"><div class="rv-in"></div>
+  <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
+  </div></div>
+</section><section class="card m" id="m4" data-n="4" data-dep="770000" data-supply="74.0" data-ktx="38" data-sj="117">
+  <div class="m-h"><span class="rank">4</span><div><h2>전세 7,700만 · 월세 없음</h2>
+  <div class="tags"><span class="tag">공급 22.4평 · 전용 21.4평</span><span class="tag dup">같은 주소·같은 가격 매물이 하나 더 있어요(5번)</span></div></div></div>
+  <p class="line">아파트 · 부산 사하구 괴정동 1073-3 · 2층 / 전체 2층 · 2010년 사용승인 · 관리비 없음 · 방 3·욕실 1</p><p class="hl">“lh 가능한 전세”</p>
+  <div class="m-body"><div class="m-left">
+  <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
+  <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 없음 · 약 38분</b> <span class="sub">(도보 20분 · 사하역(1호선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.105542,128.984660/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 없음 · 약 1시간 57분</b> <span class="sub">(도보 23분 · 사하역 정류장 버스 1001에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.105542,128.984660/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
+  <table class="info"><tr><th>방향</th><td>남향 (거실 기준)</td></tr><tr><th>입주 가능일</th><td>2027-02-05 (즉시입주)</td></tr><tr><th>주차</th><td>총 -대(가구 당 -대)</td></tr><tr><th>건축물 용도</th><td>단독주택</td></tr><tr><th>사용승인일</th><td>2010-10-02</td></tr><tr><th>동</th><td>a 동</td></tr><tr><th>연락처</th><td>잘되는부동산 · <a href="tel:0519462580">051-946-2580</a></td></tr></table>
+  <details class="desc"><summary>중개사 설명 펼치기</summary><p>lh 가능한 전세</p></details>
+  <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="3940dc71f18a4494b04050e748b2f4b5"><button type="submit" class="btn lh">LH 원본 보기</button></form>
+  <a class="btn" href="https://map.kakao.com/link/roadview/35.105542,128.984660" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
+  </div><div class="m-right">
+  <div class="nophoto">LH에 사진 없음</div>
+  <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
+  <div class="rv" data-lat="35.1055418282542" data-lng="128.984659729801" data-link="https://map.kakao.com/link/roadview/35.105542,128.984660"><div class="rv-in"></div>
+  <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
+  </div></div>
+</section><section class="card m" id="m5" data-n="5" data-dep="770000" data-supply="70.65" data-ktx="38" data-sj="117">
+  <div class="m-h"><span class="rank">5</span><div><h2>전세 7,700만 · 월세 없음</h2>
+  <div class="tags"><span class="tag">공급 21.4평 · 전용 21.4평</span><span class="tag dup">같은 주소·같은 가격 매물이 하나 더 있어요(4번)</span></div></div></div>
+  <p class="line">단독 · 부산 사하구 괴정동 1073-3 · 2층 / 전체 2층 · 2010년 사용승인 · 관리비 없음 · 방 3·욕실 1</p><p class="hl">“lh 가능한 전세”</p>
+  <div class="m-body"><div class="m-left">
+  <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
+  <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 없음 · 약 38분</b> <span class="sub">(도보 20분 · 사하역(1호선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.105542,128.984660/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 없음 · 약 1시간 57분</b> <span class="sub">(도보 23분 · 사하역 정류장 버스 1001에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.105542,128.984660/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
+  <table class="info"><tr><th>방향</th><td>남향 (거실 기준)</td></tr><tr><th>입주 가능일</th><td>2027-02-05</td></tr><tr><th>주차</th><td>총 -대(가구 당 -대)</td></tr><tr><th>건축물 용도</th><td>단독주택</td></tr><tr><th>사용승인일</th><td>2010-10-02</td></tr><tr><th>동</th><td>A 동</td></tr><tr><th>연락처</th><td>신세계공인중개사사무소 · <a href="tel:0512035118">051-203-5118</a></td></tr></table>
+  <details class="desc"><summary>중개사 설명 펼치기</summary><p>lh 가능한 전세</p></details>
+  <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="043f39eb2f034761b78aaec634f15b7d"><button type="submit" class="btn lh">LH 원본 보기</button></form>
+  <a class="btn" href="https://map.kakao.com/link/roadview/35.105542,128.984660" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
+  </div><div class="m-right">
+  <div class="nophoto">LH에 사진 없음</div>
+  <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
+  <div class="rv" data-lat="35.1055418282542" data-lng="128.984659729801" data-link="https://map.kakao.com/link/roadview/35.105542,128.984660"><div class="rv-in"></div>
+  <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
+  </div></div>
+</section><section class="card m" id="m6" data-n="6" data-dep="800000" data-supply="62.7" data-ktx="87" data-sj="67">
+  <div class="m-h"><span class="rank">6</span><div><h2>전세 8,000만 · 월세 없음</h2>
+  <div class="tags"><span class="tag">공급 19.0평 · 전용 15.0평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
+  <p class="line">단독 · 부산 기장군 정관읍 모전리 743-1 · 2층 / 전체 3층 · 2011년 사용승인 · 관리비 3만원 · 방 2·욕실 1</p><p class="hl">“모전리 귀한 전세가능 매물”</p>
+  <div class="m-body"><div class="m-left">
+  <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
+  <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 1번 · 약 1시간 27분</b> <span class="sub">(도보 14분 · 현진에버빌후문사거리 정류장 버스 3008에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.336246,129.168362/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 2번 · 약 1시간 7분</b> <span class="sub">(도보 17분 · 현진에버빌후문사거리 정류장 버스 3008에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.336246,129.168362/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
+  <table class="info"><tr><th>방향</th><td>북동향 (거실 기준)</td></tr><tr><th>입주 가능일</th><td>2027-01-19</td></tr><tr><th>주차</th><td>총 4 대 (가구 당 1 대)</td></tr><tr><th>건축물 용도</th><td>단독주택</td></tr><tr><th>사용승인일</th><td>2011-10-05</td></tr><tr><th>동</th><td>1 동</td></tr><tr><th>연락처</th><td>비앤제이 공인중개사 사무소 · <a href="tel:0517280766">051-728-0766</a></td></tr></table>
+  <details class="desc"><summary>중개사 설명 펼치기</summary><p>모전리에 귀한 LH전세대출 가능물건입니다. 방2개 화장실 1개 베란다가 넓게 조성되어 있어요.</p></details>
+  <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="99114ad039f047968c12907e508c1da4"><button type="submit" class="btn lh">LH 원본 보기</button></form>
+  <a class="btn" href="https://map.kakao.com/link/roadview/35.336246,129.168362" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
+  </div><div class="m-right">
+  <div class="nophoto">LH에 사진 없음</div>
+  <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
+  <div class="rv" data-lat="35.3362460142785" data-lng="129.168361655022" data-link="https://map.kakao.com/link/roadview/35.336246,129.168362"><div class="rv-in"></div>
+  <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
+  </div></div>
+</section><section class="card m" id="m7" data-n="7" data-dep="800010" data-supply="105.86" data-ktx="85" data-sj="57">
+  <div class="m-h"><span class="rank">7</span><div><h2>월세 보증금 8,000만 · 월세 10만</h2>
+  <div class="tags"><span class="tag">공급 32.0평 · 전용 18.2평</span></div></div></div>
+  <p class="line">다가구 · 부산광역시 기장군 정관읍 방곡리 390-7 · 3층 / 전체 4층 · 2017년 사용승인 · 관리비 없음 · 방 2·욕실 1</p><p class="hl">“3층, 60m², 관리비 없음”</p>
+  <div class="m-body"><div class="m-left">
+  <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
+  <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 1번 · 약 1시간 25분</b> <span class="sub">(도보 22분 · LH4단지 정류장 버스 106에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.326157,129.190211/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 2번 · 약 57분</b> <span class="sub">(도보 21분 · 옛터어린이공원입구 정류장 버스 3008에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.326157,129.190211/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
+  <table class="info"><tr><th>방향</th><td>북향 (안방 기준)</td></tr><tr><th>입주 가능일</th><td>2026-12-06</td></tr><tr><th>주차</th><td>총 7 대 (가구 당 0 대)</td></tr><tr><th>건축물 용도</th><td>단독주택</td></tr><tr><th>사용승인일</th><td>2017-07-07</td></tr><tr><th>연락처</th><td>다방 매물이라 연락처는 <a href="https://www.dabangapp.com/room/6b04f2277ad9ce2331f64eb3" target="_blank" rel="noopener">다방</a>에서 확인</td></tr></table>
+  <details class="desc"><summary>중개사 설명 펼치기</summary><p>✨ [직접 확인하고 정성스레 촬영한 100% 안심 실매물!] ✨
+안녕하세요! 정관읍 방곡리에 위치한 예쁜 집 전문 『 창조부동산 』입니다 🏡💖
+저희가 직접 현장을 찾아가 꼼꼼히 들여다보고
+사진으로 담아온 100% 믿을 수 있는 실매물입니다!
+허위매물 걱정 없이 편하게 문의해 주세요 꼼꼼하게 안내해 드릴게요 ☺️🌷
+───────────────────────
+🎀 [이 집의 심쿵 포인트!]
+• 위치 : 기장군 정관읍 방곡리 (편의시설 가깝고 살기 좋아요 ☕️)
+• 구조 : 방2+거실1+화장실+세탁실
+• 입주 : 26.12.06이후 입주가능🔑
+• 주차 : 주차 가능 / 1대 가능 🚗
+• 추천 : LH가능/민간임대주택등록된 집으로 임대인이 전세반환보증보험가입해줌/ 거실과 주방의 확실한 분리구조로 거실을 넓게 사용가능/
+준신축급으로 깨끗한 집
+───────────────────────
+🏡 [상세 정보 미리보기]
+• 금액 : 보증금 8,000만원 / 월세 10만원 (관리비 없음.)
+• 관리비 포함 : [없음.]
+• 옵션 : [에어컨1대 🧺]
+───────────────────────
+🎁 &quot;혹시 이 집이 100% 마음에 쏙 들지 않으셔도 걱정 마세요!&quot;
+언제든 원하시는 조건(보증금, 위치, 이사날짜 등)만 말씀해 주시면,
+정관읍 인근 예쁘고 조건 좋은 집들을 싹- 찾아 모아서 함께 안내해 드려요 🎈
+내 집 구한다는 마음으로 정성껏 찾아드릴게요!
+───────────────────────
+💌 [문의 &amp; 방문 안내]
+궁금하신 점은 언제든 편하게 문자나 전화 주세요! 친절하게 안내해 드릴게요 🌷
+• 상호 : 창조공인중개사사무소
+• 위치 : 부산광역시 기장군 정관읍 구연방곡로 83
+• 대표공인중개사 : 김은정
+• 문의전화 : 010-8200-2654</p></details>
+  <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="3cb0a9bca04f4b2a91ac79a9e16b2850"><button type="submit" class="btn lh">LH 원본 보기</button></form>
+  <a class="btn" href="https://map.kakao.com/link/roadview/35.326157,129.190211" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
+  </div><div class="m-right">
+  <div class="nophoto">LH에 사진 없음 · <a href="https://www.dabangapp.com/room/6b04f2277ad9ce2331f64eb3" target="_blank" rel="noopener">다방에서 사진 보기 ›</a></div>
+  <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
+  <div class="rv" data-lat="35.326156858" data-lng="129.1902114866" data-link="https://map.kakao.com/link/roadview/35.326157,129.190211"><div class="rv-in"></div>
+  <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
+  </div></div>
+</section><section class="card m" id="m8" data-n="8" data-dep="800010" data-supply="57.59" data-ktx="43" data-sj="54">
+  <div class="m-h"><span class="rank">8</span><div><h2>월세 보증금 8,000만 · 월세 10만</h2>
+  <div class="tags"><span class="tag">공급 17.4평 · 전용 13.1평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
+  <p class="line">오피스텔 · 부산 동래구 온천동 1446-53 · 저층 / 전체 6층 · 2012년 사용승인 · 관리비 8만원 · 방 2·욕실 1</p><p class="hl">“미남역세권 조용한 o/t”</p>
+  <div class="m-body"><div class="m-left">
+  <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
+  <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 없음 · 약 43분</b> <span class="sub">(도보 21분 · 동래역(1호선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.205068,129.070858/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 2번 · 약 54분</b> <span class="sub">(도보 25분 · 광혜병원.미남교차로 정류장 버스 44, 200, 307에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.205068,129.070858/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
+  <table class="info"><tr><th>방향</th><td>서향 (거실 기준)</td></tr><tr><th>입주 가능일</th><td>2027-02-15</td></tr><tr><th>주차</th><td>총 -대(가구 당 -대)</td></tr><tr><th>건축물 용도</th><td>주거용오피스텔</td></tr><tr><th>사용승인일</th><td>2012-09-12</td></tr><tr><th>동</th><td>1 동</td></tr><tr><th>연락처</th><td>금바치공인중개사사무소 · <a href="tel:0519778572">051-977-8572</a></td></tr></table>
+  <details class="desc"><summary>중개사 설명 펼치기</summary><p>미남역세권 조용한 o/t</p></details>
+  <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="ea8bdee6d3ee4600baf3d056e281033e"><button type="submit" class="btn lh">LH 원본 보기</button></form>
+  <a class="btn" href="https://map.kakao.com/link/roadview/35.205068,129.070858" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
+  </div><div class="m-right">
+  <div class="nophoto">LH에 사진 없음</div>
+  <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
+  <div class="rv" data-lat="35.2050678736833" data-lng="129.070857864285" data-link="https://map.kakao.com/link/roadview/35.205068,129.070858"><div class="rv-in"></div>
+  <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
+  </div></div>
+</section><section class="card m" id="m9" data-n="9" data-dep="810010" data-supply="62.61" data-ktx="8" data-sj="85">
+  <div class="m-h"><span class="rank">9</span><div><h2>월세 보증금 8,100만 · 월세 10만</h2>
+  <div class="tags"><span class="tag">공급 18.9평 · 전용 8.7평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
+  <p class="line">오피스텔 · 부산 동구 초량동 1226 · 고층 / 전체 16층 · 2020년 준공 · 관리비 12만원(전기료,수도 포함) · 방 1·욕실 1</p><p class="hl">“1.즉시입주가능 2.바다뷰 3.주차가능 4.깨끗하게관리된호실입니다.”</p>
+  <div class="m-body"><div class="m-left">
+  <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
+  <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 없음 · 약 8분</b> <span class="sub">(도보 6분 · 초량역3번출구 정류장 버스 87, 508에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.121213,129.041661/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 없음 · 약 1시간 25분</b> <span class="sub">(도보 15분 · 초량역.초량교차로 정류장 버스 1001에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.121213,129.041661/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
+  <table class="info"><tr><th>방향</th><td>남동향 (거실 기준)</td></tr><tr><th>입주 가능일</th><td>2026-12-28</td></tr><tr><th>주차</th><td>총 1119 대 (가구 당 0 대)</td></tr><tr><th>건축물 용도</th><td>주거용오피스텔</td></tr><tr><th>준공인가일</th><td>2020-02-27</td></tr><tr><th>동</th><td>104 동</td></tr><tr><th>연락처</th><td>코끼리부동산중개초량범양레우스 · <a href="tel:0514638949">051-463-8949</a></td></tr></table>
+  <details class="desc"><summary>중개사 설명 펼치기</summary><p>안녕하세요.♡ 부동산중개업 경력 20년으로 부동산중개, 부동산경매, 분양권, 재개발 재건축 입주권, 상가/오피스텔/생활형숙박시설 매매, 임대 컨설팅 등 부동산중개업과 관련된 다양한 경험을 보유하고 있는 초량지하철역 9번 출구 도보 3분에 위치한 ⛧코끼리부동산 중개사 소장입니다. 고객님의 소중한 재산인 부동산을 유지하고 관리해 드리며 부동산의 매매, 임대를 원할 시 빠르고 정확하게 진행해 드리겠습니다.!!
+초량범양레우스아파트 상가 1층에 위치한 ⛧코끼리부동산입니다.
+(초량지하철역9번출구. 도보5분. 인창요양병원 정문 맞은편 위치)
+*수도세, 전기세는 관리비에 포함, 세대별 사용량에 따라 부과됩니다.
+-도시가스는 별도 부과 입니다.
+-입주문의 ⛧코끼리부동산중개초량범양레우스
+-방문 전화 시, 계약 시 주차장 안내 가능합니다. ( 사무실 주차장 有)
+☎ 010.2073.8989 / 051) 463.8949 (팔구사구) ☎
+범양레우스센트럴베이 건축물대장상 계획주차대수는 총 1,119대 입니다.</p></details>
+  <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="c98c59bc7b0c4c9ea5b2302b3702a9d0"><button type="submit" class="btn lh">LH 원본 보기</button></form>
+  <a class="btn" href="https://map.kakao.com/link/roadview/35.121213,129.041661" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
+  </div><div class="m-right">
+  <div class="nophoto">LH에 사진 없음</div>
+  <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
+  <div class="rv" data-lat="35.121213153349" data-lng="129.041661018536" data-link="https://map.kakao.com/link/roadview/35.121213,129.041661"><div class="rv-in"></div>
+  <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
+  </div></div>
+</section><section class="card m" id="m10" data-n="10" data-dep="900000" data-supply="94.27" data-ktx="66" data-sj="66">
+  <div class="m-h"><span class="rank">10</span><div><h2>전세 9,000만 · 월세 없음</h2>
+  <div class="tags"><span class="tag">공급 28.5평 · 전용 16.4평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
+  <p class="line">다세대 · 부산 해운대구 재송동 1158-58 · 4층 / 전체 4층 · 2018년 사용승인 · 관리비 10만원 · 방 2·욕실 1</p><p class="hl">“쓰리룸”</p>
+  <div class="m-body"><div class="m-left">
+  <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
+  <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 1번 · 약 1시간 6분</b> <span class="sub">(도보 17분 · 재송그린아파트 정류장 버스 144에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.190281,129.131844/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 1번 · 약 1시간 6분</b> <span class="sub">(도보 18분 · 재송그린아파트 정류장 버스 115-1에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.190281,129.131844/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
+  <table class="info"><tr><th>방향</th><td>남동향 (거실 기준)</td></tr><tr><th>입주 가능일</th><td>2026-12-12</td></tr><tr><th>주차</th><td>총 4 대 (가구 당 1 대)</td></tr><tr><th>건축물 용도</th><td>공동주택</td></tr><tr><th>사용승인일</th><td>2018-06-15</td></tr><tr><th>동</th><td>1 동</td></tr><tr><th>연락처</th><td>지음공인중개사사무소 · <a href="tel:0519114843">051-911-4843</a></td></tr></table>
+  
+  <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="fa9d6f5574ae4afba4441974e6a75348"><button type="submit" class="btn lh">LH 원본 보기</button></form>
+  <a class="btn" href="https://map.kakao.com/link/roadview/35.190281,129.131844" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
+  </div><div class="m-right">
+  <div class="nophoto">LH에 사진 없음</div>
+  <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
+  <div class="rv" data-lat="35.1902814004467" data-lng="129.131843590065" data-link="https://map.kakao.com/link/roadview/35.190281,129.131844"><div class="rv-in"></div>
+  <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
+  </div></div>
+</section><section class="card m" id="m11" data-n="11" data-dep="900000" data-supply="59.63" data-ktx="50" data-sj="86">
+  <div class="m-h"><span class="rank">11</span><div><h2>전세 9,000만 · 월세 없음</h2>
+  <div class="tags"><span class="tag">공급 18.0평 · 전용 9.9평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
+  <p class="line">오피스텔 · 부산 사상구 모라동 1375-1 · 저층 / 전체 20층 · 2020년 사용승인 · 관리비 8만원 · 방 1·욕실 1</p><p class="hl">“원룸형 오피스텔 전세”</p>
+  <div class="m-body"><div class="m-left">
+  <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
+  <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 1번 · 약 50분</b> <span class="sub">(도보 19분 · 모라역(2호선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.190528,128.984132/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 1번 · 약 1시간 26분</b> <span class="sub">(도보 22분 · 모라역(2호선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.190528,128.984132/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
+  <table class="info"><tr><th>방향</th><td>북서향 (기타 기준)</td></tr><tr><th>입주 가능일</th><td>2027-01-26</td></tr><tr><th>주차</th><td>총 -대(가구 당 -대)</td></tr><tr><th>건축물 용도</th><td>주거용오피스텔</td></tr><tr><th>사용승인일</th><td>2020-12-16</td></tr><tr><th>동</th><td>101 동</td></tr><tr><th>연락처</th><td>킹부동산중개사무소 · <a href="tel:0513058288">051-305-8288</a></td></tr></table>
+  <details class="desc"><summary>중개사 설명 펼치기</summary><p>모라역 가까운 신축급의 원룸형 구조의 오피스텔입니다.
+현재 임차인 있으며 2027년1월26일 입주가능합니다.
+막힘없고 밝아요</p></details>
+  <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="fc47e3673cfd4e9c86d87f163a9b2404"><button type="submit" class="btn lh">LH 원본 보기</button></form>
+  <a class="btn" href="https://map.kakao.com/link/roadview/35.190528,128.984132" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
+  </div><div class="m-right">
+  <div class="ph-part"><h3>사진 <span class="cnt">8장 · 출처 LH 전세임대포털</span></h3><div class="ph-grid"><figure class="ph"><a href="https://jeonse.lh.or.kr/upload//ad/rm/ruin1000/fc47e3673cfd4e9c86d87f163a9b2404/img_f9d472de-5e4c-4129-8e56-94eba630e8b61796290140827.jpg" target="_blank" rel="noopener" data-lb="m11" data-title="11번 매물 사진 1" data-sub="부산 사상구 모라동 1375-1" data-src="LH 전세임대포털" data-url=""><img src="https://jeonse.lh.or.kr/upload//ad/rm/ruin1000/fc47e3673cfd4e9c86d87f163a9b2404/img_f9d472de-5e4c-4129-8e56-94eba630e8b61796290140827.jpg" alt="11번 매물 사진 1" loading="lazy" decoding="async" onerror="this.closest('.ph-part').classList.add('broken')"></a></figure><figure class="ph"><a href="https://jeonse.lh.or.kr/upload//ad/rm/ruin1000/fc47e3673cfd4e9c86d87f163a9b2404/img_8dc4b9a7-6e2c-4879-9952-1577172e1e0b1796290140827.jpg" target="_blank" rel="noopener" data-lb="m11" data-title="11번 매물 사진 2" data-sub="부산 사상구 모라동 1375-1" data-src="LH 전세임대포털" data-url=""><img src="https://jeonse.lh.or.kr/upload//ad/rm/ruin1000/fc47e3673cfd4e9c86d87f163a9b2404/img_8dc4b9a7-6e2c-4879-9952-1577172e1e0b1796290140827.jpg" alt="11번 매물 사진 2" loading="lazy" decoding="async" onerror="this.closest('.ph-part').classList.add('broken')"></a></figure><figure class="ph"><a href="https://jeonse.lh.or.kr/upload//ad/rm/ruin1000/fc47e3673cfd4e9c86d87f163a9b2404/img_a96616d6-f1f0-47de-af07-bafee63c647d1796290140827.jpg" target="_blank" rel="noopener" data-lb="m11" data-title="11번 매물 사진 3" data-sub="부산 사상구 모라동 1375-1" data-src="LH 전세임대포털" data-url=""><img src="https://jeonse.lh.or.kr/upload//ad/rm/ruin1000/fc47e3673cfd4e9c86d87f163a9b2404/img_a96616d6-f1f0-47de-af07-bafee63c647d1796290140827.jpg" alt="11번 매물 사진 3" loading="lazy" decoding="async" onerror="this.closest('.ph-part').classList.add('broken')"></a></figure><figure class="ph"><a href="https://jeonse.lh.or.kr/upload//ad/rm/ruin1000/fc47e3673cfd4e9c86d87f163a9b2404/img_003d574a-18a0-4ed8-91a2-6e4adf9c9fe51796290140827.jpg" target="_blank" rel="noopener" data-lb="m11" data-title="11번 매물 사진 4" data-sub="부산 사상구 모라동 1375-1" data-src="LH 전세임대포털" data-url=""><img src="https://jeonse.lh.or.kr/upload//ad/rm/ruin1000/fc47e3673cfd4e9c86d87f163a9b2404/img_003d574a-18a0-4ed8-91a2-6e4adf9c9fe51796290140827.jpg" alt="11번 매물 사진 4" loading="lazy" decoding="async" onerror="this.closest('.ph-part').classList.add('broken')"></a></figure><figure class="ph"><a href="https://jeonse.lh.or.kr/upload//ad/rm/ruin1000/fc47e3673cfd4e9c86d87f163a9b2404/img_f974e21f-e4b5-483a-a9bb-c69a9cc59e821796290140827.jpg" target="_blank" rel="noopener" data-lb="m11" data-title="11번 매물 사진 5" data-sub="부산 사상구 모라동 1375-1" data-src="LH 전세임대포털" data-url=""><img src="https://jeonse.lh.or.kr/upload//ad/rm/ruin1000/fc47e3673cfd4e9c86d87f163a9b2404/img_f974e21f-e4b5-483a-a9bb-c69a9cc59e821796290140827.jpg" alt="11번 매물 사진 5" loading="lazy" decoding="async" onerror="this.closest('.ph-part').classList.add('broken')"></a></figure><figure class="ph"><a href="https://jeonse.lh.or.kr/upload//ad/rm/ruin1000/fc47e3673cfd4e9c86d87f163a9b2404/img_5f51d141-9d98-4caf-9ef8-738caf9502111796290140827.jpg" target="_blank" rel="noopener" data-lb="m11" data-title="11번 매물 사진 6" data-sub="부산 사상구 모라동 1375-1" data-src="LH 전세임대포털" data-url=""><img src="https://jeonse.lh.or.kr/upload//ad/rm/ruin1000/fc47e3673cfd4e9c86d87f163a9b2404/img_5f51d141-9d98-4caf-9ef8-738caf9502111796290140827.jpg" alt="11번 매물 사진 6" loading="lazy" decoding="async" onerror="this.closest('.ph-part').classList.add('broken')"></a></figure><figure class="ph"><a href="https://jeonse.lh.or.kr/upload//ad/rm/ruin1000/fc47e3673cfd4e9c86d87f163a9b2404/img_5dec89f2-1b29-4d4d-a1c7-9f2b664ab22c1796290140827.jpg" target="_blank" rel="noopener" data-lb="m11" data-title="11번 매물 사진 7" data-sub="부산 사상구 모라동 1375-1" data-src="LH 전세임대포털" data-url=""><img src="https://jeonse.lh.or.kr/upload//ad/rm/ruin1000/fc47e3673cfd4e9c86d87f163a9b2404/img_5dec89f2-1b29-4d4d-a1c7-9f2b664ab22c1796290140827.jpg" alt="11번 매물 사진 7" loading="lazy" decoding="async" onerror="this.closest('.ph-part').classList.add('broken')"></a></figure><figure class="ph"><a href="https://jeonse.lh.or.kr/upload//ad/rm/ruin1000/fc47e3673cfd4e9c86d87f163a9b2404/img_22c5455a-72b0-4ff9-83b3-04216d2829f31796290140827.jpg" target="_blank" rel="noopener" data-lb="m11" data-title="11번 매물 사진 8" data-sub="부산 사상구 모라동 1375-1" data-src="LH 전세임대포털" data-url=""><img src="https://jeonse.lh.or.kr/upload//ad/rm/ruin1000/fc47e3673cfd4e9c86d87f163a9b2404/img_22c5455a-72b0-4ff9-83b3-04216d2829f31796290140827.jpg" alt="11번 매물 사진 8" loading="lazy" decoding="async" onerror="this.closest('.ph-part').classList.add('broken')"></a></figure></div><p class="ph-broken">사진을 못 불러왔어요 · 아래 'LH 원본 보기'에서 확인하세요</p><button type="button" class="more-btn" hidden></button></div>
+  <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
+  <div class="rv" data-lat="35.1905282867507" data-lng="128.984131751761" data-link="https://map.kakao.com/link/roadview/35.190528,128.984132"><div class="rv-in"></div>
+  <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
+  </div></div>
+</section><section class="card m" id="m12" data-n="12" data-dep="900010" data-supply="78.87" data-ktx="47" data-sj="97">
+  <div class="m-h"><span class="rank">12</span><div><h2>반전세 보증금 9,000만 · 월세 10만</h2>
+  <div class="tags"><span class="tag">공급 23.9평 · 전용 19.2평</span></div></div></div>
+  <p class="line">다세대 · 부산 동래구 온천동 1116-26 · 저층 / 전체 5층 · 2012년 사용승인 · 관리비 7만원 · 방 3·욕실 2</p><p class="hl">“공기좋은 입지 빌라”</p>
+  <div class="m-body"><div class="m-left">
+  <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
+  <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 1번 · 약 47분</b> <span class="sub">(도보 11분 · 온천슈퍼 정류장 마을버스 동래구3에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.212213,129.063331/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 없음 · 약 1시간 37분</b> <span class="sub">(도보 22분 · 화신아파트 정류장 버스 200에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.212213,129.063331/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
+  <table class="info"><tr><th>방향</th><td>동향 (거실 기준)</td></tr><tr><th>입주 가능일</th><td>2026-12-31</td></tr><tr><th>주차</th><td>총 7 대 (가구 당 1 대)</td></tr><tr><th>건축물 용도</th><td>공동주택</td></tr><tr><th>사용승인일</th><td>2012-11-20</td></tr><tr><th>연락처</th><td>동남부동산중개사무소 · <a href="tel:01074641064">010-7464-1064</a></td></tr></table>
+  <details class="desc"><summary>중개사 설명 펼치기</summary><p>방3, 욕실2</p></details>
+  <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="59d3fe9a1ed64d20807deadb9a1bc282"><button type="submit" class="btn lh">LH 원본 보기</button></form>
+  <a class="btn" href="https://map.kakao.com/link/roadview/35.212213,129.063331" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
+  </div><div class="m-right">
+  <div class="nophoto">LH에 사진 없음</div>
+  <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
+  <div class="rv" data-lat="35.2122131771104" data-lng="129.063330846343" data-link="https://map.kakao.com/link/roadview/35.212213,129.063331"><div class="rv-in"></div>
+  <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
+  </div></div>
+</section><section class="card m" id="m13" data-n="13" data-dep="900010" data-supply="73.29" data-ktx="45" data-sj="48">
+  <div class="m-h"><span class="rank">13</span><div><h2>월세 보증금 9,000만 · 월세 10만</h2>
+  <div class="tags"><span class="tag">공급 22.2평 · 전용 22.2평</span></div></div></div>
+  <p class="line">다가구 · 부산 연제구 거제동 760-34 · 4층 / 전체 5층 · 2014년 사용승인 · 관리비 2만원 · 방 2·욕실 1</p><p class="hl">“LH 전세임대 가능, 4층 전체를 쓰는 양쪽 베란다 투룸”</p>
+  <div class="m-body"><div class="m-left">
+  <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
+  <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 없음 · 약 45분</b> <span class="sub">(도보 10분 · 동해선거제해맞이역 정류장 버스 43에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.180239,129.065723/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 1번 · 약 48분</b> <span class="sub">(도보 20분 · 거제해맞이역(동해선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.180239,129.065723/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
+  <table class="info"><tr><th>방향</th><td>서향 (거실 기준)</td></tr><tr><th>입주 가능일</th><td>2026-12-09 (즉시입주)</td></tr><tr><th>주차</th><td>총 3 대 (가구 당 0 대)</td></tr><tr><th>건축물 용도</th><td>단독주택</td></tr><tr><th>사용승인일</th><td>2014-06-13</td></tr><tr><th>동</th><td>1 동</td></tr><tr><th>연락처</th><td>더공인중개사사무소 · <a href="tel:01051838797">010-5183-8797</a></td></tr></table>
+  <details class="desc"><summary>중개사 설명 펼치기</summary><p>안녕하세요. 더부동산 신소장입니다.
+LH 전세임대 가능 주택을 찾는 분께 소개드리는 거제동 다가구주택입니다.
+한 층 전체를 한 가구가 사용합니다. 큰방과 작은방이 거실을 사이에 두고 나뉘어 있고, 양쪽에 베란다가 하나씩 있습니다. 주방 옆에는 별도 세탁실도 있습니다.
+- 보증금 9,000만 원 / 월세 10만 원
+- 관리비 월 2만 원
+- 면적 73.29㎡, 방 2개 · 욕실 1개
+- 서향, 주차 가능
+- 엘리베이터 없이 계단 이용
+- 2027년 1월 30일 이후 입주 협의 가능
+거제4동 행정복지센터 옆에 있습니다.
+LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따라 결정됩니다.
+방문은 보통 오후 6시 이후에 가능합니다. 편한 날짜를 말씀해 주시면 시간을 맞춰 안내해 드리겠습니다.
+☎ 신소장 010-5183-8797</p></details>
+  <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="9c6a496b91184f76a72c66de9951ceb4"><button type="submit" class="btn lh">LH 원본 보기</button></form>
+  <a class="btn" href="https://map.kakao.com/link/roadview/35.180239,129.065723" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
+  </div><div class="m-right">
+  <div class="ph-part"><h3>사진 <span class="cnt">3장 · 출처 LH 전세임대포털</span></h3><div class="ph-grid"><figure class="ph"><a href="https://jeonse.lh.or.kr/upload//ad/rm/sshoon1120/9c6a496b91184f76a72c66de9951ceb4/img_5f6204ae-c689-470d-87d1-1cda7e34ea7e1796784063921.png" target="_blank" rel="noopener" data-lb="m13" data-title="13번 매물 사진 1" data-sub="부산 연제구 거제동 760-34" data-src="LH 전세임대포털" data-url=""><img src="https://jeonse.lh.or.kr/upload//ad/rm/sshoon1120/9c6a496b91184f76a72c66de9951ceb4/img_5f6204ae-c689-470d-87d1-1cda7e34ea7e1796784063921.png" alt="13번 매물 사진 1" loading="lazy" decoding="async" onerror="this.closest('.ph-part').classList.add('broken')"></a></figure><figure class="ph"><a href="https://jeonse.lh.or.kr/upload//ad/rm/sshoon1120/9c6a496b91184f76a72c66de9951ceb4/img_2fe8839e-1626-475c-a9cc-d6a03cf7cdd91796784063921.png" target="_blank" rel="noopener" data-lb="m13" data-title="13번 매물 사진 2" data-sub="부산 연제구 거제동 760-34" data-src="LH 전세임대포털" data-url=""><img src="https://jeonse.lh.or.kr/upload//ad/rm/sshoon1120/9c6a496b91184f76a72c66de9951ceb4/img_2fe8839e-1626-475c-a9cc-d6a03cf7cdd91796784063921.png" alt="13번 매물 사진 2" loading="lazy" decoding="async" onerror="this.closest('.ph-part').classList.add('broken')"></a></figure><figure class="ph"><a href="https://jeonse.lh.or.kr/upload//ad/rm/sshoon1120/9c6a496b91184f76a72c66de9951ceb4/img_36d6db69-7e1b-4174-a5c8-1383a745cc5d1796784063921.png" target="_blank" rel="noopener" data-lb="m13" data-title="13번 매물 사진 3" data-sub="부산 연제구 거제동 760-34" data-src="LH 전세임대포털" data-url=""><img src="https://jeonse.lh.or.kr/upload//ad/rm/sshoon1120/9c6a496b91184f76a72c66de9951ceb4/img_36d6db69-7e1b-4174-a5c8-1383a745cc5d1796784063921.png" alt="13번 매물 사진 3" loading="lazy" decoding="async" onerror="this.closest('.ph-part').classList.add('broken')"></a></figure></div><p class="ph-broken">사진을 못 불러왔어요 · 아래 'LH 원본 보기'에서 확인하세요</p><button type="button" class="more-btn" hidden></button></div>
+  <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
+  <div class="rv" data-lat="35.1802388261632" data-lng="129.06572286213" data-link="https://map.kakao.com/link/roadview/35.180239,129.065723"><div class="rv-in"></div>
+  <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
+  </div></div>
+</section><section class="card m" id="m14" data-n="14" data-dep="950015" data-supply="60.15" data-ktx="27" data-sj="64">
+  <div class="m-h"><span class="rank">14</span><div><h2>반전세 보증금 9,500만 · 월세 15만</h2>
+  <div class="tags"><span class="tag">공급 18.2평 · 전용 9.0평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
+  <p class="line">오피스텔 · 부산 부산진구 부전동 474-51 · 12층 / 전체 19층 · 2019년 사용승인 · 관리비 10만원(전기료,수도 포함) · 방 1·욕실 1</p><p class="hl">“■LH가능 /서면역 도보4분 준신축 오피스텔■”</p>
+  <div class="m-body"><div class="m-left">
+  <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
+  <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 없음 · 약 27분</b> <span class="sub">(도보 17분 · 서면역(1호선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.159654,129.054945/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 1번 · 약 1시간 4분</b> <span class="sub">(도보 21분 · 서면역(2호선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.159654,129.054945/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
+  <table class="info"><tr><th>방향</th><td>남향 (거실 기준)</td></tr><tr><th>입주 가능일</th><td>2026-11-29</td></tr><tr><th>주차</th><td>총 204 대 (가구 당 1 대)</td></tr><tr><th>건축물 용도</th><td>주거용오피스텔</td></tr><tr><th>사용승인일</th><td>2019-04-05</td></tr><tr><th>동</th><td>1 동</td></tr><tr><th>연락처</th><td>예가부동산 · <a href="tel:01045406517">010-4540-6517</a></td></tr></table>
+  <details class="desc"><summary>중개사 설명 펼치기</summary><p>소장이 직접 현장안내부터 권리분석까지 진행합니다^^
+💁‍♀️예가부동산 중개사소장 T: 010-4540-6517💁‍♀️
+ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ
+■LH가능 /서면역 도보4분 준신축 오피스텔■
+🏷깔끔한 준신축 오피/ LH청년전세 추천매물
+📌즉시입주가능👌
+📌깔끔한 컨디션으로 서면 진경찰서 바로 앞이라 여성치안 우수한 안심귀가 추천매물
+📌보증금9500/월세15만원 OR 보증금9000/월세20만원 가능
+📌LH전액/ 청년버팀목/카카오뱅크/머물자리론등 다양한 전세자금 대출 가능
+📌보증보험 가입가능합니다
+📌부전.부암.전포등 서면 직장인 강추매물
+📌엘베있는 12층으로 탁트인 뷰가 우수
+🏡 LH가능/서면 오피스텔 준신축 매물
+*즉시입주 가능/LH전액 가능*
+📝깔끔한 내부컨디션/ 청년LH강추 매물!!!!
+*관리비 약 10만원/포함내역(공용관리비,개별수도,전기 포함/개별가스 별도)(직전3개월 평균*임대인 관리비 세목 미고지*관리규약에 따른 부과*
+🥇22년 LH전세임대 최다계약 부산,울산권 공인중개사 선정🥇</p></details>
+  <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="cf9fdbfb926a46efa702c7d49c1cfa6e"><button type="submit" class="btn lh">LH 원본 보기</button></form>
+  <a class="btn" href="https://map.kakao.com/link/roadview/35.159654,129.054945" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
+  </div><div class="m-right">
+  <div class="ph-part"><h3>사진 <span class="cnt">11장 · 출처 LH 전세임대포털</span></h3><div class="ph-grid"><figure class="ph"><a href="https://jeonse.lh.or.kr/upload//ad/rm/ap490115/cf9fdbfb926a46efa702c7d49c1cfa6e/img_a2b11169-e892-4e2f-8b14-44c55f2dc9a11795907709989.png" target="_blank" rel="noopener" data-lb="m14" data-title="14번 매물 사진 1" data-sub="부산 부산진구 부전동 474-51" data-src="LH 전세임대포털" data-url=""><img src="https://jeonse.lh.or.kr/upload//ad/rm/ap490115/cf9fdbfb926a46efa702c7d49c1cfa6e/img_a2b11169-e892-4e2f-8b14-44c55f2dc9a11795907709989.png" alt="14번 매물 사진 1" loading="lazy" decoding="async" onerror="this.closest('.ph-part').classList.add('broken')"></a></figure><figure class="ph"><a href="https://jeonse.lh.or.kr/upload//ad/rm/ap490115/cf9fdbfb926a46efa702c7d49c1cfa6e/img_e5a81aa5-4cc2-4def-997c-698bd7b5350f1795907709989.png" target="_blank" rel="noopener" data-lb="m14" data-title="14번 매물 사진 2" data-sub="부산 부산진구 부전동 474-51" data-src="LH 전세임대포털" data-url=""><img src="https://jeonse.lh.or.kr/upload//ad/rm/ap490115/cf9fdbfb926a46efa702c7d49c1cfa6e/img_e5a81aa5-4cc2-4def-997c-698bd7b5350f1795907709989.png" alt="14번 매물 사진 2" loading="lazy" decoding="async" onerror="this.closest('.ph-part').classList.add('broken')"></a></figure><figure class="ph"><a href="https://jeonse.lh.or.kr/upload//ad/rm/ap490115/cf9fdbfb926a46efa702c7d49c1cfa6e/img_d7a26cb6-a9a7-435d-8f61-e9635121caca1795907709989.png" target="_blank" rel="noopener" data-lb="m14" data-title="14번 매물 사진 3" data-sub="부산 부산진구 부전동 474-51" data-src="LH 전세임대포털" data-url=""><img src="https://jeonse.lh.or.kr/upload//ad/rm/ap490115/cf9fdbfb926a46efa702c7d49c1cfa6e/img_d7a26cb6-a9a7-435d-8f61-e9635121caca1795907709989.png" alt="14번 매물 사진 3" loading="lazy" decoding="async" onerror="this.closest('.ph-part').classList.add('broken')"></a></figure><figure class="ph"><a href="https://jeonse.lh.or.kr/upload//ad/rm/ap490115/cf9fdbfb926a46efa702c7d49c1cfa6e/img_68014a88-e11d-4af7-97a5-329b494da76a1795907709989.png" target="_blank" rel="noopener" data-lb="m14" data-title="14번 매물 사진 4" data-sub="부산 부산진구 부전동 474-51" data-src="LH 전세임대포털" data-url=""><img src="https://jeonse.lh.or.kr/upload//ad/rm/ap490115/cf9fdbfb926a46efa702c7d49c1cfa6e/img_68014a88-e11d-4af7-97a5-329b494da76a1795907709989.png" alt="14번 매물 사진 4" loading="lazy" decoding="async" onerror="this.closest('.ph-part').classList.add('broken')"></a></figure><figure class="ph"><a href="https://jeonse.lh.or.kr/upload//ad/rm/ap490115/cf9fdbfb926a46efa702c7d49c1cfa6e/img_bd6999db-6d32-475f-8f3c-64d5b2c8aadf1795907709989.png" target="_blank" rel="noopener" data-lb="m14" data-title="14번 매물 사진 5" data-sub="부산 부산진구 부전동 474-51" data-src="LH 전세임대포털" data-url=""><img src="https://jeonse.lh.or.kr/upload//ad/rm/ap490115/cf9fdbfb926a46efa702c7d49c1cfa6e/img_bd6999db-6d32-475f-8f3c-64d5b2c8aadf1795907709989.png" alt="14번 매물 사진 5" loading="lazy" decoding="async" onerror="this.closest('.ph-part').classList.add('broken')"></a></figure><figure class="ph"><a href="https://jeonse.lh.or.kr/upload//ad/rm/ap490115/cf9fdbfb926a46efa702c7d49c1cfa6e/img_5dba3086-7689-4ce3-a832-676ccb74a7851795907709990.png" target="_blank" rel="noopener" data-lb="m14" data-title="14번 매물 사진 6" data-sub="부산 부산진구 부전동 474-51" data-src="LH 전세임대포털" data-url=""><img src="https://jeonse.lh.or.kr/upload//ad/rm/ap490115/cf9fdbfb926a46efa702c7d49c1cfa6e/img_5dba3086-7689-4ce3-a832-676ccb74a7851795907709990.png" alt="14번 매물 사진 6" loading="lazy" decoding="async" onerror="this.closest('.ph-part').classList.add('broken')"></a></figure><figure class="ph"><a href="https://jeonse.lh.or.kr/upload//ad/rm/ap490115/cf9fdbfb926a46efa702c7d49c1cfa6e/img_8927f3b7-fe5d-40e5-9976-c9bc097255181795907709990.png" target="_blank" rel="noopener" data-lb="m14" data-title="14번 매물 사진 7" data-sub="부산 부산진구 부전동 474-51" data-src="LH 전세임대포털" data-url=""><img src="https://jeonse.lh.or.kr/upload//ad/rm/ap490115/cf9fdbfb926a46efa702c7d49c1cfa6e/img_8927f3b7-fe5d-40e5-9976-c9bc097255181795907709990.png" alt="14번 매물 사진 7" loading="lazy" decoding="async" onerror="this.closest('.ph-part').classList.add('broken')"></a></figure><figure class="ph"><a href="https://jeonse.lh.or.kr/upload//ad/rm/ap490115/cf9fdbfb926a46efa702c7d49c1cfa6e/img_c9bd956a-c2c1-425d-87a6-0efa4fe068d71795907709990.png" target="_blank" rel="noopener" data-lb="m14" data-title="14번 매물 사진 8" data-sub="부산 부산진구 부전동 474-51" data-src="LH 전세임대포털" data-url=""><img src="https://jeonse.lh.or.kr/upload//ad/rm/ap490115/cf9fdbfb926a46efa702c7d49c1cfa6e/img_c9bd956a-c2c1-425d-87a6-0efa4fe068d71795907709990.png" alt="14번 매물 사진 8" loading="lazy" decoding="async" onerror="this.closest('.ph-part').classList.add('broken')"></a></figure><figure class="ph"><a href="https://jeonse.lh.or.kr/upload//ad/rm/ap490115/cf9fdbfb926a46efa702c7d49c1cfa6e/img_28f72919-9960-4c6f-9233-b2de28f4767f1795907709990.png" target="_blank" rel="noopener" data-lb="m14" data-title="14번 매물 사진 9" data-sub="부산 부산진구 부전동 474-51" data-src="LH 전세임대포털" data-url=""><img src="https://jeonse.lh.or.kr/upload//ad/rm/ap490115/cf9fdbfb926a46efa702c7d49c1cfa6e/img_28f72919-9960-4c6f-9233-b2de28f4767f1795907709990.png" alt="14번 매물 사진 9" loading="lazy" decoding="async" onerror="this.closest('.ph-part').classList.add('broken')"></a></figure><figure class="ph"><a href="https://jeonse.lh.or.kr/upload//ad/rm/ap490115/cf9fdbfb926a46efa702c7d49c1cfa6e/img_24339211-02f7-45b1-ae4e-5ee732952d5f1795907709990.png" target="_blank" rel="noopener" data-lb="m14" data-title="14번 매물 사진 10" data-sub="부산 부산진구 부전동 474-51" data-src="LH 전세임대포털" data-url=""><img src="https://jeonse.lh.or.kr/upload//ad/rm/ap490115/cf9fdbfb926a46efa702c7d49c1cfa6e/img_24339211-02f7-45b1-ae4e-5ee732952d5f1795907709990.png" alt="14번 매물 사진 10" loading="lazy" decoding="async" onerror="this.closest('.ph-part').classList.add('broken')"></a></figure><figure class="ph"><a href="https://jeonse.lh.or.kr/upload//ad/rm/ap490115/cf9fdbfb926a46efa702c7d49c1cfa6e/img_a900b505-d14c-404b-a792-dc4b3a54cc4c1795907709990.png" target="_blank" rel="noopener" data-lb="m14" data-title="14번 매물 사진 11" data-sub="부산 부산진구 부전동 474-51" data-src="LH 전세임대포털" data-url=""><img src="https://jeonse.lh.or.kr/upload//ad/rm/ap490115/cf9fdbfb926a46efa702c7d49c1cfa6e/img_a900b505-d14c-404b-a792-dc4b3a54cc4c1795907709990.png" alt="14번 매물 사진 11" loading="lazy" decoding="async" onerror="this.closest('.ph-part').classList.add('broken')"></a></figure></div><p class="ph-broken">사진을 못 불러왔어요 · 아래 'LH 원본 보기'에서 확인하세요</p><button type="button" class="more-btn" hidden></button></div>
+  <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
+  <div class="rv" data-lat="35.1596536192719" data-lng="129.054945034016" data-link="https://map.kakao.com/link/roadview/35.159654,129.054945"><div class="rv-in"></div>
+  <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
+  </div></div>
+</section><section class="card m" id="m15" data-n="15" data-dep="1000015" data-supply="60.0" data-ktx="36" data-sj="80">
+  <div class="m-h"><span class="rank">15</span><div><h2>반전세 보증금 1억 · 월세 15만</h2>
+  <div class="tags"><span class="tag">공급 18.2평 · 전용 18.2평</span></div></div></div>
+  <p class="line">다세대 · 부산 연제구 연산동 649-4 · 5층 / 전체 5층 · 2012년 사용승인 · 관리비 15만원(인터넷,TV 포함) · 방 3·욕실 2</p><p class="hl">“LH 지원건”</p>
+  <div class="m-body"><div class="m-left">
+  <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
+  <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 없음 · 약 36분</b> <span class="sub">(도보 18분 · 연산역(1호선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.182760,129.086075/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 없음 · 약 1시간 20분</b> <span class="sub">(도보 14분 · 연일시장 정류장 버스 100-1에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.182760,129.086075/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
+  <table class="info"><tr><th>방향</th><td>남향 (거실 기준)</td></tr><tr><th>입주 가능일</th><td>2027-02-01</td></tr><tr><th>주차</th><td>총 10 대 (가구 당 0.5 대)</td></tr><tr><th>건축물 용도</th><td>공동주택</td></tr><tr><th>사용승인일</th><td>2012-12-28</td></tr><tr><th>동</th><td>1 동</td></tr><tr><th>연락처</th><td>소망공인중개사사무소 · <a href="tel:01097997921">010-9799-7921</a></td></tr></table>
+  <details class="desc"><summary>중개사 설명 펼치기</summary><p>*뷰 좋음, 뒷베란다 큼
+*엘베 무
+*주차가능
+*현 LH로 거주중
+*남향</p></details>
+  <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="b6733d40e7cd4fb8a444697f474bac9d"><button type="submit" class="btn lh">LH 원본 보기</button></form>
+  <a class="btn" href="https://map.kakao.com/link/roadview/35.182760,129.086075" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
+  </div><div class="m-right">
+  <div class="nophoto">LH에 사진 없음</div>
+  <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
+  <div class="rv" data-lat="35.182759856989" data-lng="129.086075248053" data-link="https://map.kakao.com/link/roadview/35.182760,129.086075"><div class="rv-in"></div>
+  <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
+  </div></div>
+</section><section class="card m" id="m16" data-n="16" data-dep="1100000" data-supply="74.83" data-ktx="41" data-sj="120">
+  <div class="m-h"><span class="rank">16</span><div><h2>전세 1억 1,000만 · 월세 없음</h2>
+  <div class="tags"><span class="tag">공급 22.6평 · 전용 17.4평</span></div></div></div>
+  <p class="line">오피스텔 · 부산 사하구 당리동 33-35 · 고층 / 전체 5층 · 2019년 사용승인 · 관리비 7만원 · 방 2·욕실 1</p><p class="hl">“LH가능 전세, 방2, 거실1 준신축급깔끔한곳, 엘베O”</p>
+  <div class="m-body"><div class="m-left">
+  <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
+  <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 없음 · 약 41분</b> <span class="sub">(도보 21분 · 당리역(1호선)에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.109427,128.977421/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 없음 · 약 2시간</b> <span class="sub">(도보 25분 · 사하구청.당리역 정류장 버스 1001에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.109427,128.977421/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
+  <table class="info"><tr><th>방향</th><td>남향 (거실 기준)</td></tr><tr><th>입주 가능일</th><td>2026-11-14</td></tr><tr><th>주차</th><td>총 -대(가구 당 -대)</td></tr><tr><th>건축물 용도</th><td>주거용오피스텔</td></tr><tr><th>사용승인일</th><td>2019-06-20</td></tr><tr><th>동</th><td>1 동</td></tr><tr><th>연락처</th><td>더블루홈공인중개사사무소 · <a href="tel:01034518445">010-3451-8445</a></td></tr></table>
+  <details class="desc"><summary>중개사 설명 펼치기</summary><p>안녕하세요😊
+더블루홈부동산 중개사소장입니다.
+📞 010-3451-8445
+💬 카카오톡 ID : hnkimz
+🏠 매물 정보
+💚구조 : 방2 거실1 화장실1
+💚옵션 : 시스템에어컨2, 붙박이장
+💚입주 : 빠른입주가능
+💚주차 : 필로티내 주차가능
+💚보증금조절가능
+🔎더블루홈부동산의 전문 상담 서비스
+✔️전세대출 가능 여부 및 절차 상담
+✔️임대차보호법 관련 상담
+✔️보증보험 및 최우선변제,우선변제권 상담
+✔️계약 전 리스크 점검 및 안전한 거래 약속드립니다.
+💚 모든 매물은 직접 현장 확인 후 검증하여 광고합니다.
+💚 계약 전 과정은 투명하고 정직하게 진행합니다.
+💚주말 및 공휴일 상담 및 현장안내 가능합니다.
+부산 전 지역 매물 접수 환영합니다.
+궁금하신 점은 언제든 편하게 문의 주세요!</p></details>
+  <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="2cf79857e15e4517a042b65b0c393ad2"><button type="submit" class="btn lh">LH 원본 보기</button></form>
+  <a class="btn" href="https://map.kakao.com/link/roadview/35.109427,128.977421" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
+  </div><div class="m-right">
+  <div class="nophoto">LH에 사진 없음</div>
+  <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
+  <div class="rv" data-lat="35.109426837789" data-lng="128.977421061595" data-link="https://map.kakao.com/link/roadview/35.109427,128.977421"><div class="rv-in"></div>
+  <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
+  </div></div>
+</section><section class="card m" id="m17" data-n="17" data-dep="1300000" data-supply="61.91" data-ktx="43" data-sj="47">
+  <div class="m-h"><span class="rank">17</span><div><h2>전세 1억 3,000만 · 월세 없음</h2>
+  <div class="tags"><span class="tag">공급 18.7평 · 전용 13.0평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
+  <p class="line">오피스텔 · 부산 수영구 광안동 51-3 · 9층 / 전체 15층 · 2013년 사용승인 · 관리비 10만원 · 방 2·욕실 1</p><p class="hl">“쓰리룸”</p>
+  <div class="m-body"><div class="m-left">
+  <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
+  <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 없음 · 약 43분</b> <span class="sub">(도보 7분 · 수영교차로.수영역 정류장 버스 1001에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.167160,129.116171/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 없음 · 약 47분</b> <span class="sub">(도보 12분 · 수영교차로.수영역 정류장 버스 1003에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.167160,129.116171/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
+  <table class="info"><tr><th>방향</th><td>남서향 (거실 기준)</td></tr><tr><th>입주 가능일</th><td>2026-11-10</td></tr><tr><th>주차</th><td>총 77 대 (가구 당 0 대)</td></tr><tr><th>건축물 용도</th><td>주거용오피스텔</td></tr><tr><th>사용승인일</th><td>2013-09-16</td></tr><tr><th>동</th><td>1 동</td></tr><tr><th>연락처</th><td>삼정더시티공인중개사사무소 · <a href="tel:0518188183">051-818-8183</a></td></tr></table>
+  <details class="desc"><summary>중개사 설명 펼치기</summary><p>ㅇ</p></details>
+  <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="f7a3ac4eb7364768ac0704a68c3643d9"><button type="submit" class="btn lh">LH 원본 보기</button></form>
+  <a class="btn" href="https://map.kakao.com/link/roadview/35.167160,129.116171" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
+  </div><div class="m-right">
+  <div class="nophoto">LH에 사진 없음</div>
+  <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
+  <div class="rv" data-lat="35.1671601484904" data-lng="129.116170812397" data-link="https://map.kakao.com/link/roadview/35.167160,129.116171"><div class="rv-in"></div>
+  <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
+  </div></div>
+</section><section class="card m" id="m18" data-n="18" data-dep="1300000" data-supply="57.94" data-ktx="32" data-sj="111">
+  <div class="m-h"><span class="rank">18</span><div><h2>전세 1억 3,000만 · 월세 없음</h2>
+  <div class="tags"><span class="tag">공급 17.5평 · 전용 15.0평</span><span class="tag warn">전용은 17평 미만</span></div></div></div>
+  <p class="line">다세대 · 부산 사하구 괴정동 544-19 · 고층 / 전체 6층 · 2015년 사용승인 · 관리비 8만원 · 방 2·욕실 1</p><p class="hl">“방2화1,완전평지,에어컨2대옵션”</p>
+  <div class="m-body"><div class="m-left">
+  <h3>대중교통 <span class="cnt">카카오맵 추천 1순위 · 조사 2026-12-13 오후 기준</span></h3>
+  <ul class="transit"><li><span class="dest">부산역(KTX)</span> <b>환승 없음 · 약 32분</b> <span class="sub">(도보 13분 · 괴정자유아파트 정류장 버스 1001에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.096121,128.986848/KTX부산역,35.1151,129.0415" target="_blank" rel="noopener">길찾기 ›</a></li><li><span class="dest">송정해수욕장</span> <b>환승 없음 · 약 1시간 51분</b> <span class="sub">(도보 20분 · 괴정자유아파트 정류장 버스 1001에서 출발)</span> <a class="go" href="https://map.kakao.com/link/by/traffic/매물,35.096121,128.986848/송정해수욕장,35.1786,129.1997" target="_blank" rel="noopener">길찾기 ›</a></li></ul>
+  <table class="info"><tr><th>방향</th><td>동향 (안방 기준)</td></tr><tr><th>입주 가능일</th><td>2026-12-24 (즉시입주)</td></tr><tr><th>주차</th><td>총 13 대 (가구 당 1.18 대)</td></tr><tr><th>건축물 용도</th><td>공동주택</td></tr><tr><th>사용승인일</th><td>2015-06-30</td></tr><tr><th>동</th><td>1 동</td></tr><tr><th>연락처</th><td>탑부동산공인중개사사무소 · <a href="tel:01035603303">010-3560-3303</a></td></tr></table>
+  
+  <div class="btns"><form class="lhform" method="post" action="https://jeonse.lh.or.kr/jw/rs/search/selectRthousInfo.do" target="_blank"><input type="hidden" name="rthousId" value="6de618589c0f44fbbd654984414da777"><button type="submit" class="btn lh">LH 원본 보기</button></form>
+  <a class="btn" href="https://map.kakao.com/link/roadview/35.096121,128.986848" target="_blank" rel="noopener">카카오 로드뷰 크게 ›</a></div>
+  </div><div class="m-right">
+  <div class="nophoto">LH에 사진 없음</div>
+  <h3>외관 <span class="cnt">카카오 로드뷰 · 집 근처 길에서 찍은 사진</span></h3>
+  <div class="rv" data-lat="35.0961210497488" data-lng="128.986847885717" data-link="https://map.kakao.com/link/roadview/35.096121,128.986848"><div class="rv-in"></div>
+  <button type="button" class="rv-open">외관 보기(로드뷰) 열기</button></div>
+  </div></div>
+</section>
+</div>
+<footer>
+조건: 부산광역시 · 보증금 1억 4천만 원 미만 · 월세 20만 원 미만 · 공급면적 56.2㎡(17평) 이상 · 사용승인 2006-12-13 이후<br>
+LH 조건에 맞는 전국 매물 614건 → 부산 주변 25건 → 주소가 부산인 것 18건 → 사용승인일 확인 18건 → 최종 18건<br>
+상가주택(근생)은 LH 지원이 안 돼 뺐어요(0건)<br>
+대중교통은 카카오맵 대중교통 길찾기 추천 1순위(2026-12-13 오후 조사)라 시간대에 따라 달라요 · 사진: LH 전세임대포털 · 외관: 카카오 로드뷰 · 개인 참고용
+</footer>
+</div>
+<button type="button" class="totop" id="totop" aria-label="맨 위로">↑</button>
+<div class="lb" id="lb" hidden role="dialog" aria-label="사진 크게 보기">
+  <div class="lb-top"><span id="lb-count"></span><button type="button" class="lb-x" id="lb-close" aria-label="닫기">✕</button></div>
+  <div class="lb-stage"><button type="button" class="lb-nav lb-prev" aria-label="이전 사진">‹</button><img id="lb-img" alt=""><button type="button" class="lb-nav lb-next" aria-label="다음 사진">›</button></div>
+  <div class="lb-cap"><b id="lb-title"></b><div id="lb-meta"></div></div>
+</div>
+<script>
+(function(){
+  // 1) 사진 첫 줄만 보이기 + 더 보기
+  function lim(items){
+    if (innerWidth <= 599) return 2;
+    var t = items[0].offsetTop, n = 0;
+    for (var i = 0; i < items.length; i++) if (items[i].offsetTop === t) n++;
+    return Math.max(n, 1);
+  }
+  function collapse(){
+    document.querySelectorAll('.ph-part').forEach(function(p){
+      if (p.dataset.open === '1') return;
+      var items = [].slice.call(p.querySelectorAll('.ph')), btn = p.querySelector('.more-btn');
+      items.forEach(function(x){ x.classList.remove('hide'); });
+      var L = lim(items);
+      if (items.length > L) { items.slice(L).forEach(function(x){ x.classList.add('hide'); }); btn.hidden = false; btn.textContent = '+' + (items.length - L) + '장 더 보기'; }
+      else btn.hidden = true;
+    });
+  }
+  document.querySelectorAll('.more-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var p = btn.closest('.ph-part');
+      if (p.dataset.open === '1') { p.dataset.open = '0'; collapse(); }
+      else { p.dataset.open = '1'; p.querySelectorAll('.ph').forEach(function(x){ x.classList.remove('hide'); }); btn.textContent = '접기'; }
+    });
+  });
+  collapse();
+  var rt; addEventListener('resize', function(){ clearTimeout(rt); rt = setTimeout(collapse, 150); });
+
+  // 2) 라이트박스(album-2027 과 같은 방식)
+  var lb = document.getElementById('lb'), img = document.getElementById('lb-img'), cnt = document.getElementById('lb-count'),
+      ttl = document.getElementById('lb-title'), meta = document.getElementById('lb-meta'), list = [], idx = 0;
+  function show(){
+    var a = list[idx];
+    img.src = a.getAttribute('href'); img.alt = a.dataset.title || '';
+    cnt.textContent = list.length > 1 ? (idx + 1) + ' / ' + list.length : '';
+    ttl.textContent = a.dataset.title || '';
+    meta.textContent = [a.dataset.sub, a.dataset.src].filter(Boolean).join(' | ');
+    lb.querySelectorAll('.lb-nav').forEach(function(b){ b.hidden = list.length < 2; });
+  }
+  function open(a){ list = [].slice.call(document.querySelectorAll('a[data-lb="' + a.dataset.lb + '"]')); idx = list.indexOf(a); show(); lb.hidden = false; document.body.classList.add('lb-open'); }
+  function close(){ lb.hidden = true; document.body.classList.remove('lb-open'); img.removeAttribute('src'); }
+  function go(d){ if (list.length < 2) return; idx = (idx + d + list.length) % list.length; show(); }
+  window.__lb = {state: function(){ return {open: !lb.hidden, idx: idx, n: list.length, src: img.getAttribute('src')}; }, go: go, close: close};
+  document.addEventListener('click', function(ev){ var a = ev.target.closest('a[data-lb]'); if (a) { ev.preventDefault(); open(a); } });
+  document.getElementById('lb-close').addEventListener('click', close);
+  lb.querySelector('.lb-prev').addEventListener('click', function(){ go(-1); });
+  lb.querySelector('.lb-next').addEventListener('click', function(){ go(1); });
+  lb.addEventListener('click', function(ev){ if (ev.target === lb || ev.target.classList.contains('lb-stage') || ev.target.classList.contains('lb-top')) close(); });
+  document.addEventListener('keydown', function(ev){ if (lb.hidden) return; if (ev.key === 'Escape') close(); else if (ev.key === 'ArrowRight') go(1); else if (ev.key === 'ArrowLeft') go(-1); });
+  var sx = null, sy = null;
+  lb.addEventListener('touchstart', function(ev){ var t = ev.changedTouches[0]; sx = t.clientX; sy = t.clientY; }, {passive: true});
+  lb.addEventListener('touchend', function(ev){ if (sx === null) return; var t = ev.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+    if (Math.abs(dx) >= 50 && Math.abs(dx) > Math.abs(dy)) go(dx < 0 ? 1 : -1); sx = null; });
+
+  // 3) 정렬(번호는 그대로, 순서만 바꿈)
+  var box = document.getElementById('list');
+  var keys = {dep: function(c){ return +c.dataset.dep; }, wide: function(c){ return -c.dataset.supply; },
+              ktx: function(c){ return +c.dataset.ktx; }, sj: function(c){ return +c.dataset.sj; }};
+  function sortBy(k){
+    var cards = [].slice.call(box.querySelectorAll('.card.m'));
+    cards.sort(function(a, b){ return (keys[k](a) - keys[k](b)) || (a.dataset.n - b.dataset.n); });
+    cards.forEach(function(c){ box.appendChild(c); });
+    document.querySelectorAll('.sorts button').forEach(function(b){ b.classList.toggle('on', b.dataset.k === k); });
+    collapse();
+  }
+  document.querySelectorAll('.sorts button').forEach(function(b){
+    b.addEventListener('click', function(){ sortBy(b.dataset.k); var t = document.getElementById('list'); scrollTo({top: t.getBoundingClientRect().top + scrollY - 70, behavior: 'smooth'}); });
+  });
+  window.__sortBy = sortBy;
+
+  // 4) 맨 위로
+  var top = document.getElementById('totop');
+  function tt(){ top.classList.toggle('show', scrollY > 600); }
+  addEventListener('scroll', tt, {passive: true}); tt();
+  top.addEventListener('click', function(){ scrollTo({top: 0, behavior: 'smooth'}); });
+})();
+</script>
+<script>
+(function(){
+  var P = [{"n": 1, "t": "부산광역시 동래구 온천동 1414-10", "lat": 35.2030157145, "lng": 129.068563157}, {"n": 2, "t": "부산 기장군 기장읍 서부리 409-1", "lat": 35.2497588188204, "lng": 129.210577362071}, {"n": 3, "t": "부산 영도구 청학동 84-18", "lat": 35.0864154656487, "lng": 129.063342030123}, {"n": 4, "t": "부산 사하구 괴정동 1073-3", "lat": 35.1055418282542, "lng": 128.984659729801}, {"n": 5, "t": "부산 사하구 괴정동 1073-3", "lat": 35.1055418282542, "lng": 128.984659729801}, {"n": 6, "t": "부산 기장군 정관읍 모전리 743-1", "lat": 35.3362460142785, "lng": 129.168361655022}, {"n": 7, "t": "부산광역시 기장군 정관읍 방곡리 390-7", "lat": 35.326156858, "lng": 129.1902114866}, {"n": 8, "t": "부산 동래구 온천동 1446-53", "lat": 35.2050678736833, "lng": 129.070857864285}, {"n": 9, "t": "부산 동구 초량동 1226", "lat": 35.121213153349, "lng": 129.041661018536}, {"n": 10, "t": "부산 해운대구 재송동 1158-58", "lat": 35.1902814004467, "lng": 129.131843590065}, {"n": 11, "t": "부산 사상구 모라동 1375-1", "lat": 35.1905282867507, "lng": 128.984131751761}, {"n": 12, "t": "부산 동래구 온천동 1116-26", "lat": 35.2122131771104, "lng": 129.063330846343}, {"n": 13, "t": "부산 연제구 거제동 760-34", "lat": 35.1802388261632, "lng": 129.06572286213}, {"n": 14, "t": "부산 부산진구 부전동 474-51", "lat": 35.1596536192719, "lng": 129.054945034016}, {"n": 15, "t": "부산 연제구 연산동 649-4", "lat": 35.182759856989, "lng": 129.086075248053}, {"n": 16, "t": "부산 사하구 당리동 33-35", "lat": 35.109426837789, "lng": 128.977421061595}, {"n": 17, "t": "부산 수영구 광안동 51-3", "lat": 35.1671601484904, "lng": 129.116170812397}, {"n": 18, "t": "부산 사하구 괴정동 544-19", "lat": 35.0961210497488, "lng": 128.986847885717}], D = [{"k": "ktx", "t": "부산역(KTX)", "lat": 35.1151, "lng": 129.0415}, {"k": "sj", "t": "송정해수욕장", "lat": 35.1786, "lng": 129.1997}], ready = false, queue = [];
+  function fail(){ var k = document.getElementById('kmap'); if (k && !ready) { k.hidden = true; document.getElementById('kmap-fail').hidden = false; }
+    document.querySelectorAll('.rv').forEach(rvFallback); }
+  function rvFallback(b){ if (b.dataset.done === 'fb') return; b.dataset.done = 'fb'; b.classList.add('loaded');
+    b.insertAdjacentHTML('beforeend', '<div class="rv-msg"><span>이 집 근처에는 로드뷰가 없어요<br><a href="' + b.dataset.link + '" target="_blank" rel="noopener">카카오맵에서 로드뷰 찾아보기 ›</a></span></div>'); }
+  window.__kfail = fail;
+  var timer = setTimeout(function(){ if (!ready) fail(); }, 8000);
+  // 로드뷰: PC 는 카드가 화면 근처에 오면, 휴대폰은 버튼을 눌러야 연다(스크롤이 로드뷰에 갇히지 않게)
+  function rv(b){
+    if (b.dataset.done) return;
+    if (!ready) { queue.push(b); return; }
+    b.dataset.done = '1'; b.classList.add('loaded');
+    var pos = new kakao.maps.LatLng(+b.dataset.lat, +b.dataset.lng), rc = new kakao.maps.RoadviewClient();
+    rc.getNearestPanoId(pos, 100, function(id){
+      if (id === null) { b.dataset.done = ''; rvFallback(b); return; }
+      var v = new kakao.maps.Roadview(b.querySelector('.rv-in'));
+      v.setPanoId(id, pos);
+      kakao.maps.event.addListener(v, 'init', function(){
+        var p = v.getPosition(), y1 = p.getLat() * Math.PI / 180, y2 = pos.getLat() * Math.PI / 180, dl = (pos.getLng() - p.getLng()) * Math.PI / 180;
+        var pan = Math.atan2(Math.sin(dl) * Math.cos(y2), Math.cos(y1) * Math.sin(y2) - Math.sin(y1) * Math.cos(y2) * Math.cos(dl)) * 180 / Math.PI;
+        v.setViewpoint({pan: (pan + 360) % 360, tilt: 5, zoom: 0});  // 집 쪽을 바라보게
+      });
+    });
+  }
+  window.__rv = rv;
+  var mobile = innerWidth < 600 || matchMedia('(pointer:coarse)').matches;
+  document.querySelectorAll('.rv').forEach(function(b){
+    b.querySelector('.rv-open').addEventListener('click', function(){ rv(b); });
+  });
+  if (!mobile && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(x){ if (x.isIntersecting) { rv(x.target); io.unobserve(x.target); } }); }, {rootMargin: '200px 0px'});
+    document.querySelectorAll('.rv').forEach(function(b){ io.observe(b); });
+  }
+  window.__kinit = function(){
+    try { kakao.maps.load(function(){
+      try {
+        ready = true; clearTimeout(timer);
+        var el = document.getElementById('kmap');
+        var map = new kakao.maps.Map(el, {center: new kakao.maps.LatLng(35.17, 129.08), level: 9});
+        map.setZoomable(false);
+        if (innerWidth >= 600) map.addControl(new kakao.maps.ZoomControl(), kakao.maps.ControlPosition.RIGHT);
+        else map.setDraggable(false);  // 휴대폰: 그림처럼 고정(페이지 스크롤이 지도에 갇히지 않게). 크게 보기는 아래 링크
+        var b = new kakao.maps.LatLngBounds();
+        function add(lat, lng, node, z){ var pos = new kakao.maps.LatLng(lat, lng); new kakao.maps.CustomOverlay({position: pos, content: node, yAnchor: 0.5, xAnchor: 0.5, map: map, zIndex: z}); b.extend(pos); }
+        P.forEach(function(p){
+          var a = document.createElement('button'); a.type = 'button'; a.className = 'kpin'; a.textContent = p.n; a.title = p.n + '번 ' + p.t;
+          a.addEventListener('click', function(){ var c = document.getElementById('m' + p.n); if (c) c.scrollIntoView({behavior: 'smooth'}); });
+          add(p.lat, p.lng, a, 2);
+        });
+        D.forEach(function(d){ var s = document.createElement('div'); s.className = 'kdest ' + d.k; s.innerHTML = '<span>' + (d.k === 'ktx' ? '🚄' : '🏖') + '</span><span class="t">' + d.t + '</span>'; add(d.lat, d.lng, s, 3); });
+        function fit(){ map.relayout(); var q = innerWidth < 600 ? 16 : 40; map.setBounds(b, q, q, q, q); }
+        fit(); setTimeout(fit, 300);
+        var rt; addEventListener('resize', function(){ clearTimeout(rt); rt = setTimeout(fit, 300); });
+        window.__kmap = map;
+        queue.splice(0).forEach(rv);
+      } catch (err) { fail(); }
+    }); } catch (err) { fail(); }
+  };
+})();
+</script>
+<script src="https://dapi.kakao.com/v2/maps/sdk.js?appkey=3c25d055c5da07a493847a471a3fa67d&autoload=false" onload="window.__kinit&&__kinit()" onerror="window.__kfail&&__kfail()"></script>
+</body></html>
