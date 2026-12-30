@@ -91,7 +91,7 @@ h3{font-size:20px;line-height:1.35;font-weight:700} .nb,.detail td a{white-space
 .badges{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
 .mark,.tag{font-size:13px;font-weight:600;line-height:22px;padding:0 7px;border-radius:4px;white-space:nowrap}
 .mark{background:var(--ac-soft);color:var(--ac)}
-.tag.new{background:var(--new);color:#fff} .tag.warn{background:var(--warn-bg);color:var(--warn)}
+.tag.new{background:var(--new);color:#fff} .tag.warn{background:var(--warn-bg);color:var(--warn)} .tag.nv{background:var(--ac-soft);color:var(--ac)}
 .zzim{position:absolute;top:0;right:4px;width:48px;height:48px;border:0;background:none;padding:0;display:grid;place-items:center;z-index:2;color:var(--sub)}
 .zzim .i{width:24px;height:24px}
 .zzim.on{color:var(--zz)} .zzim.on .i{fill:currentColor}
@@ -180,10 +180,12 @@ body{font-size:15px}
 <!-- Icons: Lucide v1.94.0, ISC License, https://lucide.dev/license --><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol><symbol id="i-camera" viewBox="0 0 24 24"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z"/><circle cx="12" cy="13" r="3"/></symbol><symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol><symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol><symbol id="i-external-link" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></symbol><symbol id="i-list" viewBox="0 0 24 24"><path d="M3 5h.01"/><path d="M3 12h.01"/><path d="M3 19h.01"/><path d="M8 5h13"/><path d="M8 12h13"/><path d="M8 19h13"/></symbol><symbol id="i-map" viewBox="0 0 24 24"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></symbol><symbol id="i-message-square" viewBox="0 0 24 24"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></symbol><symbol id="i-navigation" viewBox="0 0 24 24"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></symbol><symbol id="i-train-front" viewBox="0 0 24 24"><path d="M8 3.1V7a4 4 0 0 0 8 0V3.1"/><path d="m9 15-1-1"/><path d="m15 15 1-1"/><path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z"/><path d="m8 19-2 3"/><path d="m16 19 2 3"/></symbol><symbol id="i-triangle-alert" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol></svg>
 <div class="wide">
 <main class="col" id="col">
-<header class="head"><h1>부산 LH 전세임대 매물</h1><p class="asof">2026-12-30 기준, LH 전세임대포털 매물 85건</p></header>
+<header class="head"><h1>부산 LH 전세임대 매물</h1><p class="asof">2026-12-30 기준, LH 전세임대포털 매물 85건</p>
+<p class="asof">네이버 부동산은 남평엔시티에 새로 나온 매물만 함께 보여줘요.</p></header>
 <details class="notice"><summary><svg class="i" aria-hidden="true"><use href="#i-triangle-alert"/></svg><span>연락 전에 LH에서 아직 있는지 확인하세요</span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><ul>
 <li>매물은 매일 바뀌어요.</li>
 <li>LH 목록에 있어도 권리분석에서 안 될 수 있어요.</li>
+
 <li>오피스텔은 주거용(전입신고 가능)만 지원돼요.</li>
 <li>찜은 이 휴대폰(브라우저)에만 저장돼요. 하트를 누르고, '찜'으로 모아 보세요.</li></ul></details>
 <details class="newbox" id="new"><summary><b>새 매물 10건 보기</b> <span class="cnt">최근 7일</span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><ul><li><a href="#m12"><b>보증금 6,300만 · 월세 15만</b><span>전용 13.1평, 방 1개, 동래구 온천동, 12/30 발견</span></a></li><li><a href="#m84"><b>보증금 1억 5,000만 · 월세 15만</b><span>전용 17.8평, 방 3개, 사하구 괴정동, 12/30 발견</span></a></li><li><a href="#m55"><b>전세 1억</b><span>전용 15.4평, 방 2개, 부산진구 양정동, 12/29 발견</span></a></li></ul><details><summary>새 매물 7건 더 보기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><ul><li><a href="#m59"><b>보증금 1억 · 월세 25만</b><span>전용 16.7평, 방 2개, 동래구 사직동, 12/29 발견</span></a></li><li><a href="#m60"><b>보증금 1억 · 월세 30만</b><span>전용 17.7평, 방 2개, 남구 대연동, 12/29 발견</span></a></li><li><a href="#m76"><b>전세 1억 3,000만</b><span>전용 21.9평, 방 3개, 수영구 광안동, 12/29 발견</span></a></li><li><a href="#m7"><b>전세 5,800만</b><span>전용 18.1평, 방 3개, 중구 보수동1가, 12/25 발견</span></a></li><li><a href="#m48"><b>보증금 9,500만 · 월세 32만</b><span>전용 18.1평, 방 3개, 강서구 지사동, 12/25 발견</span></a></li><li><a href="#m66"><b>전세 1억 1,000만</b><span>전용 13.9평, 방 2개, 부산진구 양정동, 12/25 발견</span></a></li><li><a href="#m67"><b>보증금 1억 1,000만 · 월세 15만</b><span>전용 14.8평, 방 2개, 부산진구 양정동, 12/25 발견</span></a></li></ul></details></details>
@@ -191,14 +193,14 @@ body{font-size:15px}
 <div class="bar1"><p class="count" id="count" aria-live="polite"><b>85건</b></p>
 <label class="sel"><select id="gu" aria-label="구·군 고르기" autocomplete="off"><option value="">구·군 전체</option><option value="강서구">강서구 4</option><option value="금정구">금정구 2</option><option value="기장군">기장군 8</option><option value="남구">남구 3</option><option value="동구">동구 3</option><option value="동래구">동래구 9</option><option value="부산진구">부산진구 12</option><option value="북구">북구 3</option><option value="사상구">사상구 8</option><option value="사하구">사하구 14</option><option value="수영구">수영구 6</option><option value="연제구">연제구 7</option><option value="영도구">영도구 2</option><option value="중구">중구 2</option><option value="해운대구">해운대구 2</option></select><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></label>
 <label class="sel"><select id="sort" aria-label="정렬" autocomplete="off"><option value="dep">보증금 낮은 순</option><option value="wide">넓은 순</option><option value="built">사용승인 최근순</option><option value="ktx">부산역 시간순</option><option value="sj">송정 시간순</option><option value="distance">부산역 거리순</option></select><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></label></div>
-<div class="chips" role="group" aria-label="거르기"><div class="chips-in" id="chips"><button type="button" class="chip" id="f-zzim" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-heart"/></svg>찜 <span id="zzim-n">0</span></button><button type="button" class="chip" id="f-new" aria-pressed="false">새 매물 10</button><button type="button" class="chip" id="f-mark" aria-pressed="false" aria-label="특징 있는 집 4, 복층·테라스·옥상·주인세대">특징 있는 집 4</button><button type="button" class="chip" id="f-rooms" aria-pressed="false">방 2개 이상</button><button type="button" class="chip" id="f-jeonse" aria-pressed="false">월세 없음</button><button type="button" class="chip clear" id="clear" hidden>모두 지우기</button></div>
+<div class="chips" role="group" aria-label="거르기"><div class="chips-in" id="chips"><button type="button" class="chip" id="f-zzim" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-heart"/></svg>찜 <span id="zzim-n">0</span></button><button type="button" class="chip" id="f-new" aria-pressed="false">새 매물 10</button><button type="button" class="chip" id="f-mark" aria-pressed="false" aria-label="특징 있는 집 4, 복층·테라스·옥상·주인세대">특징 있는 집 4</button><button type="button" class="chip" id="f-rooms" aria-pressed="false">방 2개 이상</button><button type="button" class="chip" id="f-jeonse" aria-pressed="false">월세 없음</button><button type="button" class="chip" id="f-naver" aria-pressed="false" hidden>네이버 0</button><button type="button" class="chip clear" id="clear" hidden>모두 지우기</button></div>
 <button type="button" class="chips-go l" id="go-l" aria-label="앞쪽 거르기 보기" hidden><svg class="i" aria-hidden="true"><use href="#i-chevron-left"/></svg></button><button type="button" class="chips-go r" id="go-r" aria-label="거르기 더 보기" hidden><svg class="i" aria-hidden="true"><use href="#i-chevron-right"/></svg></button></div>
 </div>
 <p class="note" id="note" role="status" hidden></p>
 <div class="empty" id="empty" hidden><p id="empty-t">조건에 맞는 매물이 없어요.</p><button type="button" class="btn" id="empty-b">거르기 모두 지우기</button></div>
 <div id="list">
 <h2 class="grp" id="g1">특징 있는 집 <span>4건</span><small>복층·테라스·옥상·주인세대 중 하나라도 적힌 집</small></h2>
-<section class="card m" id="m1" data-n="1" data-dep="780000" data-rent="0" data-excl="54.61" data-supply="60.81" data-ktx="52" data-sj="77" data-built="20020624" data-distance="10.927665" data-city="부산" data-gu="북구" data-rooms="3" data-new="0" data-mark="1" data-rid="e495fa2d8b8f4cefa1ec7ce9017fc274">
+<section class="card m" id="m1" data-n="1" data-dep="780000" data-rent="0" data-excl="54.61" data-supply="60.81" data-ktx="52" data-sj="77" data-built="20020624" data-distance="10.927665" data-city="부산" data-gu="북구" data-rooms="3" data-new="0" data-src="lh" data-mark="1" data-rid="e495fa2d8b8f4cefa1ec7ce9017fc274">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d1"><span class="price"><span class="nb">전세 7,800만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 16.5평</span><span>방 3개</span><span>4층/4층</span><span>2002년 사용승인</span></p>
@@ -219,7 +221,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.2111295147662" data-lng="129.018621366866" data-link="https://map.kakao.com/link/roadview/35.211130,129.018621"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.211130,129.018621" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m2" data-n="2" data-dep="900020" data-rent="20" data-excl="70.0" data-supply="70.0" data-ktx="35" data-sj="63" data-built="20160121" data-distance="8.527944" data-city="부산" data-gu="연제구" data-rooms="3" data-new="0" data-mark="1" data-rid="2e8c3ea197504ceda4c1daa31acb3f4d">
+</section><section class="card m" id="m2" data-n="2" data-dep="900020" data-rent="20" data-excl="70.0" data-supply="70.0" data-ktx="35" data-sj="63" data-built="20160121" data-distance="8.527944" data-city="부산" data-gu="연제구" data-rooms="3" data-new="0" data-src="lh" data-mark="1" data-rid="2e8c3ea197504ceda4c1daa31acb3f4d">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d2"><span class="price"><span class="nb">보증금 9,000만</span> <span class="nb"><span class="dot">· </span>월세 20만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 21.2평</span><span>방 3개</span><span>4층/4층</span><span>2016년 사용승인</span></p>
@@ -242,7 +244,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1829599892641" data-lng="129.084757713771" data-link="https://map.kakao.com/link/roadview/35.182960,129.084758"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.182960,129.084758" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m3" data-n="3" data-dep="1050020" data-rent="20" data-excl="40.58" data-supply="58.46" data-ktx="43" data-sj="45" data-built="20130712" data-distance="8.427976" data-city="부산" data-gu="수영구" data-rooms="1" data-new="0" data-mark="1" data-rid="2ceee6404b0c49b49518e41772298367">
+</section><section class="card m" id="m3" data-n="3" data-dep="1050020" data-rent="20" data-excl="40.58" data-supply="58.46" data-ktx="43" data-sj="45" data-built="20130712" data-distance="8.427976" data-city="부산" data-gu="수영구" data-rooms="1" data-new="0" data-src="lh" data-mark="1" data-rid="2ceee6404b0c49b49518e41772298367">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d3"><span class="price"><span class="nb">보증금 1억 500만</span> <span class="nb"><span class="dot">· </span>월세 20만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 12.3평</span><span>방 1개</span><span>4층/5층</span><span>2013년 사용승인</span></p>
@@ -262,7 +264,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1599652806013" data-lng="129.116304458861" data-link="https://map.kakao.com/link/roadview/35.159965,129.116304"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.159965,129.116304" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m4" data-n="4" data-dep="1400010" data-rent="10" data-excl="85.0" data-supply="97.47" data-ktx="88" data-sj="74" data-built="20120507" data-distance="27.166406" data-city="부산" data-gu="기장군" data-rooms="3" data-new="0" data-mark="1" data-rid="14d515f95f804a40836aa8b94ebfd51c">
+</section><section class="card m" id="m4" data-n="4" data-dep="1400010" data-rent="10" data-excl="85.0" data-supply="97.47" data-ktx="88" data-sj="74" data-built="20120507" data-distance="27.166406" data-city="부산" data-gu="기장군" data-rooms="3" data-new="0" data-src="lh" data-mark="1" data-rid="14d515f95f804a40836aa8b94ebfd51c">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d4"><span class="price"><span class="nb">보증금 1억 4,000만</span> <span class="nb"><span class="dot">· </span>월세 10만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 25.7평</span><span>방 3개</span><span>3층/3층</span><span>2012년 사용승인</span></p>
@@ -284,7 +286,7 @@ body{font-size:15px}
 </div>
 </section>
 <h2 class="grp" id="g0">그 밖의 매물 <span>81건</span><small>위 특징이 적혀 있지 않은 집</small></h2>
-<section class="card m" id="m5" data-n="5" data-dep="500005" data-rent="5" data-excl="60.43" data-supply="60.43" data-ktx="80" data-sj="33" data-built="20031106" data-distance="20.872737" data-city="부산" data-gu="기장군" data-rooms="3" data-new="0" data-mark="0" data-rid="0a76e21b96ce4460a753dc5135bc1bf8">
+<section class="card m" id="m5" data-n="5" data-dep="500005" data-rent="5" data-excl="60.43" data-supply="60.43" data-ktx="80" data-sj="33" data-built="20031106" data-distance="20.872737" data-city="부산" data-gu="기장군" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="0a76e21b96ce4460a753dc5135bc1bf8">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d5"><span class="price"><span class="nb">보증금 5,000만</span> <span class="nb"><span class="dot">· </span>월세 5만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 18.3평</span><span>방 3개</span><span>1층/3층</span><span>2003년 사용승인</span></p>
@@ -323,7 +325,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.2373256854168" data-lng="129.215843081682" data-link="https://map.kakao.com/link/roadview/35.237326,129.215843"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.237326,129.215843" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m6" data-n="6" data-dep="500010" data-rent="10" data-excl="65.28" data-supply="80.53" data-ktx="51" data-sj="85" data-built="19990108" data-distance="10.322008" data-city="부산" data-gu="북구" data-rooms="1" data-new="0" data-mark="0" data-rid="fae3899232ee4bef888331600ce83b23">
+</section><section class="card m" id="m6" data-n="6" data-dep="500010" data-rent="10" data-excl="65.28" data-supply="80.53" data-ktx="51" data-sj="85" data-built="19990108" data-distance="10.322008" data-city="부산" data-gu="북구" data-rooms="1" data-new="0" data-src="lh" data-mark="0" data-rid="fae3899232ee4bef888331600ce83b23">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d6"><span class="price"><span class="nb">보증금 5,000만</span> <span class="nb"><span class="dot">· </span>월세 10만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 19.7평</span><span>방 1개</span><span>3층/4층</span><span>1999년 사용승인</span></p>
@@ -343,7 +345,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1984360642629" data-lng="128.992881755156" data-link="https://map.kakao.com/link/roadview/35.198436,128.992882"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.198436,128.992882" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m7" data-n="7" data-dep="580000" data-rent="0" data-excl="59.92" data-supply="82.3" data-ktx="24" data-sj="92" data-built="20001002" data-distance="1.749435" data-city="부산" data-gu="중구" data-rooms="3" data-new="1" data-mark="0" data-rid="dba27660c29b4b0982b43b9f3824ffe3">
+</section><section class="card m" id="m7" data-n="7" data-dep="580000" data-rent="0" data-excl="59.92" data-supply="82.3" data-ktx="24" data-sj="92" data-built="20001002" data-distance="1.749435" data-city="부산" data-gu="중구" data-rooms="3" data-new="1" data-src="lh" data-mark="0" data-rid="dba27660c29b4b0982b43b9f3824ffe3">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d7"><span class="price"><span class="nb">전세 5,800만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 18.1평</span><span>방 3개</span><span>지하층/5층</span><span>2000년 사용승인</span></p>
@@ -363,7 +365,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.105707502303" data-lng="129.026181493128" data-link="https://map.kakao.com/link/roadview/35.105708,129.026181"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.105708,129.026181" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m8" data-n="8" data-dep="600000" data-rent="0" data-excl="51.44" data-supply="57.62" data-ktx="23" data-sj="91" data-built="19980907" data-distance="1.703779" data-city="부산" data-gu="중구" data-rooms="2" data-new="0" data-mark="0" data-rid="487e94f435fc4dac966617e1baafbfd5">
+</section><section class="card m" id="m8" data-n="8" data-dep="600000" data-rent="0" data-excl="51.44" data-supply="57.62" data-ktx="23" data-sj="91" data-built="19980907" data-distance="1.703779" data-city="부산" data-gu="중구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="487e94f435fc4dac966617e1baafbfd5">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d8"><span class="price"><span class="nb">전세 6,000만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 15.6평</span><span>방 2개</span><span>고층/5층</span><span>1998년 사용승인</span></p>
@@ -383,7 +385,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.107348528519" data-lng="129.025524664889" data-link="https://map.kakao.com/link/roadview/35.107349,129.025525"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.107349,129.025525" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m9" data-n="9" data-dep="600000" data-rent="0" data-excl="43.35" data-supply="50.41" data-ktx="19" data-sj="88" data-built="20040617" data-distance="1.086483" data-city="부산" data-gu="동구" data-rooms="2" data-new="0" data-mark="0" data-rid="e705a57dd7a84cf6a5bee98318458acf">
+</section><section class="card m" id="m9" data-n="9" data-dep="600000" data-rent="0" data-excl="43.35" data-supply="50.41" data-ktx="19" data-sj="88" data-built="20040617" data-distance="1.086483" data-city="부산" data-gu="동구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="e705a57dd7a84cf6a5bee98318458acf">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d9"><span class="price"><span class="nb">전세 6,000만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 13.1평</span><span>방 2개</span><span>중층/4층</span><span>2004년 사용승인</span></p>
@@ -403,7 +405,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.122985342463" data-lng="129.035569207665" data-link="https://map.kakao.com/link/roadview/35.122985,129.035569"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.122985,129.035569" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m10" data-n="10" data-dep="600000" data-rent="0" data-excl="41.37" data-supply="48.91" data-ktx="39" data-sj="60" data-built="20020429" data-distance="7.940489" data-city="부산" data-gu="연제구" data-rooms="2" data-new="0" data-mark="0" data-rid="a2c529b00d8b46579fc1e9a4123e03f4">
+</section><section class="card m" id="m10" data-n="10" data-dep="600000" data-rent="0" data-excl="41.37" data-supply="48.91" data-ktx="39" data-sj="60" data-built="20020429" data-distance="7.940489" data-city="부산" data-gu="연제구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="a2c529b00d8b46579fc1e9a4123e03f4">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d10"><span class="price"><span class="nb">전세 6,000만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 12.5평</span><span>방 2개</span><span>중층/5층</span><span>2002년 사용승인</span></p>
@@ -423,7 +425,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1705647218665" data-lng="129.096374559481" data-link="https://map.kakao.com/link/roadview/35.170565,129.096375"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.170565,129.096375" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m11" data-n="11" data-dep="600020" data-rent="20" data-excl="58.71" data-supply="64.28" data-ktx="56" data-sj="80" data-built="20000725" data-distance="10.672728" data-city="부산" data-gu="북구" data-rooms="2" data-new="0" data-mark="0" data-rid="0eca11e9cb4b44d1bcf6170f4c1181fe">
+</section><section class="card m" id="m11" data-n="11" data-dep="600020" data-rent="20" data-excl="58.71" data-supply="64.28" data-ktx="56" data-sj="80" data-built="20000725" data-distance="10.672728" data-city="부산" data-gu="북구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="0eca11e9cb4b44d1bcf6170f4c1181fe">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d11"><span class="price"><span class="nb">보증금 6,000만</span> <span class="nb"><span class="dot">· </span>월세 20만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 17.8평</span><span>방 2개</span><span>고층/4층</span><span>2000년 사용승인</span></p>
@@ -443,7 +445,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.2068736410984" data-lng="129.009107782054" data-link="https://map.kakao.com/link/roadview/35.206874,129.009108"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.206874,129.009108" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m12" data-n="12" data-dep="630015" data-rent="15" data-excl="43.3" data-supply="57.59" data-ktx="42" data-sj="60" data-built="20120911" data-distance="10.384174" data-city="부산" data-gu="동래구" data-rooms="1" data-new="1" data-mark="0" data-rid="c42d6b244a3b4b399e25bfbf6bb88484">
+</section><section class="card m" id="m12" data-n="12" data-dep="630015" data-rent="15" data-excl="43.3" data-supply="57.59" data-ktx="42" data-sj="60" data-built="20120911" data-distance="10.384174" data-city="부산" data-gu="동래구" data-rooms="1" data-new="1" data-src="lh" data-mark="0" data-rid="c42d6b244a3b4b399e25bfbf6bb88484">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d12"><span class="price"><span class="nb">보증금 6,300만</span> <span class="nb"><span class="dot">· </span>월세 15만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 13.1평</span><span>방 1개</span><span>고층/7층</span><span>2012년 사용승인</span></p>
@@ -463,7 +465,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.2050678736833" data-lng="129.070857864285" data-link="https://map.kakao.com/link/roadview/35.205068,129.070858"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.205068,129.070858" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m13" data-n="13" data-dep="630027" data-rent="27" data-excl="59.32" data-supply="85.45" data-ktx="40" data-sj="103" data-built="20130104" data-distance="5.814890" data-city="부산" data-gu="사하구" data-rooms="2" data-new="0" data-mark="0" data-rid="ecc7dfffb69b4ac197ca6b1795e9a3c6">
+</section><section class="card m" id="m13" data-n="13" data-dep="630027" data-rent="27" data-excl="59.32" data-supply="85.45" data-ktx="40" data-sj="103" data-built="20130104" data-distance="5.814890" data-city="부산" data-gu="사하구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="ecc7dfffb69b4ac197ca6b1795e9a3c6">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d13"><span class="price"><span class="nb">보증금 6,300만</span> <span class="nb"><span class="dot">· </span>월세 27만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 17.9평</span><span>방 2개</span><span>저층/4층</span><span>2013년 사용승인</span></p>
@@ -502,7 +504,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1075390629824" data-lng="128.978623099888" data-link="https://map.kakao.com/link/roadview/35.107539,128.978623"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.107539,128.978623" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m14" data-n="14" data-dep="690010" data-rent="10" data-excl="59.51" data-supply="59.51" data-ktx="36" data-sj="80" data-built="20120821" data-distance="3.700876" data-city="부산" data-gu="영도구" data-rooms="3" data-new="0" data-mark="0" data-rid="06a4fe11149046819e0f21873b3eec52">
+</section><section class="card m" id="m14" data-n="14" data-dep="690010" data-rent="10" data-excl="59.51" data-supply="59.51" data-ktx="36" data-sj="80" data-built="20120821" data-distance="3.700876" data-city="부산" data-gu="영도구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="06a4fe11149046819e0f21873b3eec52">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d14"><span class="price"><span class="nb">보증금 6,900만</span> <span class="nb"><span class="dot">· </span>월세 10만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 18.0평</span><span>방 3개</span><span>2층/5층</span><span>2012년 사용승인</span></p>
@@ -522,7 +524,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.0864154656487" data-lng="129.063342030123" data-link="https://map.kakao.com/link/roadview/35.086415,129.063342"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.086415,129.063342" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m15" data-n="15" data-dep="700000" data-rent="0" data-excl="43.27" data-supply="43.27" data-ktx="37" data-sj="55" data-built="20161123" data-distance="9.779138" data-city="부산" data-gu="동래구" data-rooms="2" data-new="0" data-mark="0" data-rid="b06e8b8868f640d998890c94b02ae6c8">
+</section><section class="card m" id="m15" data-n="15" data-dep="700000" data-rent="0" data-excl="43.27" data-supply="43.27" data-ktx="37" data-sj="55" data-built="20161123" data-distance="9.779138" data-city="부산" data-gu="동래구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="b06e8b8868f640d998890c94b02ae6c8">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d15"><span class="price"><span class="nb">전세 7,000만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 13.1평</span><span>방 2개</span><span>1층/4층</span><span>2016년 사용승인</span></p>
@@ -542,7 +544,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.198502045537" data-lng="129.074658424314" data-link="https://map.kakao.com/link/roadview/35.198502,129.074658"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.198502,129.074658" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m16" data-n="16" data-dep="700010" data-rent="10" data-excl="58.66" data-supply="66.92" data-ktx="91" data-sj="50" data-built="20121025" data-distance="21.455573" data-city="부산" data-gu="기장군" data-rooms="3" data-new="0" data-mark="0" data-rid="a2bccc63e3a5451e989fcff1ad29e5bc">
+</section><section class="card m" id="m16" data-n="16" data-dep="700010" data-rent="10" data-excl="58.66" data-supply="66.92" data-ktx="91" data-sj="50" data-built="20121025" data-distance="21.455573" data-city="부산" data-gu="기장군" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="a2bccc63e3a5451e989fcff1ad29e5bc">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d16"><span class="price"><span class="nb">보증금 7,000만</span> <span class="nb"><span class="dot">· </span>월세 10만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 17.7평</span><span>방 3개</span><span>5층/5층</span><span>2012년 사용승인</span></p>
@@ -562,7 +564,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.2497588188204" data-lng="129.210577362071" data-link="https://map.kakao.com/link/roadview/35.249759,129.210577"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.249759,129.210577" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m17" data-n="17" data-dep="700020" data-rent="20" data-excl="62.4" data-supply="69.5" data-ktx="82" data-sj="40" data-built="20021107" data-distance="21.423785" data-city="부산" data-gu="기장군" data-rooms="3" data-new="0" data-mark="0" data-rid="ac65ebe8c2134f1096d483601227e5f8">
+</section><section class="card m" id="m17" data-n="17" data-dep="700020" data-rent="20" data-excl="62.4" data-supply="69.5" data-ktx="82" data-sj="40" data-built="20021107" data-distance="21.423785" data-city="부산" data-gu="기장군" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="ac65ebe8c2134f1096d483601227e5f8">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d17"><span class="price"><span class="nb">보증금 7,000만</span> <span class="nb"><span class="dot">· </span>월세 20만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 18.9평</span><span>방 3개</span><span>4층/5층</span><span>2002년 사용승인</span></p>
@@ -589,7 +591,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.2470957080544" data-lng="129.213225291918" data-link="https://map.kakao.com/link/roadview/35.247096,129.213225"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.247096,129.213225" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m18" data-n="18" data-dep="700020" data-rent="20" data-excl="59.51" data-supply="59.51" data-ktx="36" data-sj="80" data-built="20120810" data-distance="3.700876" data-city="부산" data-gu="영도구" data-rooms="3" data-new="0" data-mark="0" data-rid="058629b463d34ce799da2fc1114c2ea2">
+</section><section class="card m" id="m18" data-n="18" data-dep="700020" data-rent="20" data-excl="59.51" data-supply="59.51" data-ktx="36" data-sj="80" data-built="20120810" data-distance="3.700876" data-city="부산" data-gu="영도구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="058629b463d34ce799da2fc1114c2ea2">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d18"><span class="price"><span class="nb">보증금 7,000만</span> <span class="nb"><span class="dot">· </span>월세 20만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 18.0평</span><span>방 3개</span><span>3층/5층</span><span>2012년 사용승인</span></p>
@@ -609,7 +611,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.0864154656487" data-lng="129.063342030123" data-link="https://map.kakao.com/link/roadview/35.086415,129.063342"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.086415,129.063342" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m19" data-n="19" data-dep="700030" data-rent="30" data-excl="59.93" data-supply="86.93" data-ktx="69" data-sj="146" data-built="20150417" data-distance="19.071010" data-city="부산" data-gu="강서구" data-rooms="2" data-new="0" data-mark="0" data-rid="70b51d5c2afc4e55967956e56136aa18">
+</section><section class="card m" id="m19" data-n="19" data-dep="700030" data-rent="30" data-excl="59.93" data-supply="86.93" data-ktx="69" data-sj="146" data-built="20150417" data-distance="19.071010" data-city="부산" data-gu="강서구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="70b51d5c2afc4e55967956e56136aa18">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d19"><span class="price"><span class="nb">보증금 7,000만</span> <span class="nb"><span class="dot">· </span>월세 30만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 18.1평</span><span>방 2개</span><span>저층/23층</span><span>2015년 사용검사</span></p>
@@ -629,7 +631,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1495640564902" data-lng="128.836603021997" data-link="https://map.kakao.com/link/roadview/35.149564,128.836603"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.149564,128.836603" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m20" data-n="20" data-dep="700040" data-rent="40" data-excl="50.71" data-supply="66.52" data-ktx="26" data-sj="55" data-built="19990715" data-distance="3.532445" data-city="부산" data-gu="남구" data-rooms="2" data-new="0" data-mark="0" data-rid="e495828e247a488c8b5e9c5d07c8a3b1">
+</section><section class="card m" id="m20" data-n="20" data-dep="700040" data-rent="40" data-excl="50.71" data-supply="66.52" data-ktx="26" data-sj="55" data-built="19990715" data-distance="3.532445" data-city="부산" data-gu="남구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="e495828e247a488c8b5e9c5d07c8a3b1">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d20"><span class="price"><span class="nb">보증금 7,000만</span> <span class="nb"><span class="dot">· </span>월세 40만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 15.3평</span><span>방 2개</span><span>21층/35층</span><span>1999년 사용승인</span></p>
@@ -649,7 +651,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1362909579584" data-lng="129.070460615253" data-link="https://map.kakao.com/link/roadview/35.136291,129.070461"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.136291,129.070461" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m21" data-n="21" data-dep="700049" data-rent="49" data-excl="55.0" data-supply="70.0" data-ktx="45" data-sj="52" data-built="20180207" data-distance="9.601597" data-city="부산" data-gu="연제구" data-rooms="3" data-new="0" data-mark="0" data-rid="5c672e1334af4b769b81bd1d10a40ae3">
+</section><section class="card m" id="m21" data-n="21" data-dep="700049" data-rent="49" data-excl="55.0" data-supply="70.0" data-ktx="45" data-sj="52" data-built="20180207" data-distance="9.601597" data-city="부산" data-gu="연제구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="5c672e1334af4b769b81bd1d10a40ae3">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d21"><span class="price"><span class="nb">보증금 7,000만</span> <span class="nb"><span class="dot">· </span>월세 49만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 16.6평</span><span>방 3개</span><span>저층/10층</span><span>2018년 사용승인</span></p>
@@ -675,7 +677,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1875129004709" data-lng="129.098755054992" data-link="https://map.kakao.com/link/roadview/35.187513,129.098755"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.187513,129.098755" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m22" data-n="22" data-dep="770000" data-rent="0" data-excl="70.65" data-supply="74.0" data-ktx="35" data-sj="102" data-built="20101002" data-distance="5.309782" data-city="부산" data-gu="사하구" data-rooms="3" data-new="0" data-mark="0" data-rid="3940dc71f18a4494b04050e748b2f4b5">
+</section><section class="card m" id="m22" data-n="22" data-dep="770000" data-rent="0" data-excl="70.65" data-supply="74.0" data-ktx="35" data-sj="102" data-built="20101002" data-distance="5.309782" data-city="부산" data-gu="사하구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="3940dc71f18a4494b04050e748b2f4b5">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d22"><span class="price"><span class="nb">전세 7,700만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 21.4평</span><span>방 3개</span><span>2층/2층</span><span>2010년 사용승인</span></p>
@@ -695,7 +697,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1055418282542" data-lng="128.984659729801" data-link="https://map.kakao.com/link/roadview/35.105542,128.984660"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.105542,128.984660" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m23" data-n="23" data-dep="770000" data-rent="0" data-excl="70.65" data-supply="70.65" data-ktx="35" data-sj="102" data-built="20101002" data-distance="5.309782" data-city="부산" data-gu="사하구" data-rooms="3" data-new="0" data-mark="0" data-rid="043f39eb2f034761b78aaec634f15b7d">
+</section><section class="card m" id="m23" data-n="23" data-dep="770000" data-rent="0" data-excl="70.65" data-supply="70.65" data-ktx="35" data-sj="102" data-built="20101002" data-distance="5.309782" data-city="부산" data-gu="사하구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="043f39eb2f034761b78aaec634f15b7d">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d23"><span class="price"><span class="nb">전세 7,700만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 21.4평</span><span>방 3개</span><span>2층/2층</span><span>2010년 사용승인</span></p>
@@ -715,7 +717,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1055418282542" data-lng="128.984659729801" data-link="https://map.kakao.com/link/roadview/35.105542,128.984660"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.105542,128.984660" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m24" data-n="24" data-dep="790006" data-rent="6" data-excl="43.3" data-supply="57.59" data-ktx="42" data-sj="60" data-built="20120911" data-distance="10.384174" data-city="부산" data-gu="동래구" data-rooms="2" data-new="0" data-mark="0" data-rid="add1740de4894c13af413a1042cdcab2">
+</section><section class="card m" id="m24" data-n="24" data-dep="790006" data-rent="6" data-excl="43.3" data-supply="57.59" data-ktx="42" data-sj="60" data-built="20120911" data-distance="10.384174" data-city="부산" data-gu="동래구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="add1740de4894c13af413a1042cdcab2">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d24"><span class="price"><span class="nb">보증금 7,900만</span> <span class="nb"><span class="dot">· </span>월세 6만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 13.1평</span><span>방 2개</span><span>저층/7층</span><span>2012년 사용승인</span></p>
@@ -735,7 +737,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.2050678736833" data-lng="129.070857864285" data-link="https://map.kakao.com/link/roadview/35.205068,129.070858"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.205068,129.070858" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m25" data-n="25" data-dep="790010" data-rent="10" data-excl="43.3" data-supply="57.59" data-ktx="42" data-sj="60" data-built="20120912" data-distance="10.384174" data-city="부산" data-gu="동래구" data-rooms="2" data-new="0" data-mark="0" data-rid="ea8bdee6d3ee4600baf3d056e281033e">
+</section><section class="card m" id="m25" data-n="25" data-dep="790010" data-rent="10" data-excl="43.3" data-supply="57.59" data-ktx="42" data-sj="60" data-built="20120912" data-distance="10.384174" data-city="부산" data-gu="동래구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="ea8bdee6d3ee4600baf3d056e281033e">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d25"><span class="price"><span class="nb">보증금 7,900만</span> <span class="nb"><span class="dot">· </span>월세 10만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 13.1평</span><span>방 2개</span><span>저층/6층</span><span>2012년 사용승인</span></p>
@@ -755,7 +757,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.2050678736833" data-lng="129.070857864285" data-link="https://map.kakao.com/link/roadview/35.205068,129.070858"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.205068,129.070858" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m26" data-n="26" data-dep="800000" data-rent="0" data-excl="49.5" data-supply="62.7" data-ktx="86" data-sj="73" data-built="20111005" data-distance="27.177406" data-city="부산" data-gu="기장군" data-rooms="2" data-new="0" data-mark="0" data-rid="99114ad039f047968c12907e508c1da4">
+</section><section class="card m" id="m26" data-n="26" data-dep="800000" data-rent="0" data-excl="49.5" data-supply="62.7" data-ktx="86" data-sj="73" data-built="20111005" data-distance="27.177406" data-city="부산" data-gu="기장군" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="99114ad039f047968c12907e508c1da4">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d26"><span class="price"><span class="nb">전세 8,000만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 15.0평</span><span>방 2개</span><span>2층/3층</span><span>2011년 사용승인</span></p>
@@ -775,7 +777,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.3362460142785" data-lng="129.168361655022" data-link="https://map.kakao.com/link/roadview/35.336246,129.168362"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.336246,129.168362" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m27" data-n="27" data-dep="800000" data-rent="0" data-excl="43.87" data-supply="56.24" data-ktx="42" data-sj="79" data-built="20130502" data-distance="7.980673" data-city="부산" data-gu="사상구" data-rooms="1" data-new="0" data-mark="0" data-rid="3f3cb071cc804c12b5246cdf3a153b6d">
+</section><section class="card m" id="m27" data-n="27" data-dep="800000" data-rent="0" data-excl="43.87" data-supply="56.24" data-ktx="42" data-sj="79" data-built="20130502" data-distance="7.980673" data-city="부산" data-gu="사상구" data-rooms="1" data-new="0" data-src="lh" data-mark="0" data-rid="3f3cb071cc804c12b5246cdf3a153b6d">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d27"><span class="price"><span class="nb">전세 8,000만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 13.3평</span><span>방 1개</span><span>고층/10층</span><span>2013년 사용승인</span></p>
@@ -798,7 +800,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.166628195339" data-lng="128.981328632554" data-link="https://map.kakao.com/link/roadview/35.166628,128.981329"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.166628,128.981329" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m28" data-n="28" data-dep="800010" data-rent="10" data-excl="45.0" data-supply="72.5" data-ktx="41" data-sj="63" data-built="20040128" data-distance="12.754587" data-city="부산" data-gu="금정구" data-rooms="2" data-new="0" data-mark="0" data-rid="9d9f39d0c4fd4cd3875f44ab23ceda0c">
+</section><section class="card m" id="m28" data-n="28" data-dep="800010" data-rent="10" data-excl="45.0" data-supply="72.5" data-ktx="41" data-sj="63" data-built="20040128" data-distance="12.754587" data-city="부산" data-gu="금정구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="9d9f39d0c4fd4cd3875f44ab23ceda0c">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d28"><span class="price"><span class="nb">보증금 8,000만</span> <span class="nb"><span class="dot">· </span>월세 10만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 13.6평</span><span>방 2개</span><span>저층/15층</span><span>2004년 사용승인</span></p>
@@ -818,7 +820,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.2233677523904" data-lng="129.086945804125" data-link="https://map.kakao.com/link/roadview/35.223368,129.086946"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.223368,129.086946" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m29" data-n="29" data-dep="800030" data-rent="30" data-excl="71.31" data-supply="99.1" data-ktx="31" data-sj="65" data-built="20180214" data-distance="4.379461" data-city="부산" data-gu="부산진구" data-rooms="3" data-new="0" data-mark="0" data-rid="b692eb7dc12c4204bde7d9c1efe1db40">
+</section><section class="card m" id="m29" data-n="29" data-dep="800030" data-rent="30" data-excl="71.31" data-supply="99.1" data-ktx="31" data-sj="65" data-built="20180214" data-distance="4.379461" data-city="부산" data-gu="부산진구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="b692eb7dc12c4204bde7d9c1efe1db40">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d29"><span class="price"><span class="nb">보증금 8,000만</span> <span class="nb"><span class="dot">· </span>월세 30만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 21.6평</span><span>방 3개</span><span>중층/13층</span><span>2018년 사용승인</span></p>
@@ -838,7 +840,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1536790927183" data-lng="129.034860545477" data-link="https://map.kakao.com/link/roadview/35.153679,129.034861"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.153679,129.034861" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m30" data-n="30" data-dep="800030" data-rent="30" data-excl="50.0" data-supply="50.0" data-ktx="80" data-sj="67" data-built="20170228" data-distance="26.673090" data-city="부산" data-gu="기장군" data-rooms="2" data-new="0" data-mark="0" data-rid="f85be8eb1331435088b6eeed85c309e8">
+</section><section class="card m" id="m30" data-n="30" data-dep="800030" data-rent="30" data-excl="50.0" data-supply="50.0" data-ktx="80" data-sj="67" data-built="20170228" data-distance="26.673090" data-city="부산" data-gu="기장군" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="f85be8eb1331435088b6eeed85c309e8">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d30"><span class="price"><span class="nb">보증금 8,000만</span> <span class="nb"><span class="dot">· </span>월세 30만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 15.1평</span><span>방 2개</span><span>2층/4층</span><span>2017년 사용승인</span></p>
@@ -862,7 +864,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.3261426721915" data-lng="129.180661321035" data-link="https://map.kakao.com/link/roadview/35.326143,129.180661"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.326143,129.180661" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m31" data-n="31" data-dep="830015" data-rent="15" data-excl="59.96" data-supply="73.84" data-ktx="31" data-sj="64" data-built="20011010" data-distance="5.785242" data-city="부산" data-gu="부산진구" data-rooms="3" data-new="0" data-mark="0" data-rid="b8d3a450e44a4aaeb94248bd2ae1f2c5">
+</section><section class="card m" id="m31" data-n="31" data-dep="830015" data-rent="15" data-excl="59.96" data-supply="73.84" data-ktx="31" data-sj="64" data-built="20011010" data-distance="5.785242" data-city="부산" data-gu="부산진구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="b8d3a450e44a4aaeb94248bd2ae1f2c5">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d31"><span class="price"><span class="nb">보증금 8,300만</span> <span class="nb"><span class="dot">· </span>월세 15만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 18.1평</span><span>방 3개</span><span>저층/4층</span><span>2001년 사용승인</span></p>
@@ -883,7 +885,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1621717589917" data-lng="129.068040434048" data-link="https://map.kakao.com/link/roadview/35.162172,129.068040"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.162172,129.068040" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m32" data-n="32" data-dep="900000" data-rent="0" data-excl="54.22" data-supply="94.27" data-ktx="67" data-sj="52" data-built="20180615" data-distance="11.721468" data-city="부산" data-gu="해운대구" data-rooms="2" data-new="0" data-mark="0" data-rid="fa9d6f5574ae4afba4441974e6a75348">
+</section><section class="card m" id="m32" data-n="32" data-dep="900000" data-rent="0" data-excl="54.22" data-supply="94.27" data-ktx="67" data-sj="52" data-built="20180615" data-distance="11.721468" data-city="부산" data-gu="해운대구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="fa9d6f5574ae4afba4441974e6a75348">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d32"><span class="price"><span class="nb">전세 9,000만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 16.4평</span><span>방 2개</span><span>4층/4층</span><span>2018년 사용승인</span></p>
@@ -903,7 +905,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1902814004467" data-lng="129.131843590065" data-link="https://map.kakao.com/link/roadview/35.190281,129.131844"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.190281,129.131844" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m33" data-n="33" data-dep="900000" data-rent="0" data-excl="73.02" data-supply="88.0" data-ktx="24" data-sj="85" data-built="20040213" data-distance="2.800741" data-city="부산" data-gu="동구" data-rooms="3" data-new="0" data-mark="0" data-rid="35f57f20240e4e068f66335f41309009">
+</section><section class="card m" id="m33" data-n="33" data-dep="900000" data-rent="0" data-excl="73.02" data-supply="88.0" data-ktx="24" data-sj="85" data-built="20040213" data-distance="2.800741" data-city="부산" data-gu="동구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="35f57f20240e4e068f66335f41309009">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d33"><span class="price"><span class="nb">전세 9,000만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 22.1평</span><span>방 3개</span><span>고층/4층</span><span>2004년 사용검사</span></p>
@@ -925,7 +927,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1385198688181" data-lng="129.052032337539" data-link="https://map.kakao.com/link/roadview/35.138520,129.052032"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.138520,129.052032" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m34" data-n="34" data-dep="900000" data-rent="0" data-excl="78.27" data-supply="83.0" data-ktx="35" data-sj="100" data-built="20040427" data-distance="6.501024" data-city="부산" data-gu="사하구" data-rooms="3" data-new="0" data-mark="0" data-rid="4da0c252a04a49fd80b8516f0ba4f556">
+</section><section class="card m" id="m34" data-n="34" data-dep="900000" data-rent="0" data-excl="78.27" data-supply="83.0" data-ktx="35" data-sj="100" data-built="20040427" data-distance="6.501024" data-city="부산" data-gu="사하구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="4da0c252a04a49fd80b8516f0ba4f556">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d34"><span class="price"><span class="nb">전세 9,000만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 23.7평</span><span>방 3개</span><span>5층/6층</span><span>2004년 사용승인</span></p>
@@ -945,7 +947,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1068730472815" data-lng="128.971121347052" data-link="https://map.kakao.com/link/roadview/35.106873,128.971121"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.106873,128.971121" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m35" data-n="35" data-dep="900000" data-rent="0" data-excl="78.27" data-supply="83.0" data-ktx="35" data-sj="100" data-built="20040427" data-distance="6.501024" data-city="부산" data-gu="사하구" data-rooms="3" data-new="0" data-mark="0" data-rid="8b0f3a97e9bd465d996ffecdcd3bc214">
+</section><section class="card m" id="m35" data-n="35" data-dep="900000" data-rent="0" data-excl="78.27" data-supply="83.0" data-ktx="35" data-sj="100" data-built="20040427" data-distance="6.501024" data-city="부산" data-gu="사하구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="8b0f3a97e9bd465d996ffecdcd3bc214">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d35"><span class="price"><span class="nb">전세 9,000만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 23.7평</span><span>방 3개</span><span>5층/6층</span><span>2004년 사용승인</span></p>
@@ -966,7 +968,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1068730472815" data-lng="128.971121347052" data-link="https://map.kakao.com/link/roadview/35.106873,128.971121"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.106873,128.971121" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m36" data-n="36" data-dep="900010" data-rent="10" data-excl="63.37" data-supply="78.87" data-ktx="48" data-sj="69" data-built="20121120" data-distance="11.013474" data-city="부산" data-gu="동래구" data-rooms="3" data-new="0" data-mark="0" data-rid="59d3fe9a1ed64d20807deadb9a1bc282">
+</section><section class="card m" id="m36" data-n="36" data-dep="900010" data-rent="10" data-excl="63.37" data-supply="78.87" data-ktx="48" data-sj="69" data-built="20121120" data-distance="11.013474" data-city="부산" data-gu="동래구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="59d3fe9a1ed64d20807deadb9a1bc282">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d36"><span class="price"><span class="nb">보증금 9,000만</span> <span class="nb"><span class="dot">· </span>월세 10만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 19.2평</span><span>방 3개</span><span>저층/5층</span><span>2012년 사용승인</span></p>
@@ -986,7 +988,7 @@ body{font-size:15px}
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.2122131771104" data-lng="129.063330846343" data-link="https://map.kakao.com/link/roadview/35.212213,129.063331"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.212213,129.063331" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m37" data-n="37" data-dep="900010" data-rent="10" data-excl="73.29" data-supply="73.29" data-ktx="39" data-sj="48" data-built="20140613" data-distance="7.599177" data-city="부산" data-gu="연제구" data-rooms="2" data-new="0" data-mark="0" data-rid="9c6a496b91184f76a72c66de9951ceb4">
+</section><section class="card m" id="m37" data-n="37" data-dep="900010" data-rent="10" data-excl="73.29" data-supply="73.29" data-ktx="39" data-sj="48" data-built="20140613" data-distance="7.599177" data-city="부산" data-gu="연제구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="9c6a496b91184f76a72c66de9951ceb4">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d37"><span class="price"><span class="nb">보증금 9,000만</span> <span class="nb"><span class="dot">· </span>월세 10만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 22.2평</span><span>방 2개</span><span>4층/5층</span><span>2014년 사용승인</span></p>
@@ -1018,7 +1020,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1802388261632" data-lng="129.06572286213" data-link="https://map.kakao.com/link/roadview/35.180239,129.065723"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.180239,129.065723" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m38" data-n="38" data-dep="900020" data-rent="20" data-excl="76.29" data-supply="82.8" data-ktx="39" data-sj="102" data-built="20020222" data-distance="6.907739" data-city="부산" data-gu="사하구" data-rooms="3" data-new="0" data-mark="0" data-rid="d100691e61b749069bdb716b3b9ddd61">
+</section><section class="card m" id="m38" data-n="38" data-dep="900020" data-rent="20" data-excl="76.29" data-supply="82.8" data-ktx="39" data-sj="102" data-built="20020222" data-distance="6.907739" data-city="부산" data-gu="사하구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="d100691e61b749069bdb716b3b9ddd61">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d38"><span class="price"><span class="nb">보증금 9,000만</span> <span class="nb"><span class="dot">· </span>월세 20만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 23.1평</span><span>방 3개</span><span>3층/4층</span><span>2002년 사용승인</span></p>
@@ -1038,7 +1040,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.0922587041708" data-lng="128.971147969775" data-link="https://map.kakao.com/link/roadview/35.092259,128.971148"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.092259,128.971148" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m39" data-n="39" data-dep="900020" data-rent="20" data-excl="76.29" data-supply="82.8" data-ktx="39" data-sj="102" data-built="20020222" data-distance="6.907739" data-city="부산" data-gu="사하구" data-rooms="3" data-new="0" data-mark="0" data-rid="399005e684034b99945c5ba5c26283c7">
+</section><section class="card m" id="m39" data-n="39" data-dep="900020" data-rent="20" data-excl="76.29" data-supply="82.8" data-ktx="39" data-sj="102" data-built="20020222" data-distance="6.907739" data-city="부산" data-gu="사하구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="399005e684034b99945c5ba5c26283c7">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d39"><span class="price"><span class="nb">보증금 9,000만</span> <span class="nb"><span class="dot">· </span>월세 20만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 23.1평</span><span>방 3개</span><span>3층/4층</span><span>2002년 사용승인</span></p>
@@ -1058,7 +1060,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.0922587041708" data-lng="128.971147969775" data-link="https://map.kakao.com/link/roadview/35.092259,128.971148"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.092259,128.971148" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m40" data-n="40" data-dep="900020" data-rent="20" data-excl="59.99" data-supply="59.99" data-ktx="66" data-sj="143" data-built="20131119" data-distance="18.889592" data-city="부산" data-gu="강서구" data-rooms="3" data-new="0" data-mark="0" data-rid="697cb8b64c2c4a8f9a633696c1e75128">
+</section><section class="card m" id="m40" data-n="40" data-dep="900020" data-rent="20" data-excl="59.99" data-supply="59.99" data-ktx="66" data-sj="143" data-built="20131119" data-distance="18.889592" data-city="부산" data-gu="강서구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="697cb8b64c2c4a8f9a633696c1e75128">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d40"><span class="price"><span class="nb">보증금 9,000만</span> <span class="nb"><span class="dot">· </span>월세 20만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 18.1평</span><span>방 3개</span><span>8층/25층</span><span>2013년 사용승인</span></p>
@@ -1078,7 +1080,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1508946511378" data-lng="128.838986989043" data-link="https://map.kakao.com/link/roadview/35.150895,128.838987"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.150895,128.838987" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m41" data-n="41" data-dep="900025" data-rent="25" data-excl="69.4" data-supply="87.8" data-ktx="80" data-sj="30" data-built="20150123" data-distance="20.865265" data-city="부산" data-gu="기장군" data-rooms="3" data-new="0" data-mark="0" data-rid="e974eaccd6ed408b8d0dae560a53999e">
+</section><section class="card m" id="m41" data-n="41" data-dep="900025" data-rent="25" data-excl="69.4" data-supply="87.8" data-ktx="80" data-sj="30" data-built="20150123" data-distance="20.865265" data-city="부산" data-gu="기장군" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="e974eaccd6ed408b8d0dae560a53999e">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d41"><span class="price"><span class="nb">보증금 9,000만</span> <span class="nb"><span class="dot">· </span>월세 25만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 21.0평</span><span>방 3개</span><span>고층/10층</span><span>2015년 사용승인</span></p>
@@ -1115,7 +1117,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.2375929096559" data-lng="129.215452094775" data-link="https://map.kakao.com/link/roadview/35.237593,129.215452"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.237593,129.215452" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m42" data-n="42" data-dep="900030" data-rent="30" data-excl="44.55" data-supply="61.0" data-ktx="33" data-sj="99" data-built="20210427" data-distance="5.721108" data-city="부산" data-gu="사하구" data-rooms="2" data-new="0" data-mark="0" data-rid="d18c3029b3844ed38e43728904d87ace">
+</section><section class="card m" id="m42" data-n="42" data-dep="900030" data-rent="30" data-excl="44.55" data-supply="61.0" data-ktx="33" data-sj="99" data-built="20210427" data-distance="5.721108" data-city="부산" data-gu="사하구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="d18c3029b3844ed38e43728904d87ace">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d42"><span class="price"><span class="nb">보증금 9,000만</span> <span class="nb"><span class="dot">· </span>월세 30만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 13.5평</span><span>방 2개</span><span>3층/5층</span><span>2021년 사용승인</span></p>
@@ -1135,7 +1137,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1028919419179" data-lng="128.980735064366" data-link="https://map.kakao.com/link/roadview/35.102892,128.980735"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.102892,128.980735" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m43" data-n="43" data-dep="940005" data-rent="5" data-excl="49.68" data-supply="55.61" data-ktx="44" data-sj="68" data-built="20011207" data-distance="12.869874" data-city="부산" data-gu="금정구" data-rooms="2" data-new="0" data-mark="0" data-rid="c54972e01ba0435b8d5491e52b72af11">
+</section><section class="card m" id="m43" data-n="43" data-dep="940005" data-rent="5" data-excl="49.68" data-supply="55.61" data-ktx="44" data-sj="68" data-built="20011207" data-distance="12.869874" data-city="부산" data-gu="금정구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="c54972e01ba0435b8d5491e52b72af11">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d43"><span class="price"><span class="nb">보증금 9,400만</span> <span class="nb"><span class="dot">· </span>월세 5만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 15.0평</span><span>방 2개</span><span>저층/4층</span><span>2001년 사용승인</span></p>
@@ -1173,7 +1175,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.2249420353162" data-lng="129.085154218417" data-link="https://map.kakao.com/link/roadview/35.224942,129.085154"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.224942,129.085154" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m44" data-n="44" data-dep="940010" data-rent="10" data-excl="59.97" data-supply="59.97" data-ktx="66" data-sj="143" data-built="20131119" data-distance="18.889592" data-city="부산" data-gu="강서구" data-rooms="3" data-new="0" data-mark="0" data-rid="978d9356957842868a00c2fd8bb4161f">
+</section><section class="card m" id="m44" data-n="44" data-dep="940010" data-rent="10" data-excl="59.97" data-supply="59.97" data-ktx="66" data-sj="143" data-built="20131119" data-distance="18.889592" data-city="부산" data-gu="강서구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="978d9356957842868a00c2fd8bb4161f">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d44"><span class="price"><span class="nb">보증금 9,400만</span> <span class="nb"><span class="dot">· </span>월세 10만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 18.1평</span><span>방 3개</span><span>고층/19층</span><span>2013년 사용승인</span></p>
@@ -1193,7 +1195,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1508946511378" data-lng="128.838986989043" data-link="https://map.kakao.com/link/roadview/35.150895,128.838987"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.150895,128.838987" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m45" data-n="45" data-dep="950000" data-rent="0" data-excl="54.22" data-supply="94.28" data-ktx="67" data-sj="52" data-built="20180615" data-distance="11.721468" data-city="부산" data-gu="해운대구" data-rooms="2" data-new="0" data-mark="0" data-rid="00a53a903c3d443e8d1e507b57f065bb">
+</section><section class="card m" id="m45" data-n="45" data-dep="950000" data-rent="0" data-excl="54.22" data-supply="94.28" data-ktx="67" data-sj="52" data-built="20180615" data-distance="11.721468" data-city="부산" data-gu="해운대구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="00a53a903c3d443e8d1e507b57f065bb">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d45"><span class="price"><span class="nb">전세 9,500만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 16.4평</span><span>방 2개</span><span>저층/5층</span><span>2018년 사용승인</span></p>
@@ -1213,7 +1215,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1902814004467" data-lng="129.131843590065" data-link="https://map.kakao.com/link/roadview/35.190281,129.131844"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.190281,129.131844" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m46" data-n="46" data-dep="950005" data-rent="5" data-excl="41.32" data-supply="56.0" data-ktx="37" data-sj="75" data-built="20270215" data-distance="5.149355" data-city="부산" data-gu="부산진구" data-rooms="2" data-new="0" data-mark="0" data-rid="145185e714b84375a78d36ed1cdf8035">
+</section><section class="card m" id="m46" data-n="46" data-dep="950005" data-rent="5" data-excl="41.32" data-supply="56.0" data-ktx="37" data-sj="75" data-built="20270215" data-distance="5.149355" data-city="부산" data-gu="부산진구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="145185e714b84375a78d36ed1cdf8035">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d46"><span class="price"><span class="nb">보증금 9,500만</span> <span class="nb"><span class="dot">· </span>월세 5만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 12.5평</span><span>방 2개</span><span>중층/15층</span><span>2027년 사용승인</span></p>
@@ -1235,7 +1237,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.160050673057" data-lng="129.030352293763" data-link="https://map.kakao.com/link/roadview/35.160051,129.030352"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.160051,129.030352" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m47" data-n="47" data-dep="950025" data-rent="25" data-excl="59.61" data-supply="68.61" data-ktx="44" data-sj="64" data-built="20140324" data-distance="11.322882" data-city="부산" data-gu="동래구" data-rooms="3" data-new="0" data-mark="0" data-rid="8237477d701b4b5898036e161bc03cfc">
+</section><section class="card m" id="m47" data-n="47" data-dep="950025" data-rent="25" data-excl="59.61" data-supply="68.61" data-ktx="44" data-sj="64" data-built="20140324" data-distance="11.322882" data-city="부산" data-gu="동래구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="8237477d701b4b5898036e161bc03cfc">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d47"><span class="price"><span class="nb">보증금 9,500만</span> <span class="nb"><span class="dot">· </span>월세 25만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 18.0평</span><span>방 3개</span><span>5층/5층</span><span>2014년 사용승인</span></p>
@@ -1256,7 +1258,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.2136229787983" data-lng="129.071599951789" data-link="https://map.kakao.com/link/roadview/35.213623,129.071600"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.213623,129.071600" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m48" data-n="48" data-dep="950032" data-rent="32" data-excl="59.99" data-supply="84.89" data-ktx="73" data-sj="149" data-built="20170427" data-distance="18.857185" data-city="부산" data-gu="강서구" data-rooms="3" data-new="1" data-mark="0" data-rid="c4ec9f97b4ee471db05ef5a895eecc82">
+</section><section class="card m" id="m48" data-n="48" data-dep="950032" data-rent="32" data-excl="59.99" data-supply="84.89" data-ktx="73" data-sj="149" data-built="20170427" data-distance="18.857185" data-city="부산" data-gu="강서구" data-rooms="3" data-new="1" data-src="lh" data-mark="0" data-rid="c4ec9f97b4ee471db05ef5a895eecc82">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d48"><span class="price"><span class="nb">보증금 9,500만</span> <span class="nb"><span class="dot">· </span>월세 32만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 18.1평</span><span>방 3개</span><span>고층/25층</span><span>2017년 사용승인</span></p>
@@ -1279,7 +1281,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1518194278834" data-lng="128.839600768448" data-link="https://map.kakao.com/link/roadview/35.151819,128.839601"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.151819,128.839601" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m49" data-n="49" data-dep="950045" data-rent="45" data-excl="63.4" data-supply="90.01" data-ktx="56" data-sj="90" data-built="20201125" data-distance="7.980474" data-city="부산" data-gu="사상구" data-rooms="2" data-new="0" data-mark="0" data-rid="63d36e57f1ae4713add58c13ae18b166">
+</section><section class="card m" id="m49" data-n="49" data-dep="950045" data-rent="45" data-excl="63.4" data-supply="90.01" data-ktx="56" data-sj="90" data-built="20201125" data-distance="7.980474" data-city="부산" data-gu="사상구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="63d36e57f1ae4713add58c13ae18b166">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d49"><span class="price"><span class="nb">보증금 9,500만</span> <span class="nb"><span class="dot">· </span>월세 45만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 19.2평</span><span>방 2개</span><span>저층/8층</span><span>2020년 사용승인</span></p>
@@ -1299,7 +1301,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1735226144941" data-lng="128.991618587251" data-link="https://map.kakao.com/link/roadview/35.173523,128.991619"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.173523,128.991619" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m50" data-n="50" data-dep="950045" data-rent="45" data-excl="63.4" data-supply="90.0" data-ktx="56" data-sj="90" data-built="20201125" data-distance="7.980474" data-city="부산" data-gu="사상구" data-rooms="2" data-new="0" data-mark="0" data-rid="ef3aea20f4cb4d70b8825650504d4278">
+</section><section class="card m" id="m50" data-n="50" data-dep="950045" data-rent="45" data-excl="63.4" data-supply="90.0" data-ktx="56" data-sj="90" data-built="20201125" data-distance="7.980474" data-city="부산" data-gu="사상구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="ef3aea20f4cb4d70b8825650504d4278">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d50"><span class="price"><span class="nb">보증금 9,500만</span> <span class="nb"><span class="dot">· </span>월세 45만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 19.2평</span><span>방 2개</span><span>2층/8층</span><span>2020년 사용승인</span></p>
@@ -1319,7 +1321,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1735226144941" data-lng="128.991618587251" data-link="https://map.kakao.com/link/roadview/35.173523,128.991619"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.173523,128.991619" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m51" data-n="51" data-dep="950045" data-rent="45" data-excl="63.4" data-supply="90.0" data-ktx="56" data-sj="90" data-built="20201125" data-distance="7.980474" data-city="부산" data-gu="사상구" data-rooms="2" data-new="0" data-mark="0" data-rid="5315c74620da464d968e55bab67350e2">
+</section><section class="card m" id="m51" data-n="51" data-dep="950045" data-rent="45" data-excl="63.4" data-supply="90.0" data-ktx="56" data-sj="90" data-built="20201125" data-distance="7.980474" data-city="부산" data-gu="사상구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="5315c74620da464d968e55bab67350e2">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d51"><span class="price"><span class="nb">보증금 9,500만</span> <span class="nb"><span class="dot">· </span>월세 45만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 19.2평</span><span>방 2개</span><span>2층/8층</span><span>2020년 사용승인</span></p>
@@ -1355,7 +1357,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1735226144941" data-lng="128.991618587251" data-link="https://map.kakao.com/link/roadview/35.173523,128.991619"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.173523,128.991619" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m52" data-n="52" data-dep="950045" data-rent="45" data-excl="62.22" data-supply="88.56" data-ktx="56" data-sj="90" data-built="20201125" data-distance="7.980474" data-city="부산" data-gu="사상구" data-rooms="2" data-new="0" data-mark="0" data-rid="806fb0cb2b8a4a1887061b55db84b4b9">
+</section><section class="card m" id="m52" data-n="52" data-dep="950045" data-rent="45" data-excl="62.22" data-supply="88.56" data-ktx="56" data-sj="90" data-built="20201125" data-distance="7.980474" data-city="부산" data-gu="사상구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="806fb0cb2b8a4a1887061b55db84b4b9">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d52"><span class="price"><span class="nb">보증금 9,500만</span> <span class="nb"><span class="dot">· </span>월세 45만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 18.8평</span><span>방 2개</span><span>3층/8층</span><span>2020년 사용승인</span></p>
@@ -1375,7 +1377,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1735226144941" data-lng="128.991618587251" data-link="https://map.kakao.com/link/roadview/35.173523,128.991619"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.173523,128.991619" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m53" data-n="53" data-dep="950045" data-rent="45" data-excl="62.22" data-supply="88.55" data-ktx="56" data-sj="90" data-built="20201125" data-distance="7.980474" data-city="부산" data-gu="사상구" data-rooms="2" data-new="0" data-mark="0" data-rid="2619076b73924829b93ae2c501864bba">
+</section><section class="card m" id="m53" data-n="53" data-dep="950045" data-rent="45" data-excl="62.22" data-supply="88.55" data-ktx="56" data-sj="90" data-built="20201125" data-distance="7.980474" data-city="부산" data-gu="사상구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="2619076b73924829b93ae2c501864bba">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d53"><span class="price"><span class="nb">보증금 9,500만</span> <span class="nb"><span class="dot">· </span>월세 45만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 18.8평</span><span>방 2개</span><span>중층/7층</span><span>2020년 사용승인</span></p>
@@ -1395,7 +1397,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1735226144941" data-lng="128.991618587251" data-link="https://map.kakao.com/link/roadview/35.173523,128.991619"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.173523,128.991619" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m54" data-n="54" data-dep="950045" data-rent="45" data-excl="42.23" data-supply="51.88" data-ktx="56" data-sj="90" data-built="20201125" data-distance="7.980474" data-city="부산" data-gu="사상구" data-rooms="2" data-new="0" data-mark="0" data-rid="4b62f49a9a4f472c854cdc6cd2102656">
+</section><section class="card m" id="m54" data-n="54" data-dep="950045" data-rent="45" data-excl="42.23" data-supply="51.88" data-ktx="56" data-sj="90" data-built="20201125" data-distance="7.980474" data-city="부산" data-gu="사상구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="4b62f49a9a4f472c854cdc6cd2102656">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d54"><span class="price"><span class="nb">보증금 9,500만</span> <span class="nb"><span class="dot">· </span>월세 45만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 12.8평</span><span>방 2개</span><span>4층/8층</span><span>2020년 사용승인</span></p>
@@ -1415,7 +1417,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1735226144941" data-lng="128.991618587251" data-link="https://map.kakao.com/link/roadview/35.173523,128.991619"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.173523,128.991619" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m55" data-n="55" data-dep="1000000" data-rent="0" data-excl="50.76" data-supply="57.53" data-ktx="32" data-sj="60" data-built="20030317" data-distance="6.794139" data-city="부산" data-gu="부산진구" data-rooms="2" data-new="1" data-mark="0" data-rid="75ee40fbb0dc42e38a14d0e627bac210">
+</section><section class="card m" id="m55" data-n="55" data-dep="1000000" data-rent="0" data-excl="50.76" data-supply="57.53" data-ktx="32" data-sj="60" data-built="20030317" data-distance="6.794139" data-city="부산" data-gu="부산진구" data-rooms="2" data-new="1" data-src="lh" data-mark="0" data-rid="75ee40fbb0dc42e38a14d0e627bac210">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d55"><span class="price"><span class="nb">전세 1억</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 15.4평</span><span>방 2개</span><span>2층/4층</span><span>2003년 사용승인</span></p>
@@ -1435,7 +1437,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1729933727285" data-lng="129.064420593786" data-link="https://map.kakao.com/link/roadview/35.172993,129.064421"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.172993,129.064421" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m56" data-n="56" data-dep="1000000" data-rent="0" data-excl="42.9" data-supply="55.13" data-ktx="34" data-sj="101" data-built="20170530" data-distance="5.666643" data-city="부산" data-gu="사하구" data-rooms="2" data-new="0" data-mark="0" data-rid="35e6f095b366424ba6b8b52a0eb2a8d8">
+</section><section class="card m" id="m56" data-n="56" data-dep="1000000" data-rent="0" data-excl="42.9" data-supply="55.13" data-ktx="34" data-sj="101" data-built="20170530" data-distance="5.666643" data-city="부산" data-gu="사하구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="35e6f095b366424ba6b8b52a0eb2a8d8">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d56"><span class="price"><span class="nb">전세 1억</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 13.0평</span><span>방 2개</span><span>고층/5층</span><span>2017년 사용승인</span></p>
@@ -1474,7 +1476,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1034105030926" data-lng="128.981202479087" data-link="https://map.kakao.com/link/roadview/35.103411,128.981202"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.103411,128.981202" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m57" data-n="57" data-dep="1000015" data-rent="15" data-excl="60.0" data-supply="60.0" data-ktx="36" data-sj="64" data-built="20121228" data-distance="8.563620" data-city="부산" data-gu="연제구" data-rooms="3" data-new="0" data-mark="0" data-rid="b6733d40e7cd4fb8a444697f474bac9d">
+</section><section class="card m" id="m57" data-n="57" data-dep="1000015" data-rent="15" data-excl="60.0" data-supply="60.0" data-ktx="36" data-sj="64" data-built="20121228" data-distance="8.563620" data-city="부산" data-gu="연제구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="b6733d40e7cd4fb8a444697f474bac9d">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d57"><span class="price"><span class="nb">보증금 1억</span> <span class="nb"><span class="dot">· </span>월세 15만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 18.2평</span><span>방 3개</span><span>5층/5층</span><span>2012년 사용승인</span></p>
@@ -1498,7 +1500,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.182759856989" data-lng="129.086075248053" data-link="https://map.kakao.com/link/roadview/35.182760,129.086075"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.182760,129.086075" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m58" data-n="58" data-dep="1000025" data-rent="25" data-excl="69.22" data-supply="90.99" data-ktx="40" data-sj="105" data-built="20121203" data-distance="6.685921" data-city="부산" data-gu="사하구" data-rooms="3" data-new="0" data-mark="0" data-rid="c82affcfed13499984c5a1cd12f0b279">
+</section><section class="card m" id="m58" data-n="58" data-dep="1000025" data-rent="25" data-excl="69.22" data-supply="90.99" data-ktx="40" data-sj="105" data-built="20121203" data-distance="6.685921" data-city="부산" data-gu="사하구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="c82affcfed13499984c5a1cd12f0b279">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d58"><span class="price"><span class="nb">보증금 1억</span> <span class="nb"><span class="dot">· </span>월세 25만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 20.9평</span><span>방 3개</span><span>중층/5층</span><span>2012년 사용승인</span></p>
@@ -1519,7 +1521,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1094717896823" data-lng="128.968721252761" data-link="https://map.kakao.com/link/roadview/35.109472,128.968721"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.109472,128.968721" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m59" data-n="59" data-dep="1000025" data-rent="25" data-excl="55.34" data-supply="71.59" data-ktx="39" data-sj="56" data-built="20120312" data-distance="9.847932" data-city="부산" data-gu="동래구" data-rooms="2" data-new="1" data-mark="0" data-rid="0534e465fdfa406fb9a3bc65ef2bb08f">
+</section><section class="card m" id="m59" data-n="59" data-dep="1000025" data-rent="25" data-excl="55.34" data-supply="71.59" data-ktx="39" data-sj="56" data-built="20120312" data-distance="9.847932" data-city="부산" data-gu="동래구" data-rooms="2" data-new="1" data-src="lh" data-mark="0" data-rid="0534e465fdfa406fb9a3bc65ef2bb08f">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d59"><span class="price"><span class="nb">보증금 1억</span> <span class="nb"><span class="dot">· </span>월세 25만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 16.7평</span><span>방 2개</span><span>고층/5층</span><span>2012년 사용승인</span></p>
@@ -1539,7 +1541,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1992363799952" data-lng="129.074328096218" data-link="https://map.kakao.com/link/roadview/35.199236,129.074328"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.199236,129.074328" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m60" data-n="60" data-dep="1000030" data-rent="30" data-excl="58.63" data-supply="101.26" data-ktx="37" data-sj="58" data-built="20190927" data-distance="5.507653" data-city="부산" data-gu="남구" data-rooms="2" data-new="1" data-mark="0" data-rid="a35daffb3256418f90c2893bd7b0a49f">
+</section><section class="card m" id="m60" data-n="60" data-dep="1000030" data-rent="30" data-excl="58.63" data-supply="101.26" data-ktx="37" data-sj="58" data-built="20190927" data-distance="5.507653" data-city="부산" data-gu="남구" data-rooms="2" data-new="1" data-src="lh" data-mark="0" data-rid="a35daffb3256418f90c2893bd7b0a49f">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d60"><span class="price"><span class="nb">보증금 1억</span> <span class="nb"><span class="dot">· </span>월세 30만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 17.7평</span><span>방 2개</span><span>저층/11층</span><span>2019년 사용검사</span></p>
@@ -1559,7 +1561,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1303385683753" data-lng="129.099413005228" data-link="https://map.kakao.com/link/roadview/35.130339,129.099413"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.130339,129.099413" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m61" data-n="61" data-dep="1000030" data-rent="30" data-excl="44.65" data-supply="55.25" data-ktx="42" data-sj="66" data-built="20160921" data-distance="10.097391" data-city="부산" data-gu="동래구" data-rooms="2" data-new="0" data-mark="0" data-rid="7f5aecbb1a054f86aa1fc61fa26aa579">
+</section><section class="card m" id="m61" data-n="61" data-dep="1000030" data-rent="30" data-excl="44.65" data-supply="55.25" data-ktx="42" data-sj="66" data-built="20160921" data-distance="10.097391" data-city="부산" data-gu="동래구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="7f5aecbb1a054f86aa1fc61fa26aa579">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d61"><span class="price"><span class="nb">보증금 1억</span> <span class="nb"><span class="dot">· </span>월세 30만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 13.5평</span><span>방 2개</span><span>10층/12층</span><span>2016년 사용승인</span></p>
@@ -1579,7 +1581,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.2027516299336" data-lng="129.069209052915" data-link="https://map.kakao.com/link/roadview/35.202752,129.069209"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.202752,129.069209" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m62" data-n="62" data-dep="1000045" data-rent="45" data-excl="59.99" data-supply="82.54" data-ktx="83" data-sj="83" data-built="20121123" data-distance="26.669327" data-city="부산" data-gu="기장군" data-rooms="2" data-new="0" data-mark="0" data-rid="862c12b9fc774dc196009101ed1c302d">
+</section><section class="card m" id="m62" data-n="62" data-dep="1000045" data-rent="45" data-excl="59.99" data-supply="82.54" data-ktx="83" data-sj="83" data-built="20121123" data-distance="26.669327" data-city="부산" data-gu="기장군" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="862c12b9fc774dc196009101ed1c302d">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d62"><span class="price"><span class="nb">보증금 1억</span> <span class="nb"><span class="dot">· </span>월세 45만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 18.1평</span><span>방 2개</span><span>중층/20층</span><span>2012년 사용승인</span></p>
@@ -1599,7 +1601,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.3332892479738" data-lng="129.162836632655" data-link="https://map.kakao.com/link/roadview/35.333289,129.162837"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.333289,129.162837" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m63" data-n="63" data-dep="1000050" data-rent="50" data-excl="71.08" data-supply="82.0" data-ktx="46" data-sj="42" data-built="20110803" data-distance="8.707721" data-city="부산" data-gu="수영구" data-rooms="3" data-new="0" data-mark="0" data-rid="3744ebd3e0b94bb5948548a93727167e">
+</section><section class="card m" id="m63" data-n="63" data-dep="1000050" data-rent="50" data-excl="71.08" data-supply="82.0" data-ktx="46" data-sj="42" data-built="20110803" data-distance="8.707721" data-city="부산" data-gu="수영구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="3744ebd3e0b94bb5948548a93727167e">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d63"><span class="price"><span class="nb">보증금 1억</span> <span class="nb"><span class="dot">· </span>월세 50만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 21.5평</span><span>방 3개</span><span>저층/5층</span><span>2011년 사용승인</span></p>
@@ -1619,7 +1621,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1639424427042" data-lng="129.116426840589" data-link="https://map.kakao.com/link/roadview/35.163942,129.116427"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.163942,129.116427" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m64" data-n="64" data-dep="1100000" data-rent="0" data-excl="74.88" data-supply="82.16" data-ktx="41" data-sj="76" data-built="20030825" data-distance="7.366450" data-city="부산" data-gu="사상구" data-rooms="3" data-new="0" data-mark="0" data-rid="e4599a0840914fa3887aee9d1f04beb2">
+</section><section class="card m" id="m64" data-n="64" data-dep="1100000" data-rent="0" data-excl="74.88" data-supply="82.16" data-ktx="41" data-sj="76" data-built="20030825" data-distance="7.366450" data-city="부산" data-gu="사상구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="e4599a0840914fa3887aee9d1f04beb2">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d64"><span class="price"><span class="nb">전세 1억 1,000만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 22.7평</span><span>방 3개</span><span>5층/5층</span><span>2003년 사용승인</span></p>
@@ -1641,7 +1643,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1637097230106" data-lng="128.987406551378" data-link="https://map.kakao.com/link/roadview/35.163710,128.987407"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.163710,128.987407" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m65" data-n="65" data-dep="1100000" data-rent="0" data-excl="57.5" data-supply="74.83" data-ktx="38" data-sj="105" data-built="20190620" data-distance="5.898507" data-city="부산" data-gu="사하구" data-rooms="2" data-new="0" data-mark="0" data-rid="2cf79857e15e4517a042b65b0c393ad2">
+</section><section class="card m" id="m65" data-n="65" data-dep="1100000" data-rent="0" data-excl="57.5" data-supply="74.83" data-ktx="38" data-sj="105" data-built="20190620" data-distance="5.898507" data-city="부산" data-gu="사하구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="2cf79857e15e4517a042b65b0c393ad2">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d65"><span class="price"><span class="nb">전세 1억 1,000만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 17.4평</span><span>방 2개</span><span>고층/5층</span><span>2019년 사용승인</span></p>
@@ -1680,7 +1682,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.109426837789" data-lng="128.977421061595" data-link="https://map.kakao.com/link/roadview/35.109427,128.977421"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.109427,128.977421" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m66" data-n="66" data-dep="1100000" data-rent="0" data-excl="45.83" data-supply="61.53" data-ktx="30" data-sj="65" data-built="20121005" data-distance="7.404003" data-city="부산" data-gu="부산진구" data-rooms="2" data-new="1" data-mark="0" data-rid="fd7b0c9acaa94e418b15e59eed49f761">
+</section><section class="card m" id="m66" data-n="66" data-dep="1100000" data-rent="0" data-excl="45.83" data-supply="61.53" data-ktx="30" data-sj="65" data-built="20121005" data-distance="7.404003" data-city="부산" data-gu="부산진구" data-rooms="2" data-new="1" data-src="lh" data-mark="0" data-rid="fd7b0c9acaa94e418b15e59eed49f761">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d66"><span class="price"><span class="nb">전세 1억 1,000만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 13.9평</span><span>방 2개</span><span>고층/8층</span><span>2012년 사용승인</span></p>
@@ -1700,7 +1702,7 @@ LH 전세임대의 최종 계약 가능 여부는 LH 권리분석 결과에 따�
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1747432013329" data-lng="129.077200451705" data-link="https://map.kakao.com/link/roadview/35.174743,129.077200"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.174743,129.077200" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m67" data-n="67" data-dep="1100015" data-rent="15" data-excl="48.78" data-supply="65.19" data-ktx="29" data-sj="58" data-built="20140127" data-distance="7.294063" data-city="부산" data-gu="부산진구" data-rooms="2" data-new="1" data-mark="0" data-rid="29d9fc9663294d74b402f5134711a158">
+</section><section class="card m" id="m67" data-n="67" data-dep="1100015" data-rent="15" data-excl="48.78" data-supply="65.19" data-ktx="29" data-sj="58" data-built="20140127" data-distance="7.294063" data-city="부산" data-gu="부산진구" data-rooms="2" data-new="1" data-src="lh" data-mark="0" data-rid="29d9fc9663294d74b402f5134711a158">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d67"><span class="price"><span class="nb">보증금 1억 1,000만</span> <span class="nb"><span class="dot">· </span>월세 15만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 14.8평</span><span>방 2개</span><span>2층/10층</span><span>2014년 사용승인</span></p>
@@ -1745,7 +1747,7 @@ https://naver.me/xy7aY62r
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1750775517892" data-lng="129.073366392741" data-link="https://map.kakao.com/link/roadview/35.175078,129.073366"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.175078,129.073366" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m68" data-n="68" data-dep="1100015" data-rent="15" data-excl="48.79" data-supply="58.66" data-ktx="27" data-sj="52" data-built="20141208" data-distance="3.692680" data-city="부산" data-gu="남구" data-rooms="2" data-new="0" data-mark="0" data-rid="a5f8593c661b416a836dc53d488ec55a">
+</section><section class="card m" id="m68" data-n="68" data-dep="1100015" data-rent="15" data-excl="48.79" data-supply="58.66" data-ktx="27" data-sj="52" data-built="20141208" data-distance="3.692680" data-city="부산" data-gu="남구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="a5f8593c661b416a836dc53d488ec55a">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d68"><span class="price"><span class="nb">보증금 1억 1,000만</span> <span class="nb"><span class="dot">· </span>월세 15만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 14.8평</span><span>방 2개</span><span>고층/15층</span><span>2014년 사용승인</span></p>
@@ -1773,7 +1775,7 @@ https://naver.me/xy7aY62r
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1407352121932" data-lng="129.067184560144" data-link="https://map.kakao.com/link/roadview/35.140735,129.067185"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.140735,129.067185" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m69" data-n="69" data-dep="1100020" data-rent="20" data-excl="82.99" data-supply="100.0" data-ktx="28" data-sj="62" data-built="20070430" data-distance="5.204601" data-city="부산" data-gu="부산진구" data-rooms="3" data-new="0" data-mark="0" data-rid="c077046380fb4db2b794b645043839fd">
+</section><section class="card m" id="m69" data-n="69" data-dep="1100020" data-rent="20" data-excl="82.99" data-supply="100.0" data-ktx="28" data-sj="62" data-built="20070430" data-distance="5.204601" data-city="부산" data-gu="부산진구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="c077046380fb4db2b794b645043839fd">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d69"><span class="price"><span class="nb">보증금 1억 1,000만</span> <span class="nb"><span class="dot">· </span>월세 20만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 25.1평</span><span>방 3개</span><span>고층/10층</span><span>2007년 사용승인</span></p>
@@ -1793,7 +1795,7 @@ https://naver.me/xy7aY62r
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1605474275891" data-lng="129.053598919433" data-link="https://map.kakao.com/link/roadview/35.160547,129.053599"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.160547,129.053599" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m70" data-n="70" data-dep="1100020" data-rent="20" data-excl="41.88" data-supply="56.05" data-ktx="28" data-sj="58" data-built="20141013" data-distance="4.818696" data-city="부산" data-gu="부산진구" data-rooms="2" data-new="0" data-mark="0" data-rid="28f8dcf35ef7454187730a82a6a776ca">
+</section><section class="card m" id="m70" data-n="70" data-dep="1100020" data-rent="20" data-excl="41.88" data-supply="56.05" data-ktx="28" data-sj="58" data-built="20141013" data-distance="4.818696" data-city="부산" data-gu="부산진구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="28f8dcf35ef7454187730a82a6a776ca">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d70"><span class="price"><span class="nb">보증금 1억 1,000만</span> <span class="nb"><span class="dot">· </span>월세 20만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 12.7평</span><span>방 2개</span><span>고층/13층</span><span>2014년 사용승인</span></p>
@@ -1818,7 +1820,7 @@ https://naver.me/xy7aY62r
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1542752909726" data-lng="129.063594906789" data-link="https://map.kakao.com/link/roadview/35.154275,129.063595"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.154275,129.063595" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m71" data-n="71" data-dep="1100030" data-rent="30" data-excl="59.63" data-supply="67.0" data-ktx="34" data-sj="62" data-built="20040518" data-distance="7.893788" data-city="부산" data-gu="연제구" data-rooms="3" data-new="0" data-mark="0" data-rid="8af0750cc9894e739f55b1e8af26e357">
+</section><section class="card m" id="m71" data-n="71" data-dep="1100030" data-rent="30" data-excl="59.63" data-supply="67.0" data-ktx="34" data-sj="62" data-built="20040518" data-distance="7.893788" data-city="부산" data-gu="연제구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="8af0750cc9894e739f55b1e8af26e357">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d71"><span class="price"><span class="nb">보증금 1억 1,000만</span> <span class="nb"><span class="dot">· </span>월세 30만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 18.0평</span><span>방 3개</span><span>중층/5층</span><span>2004년 사용승인</span></p>
@@ -1839,7 +1841,7 @@ https://naver.me/xy7aY62r
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1752284469635" data-lng="129.087351798915" data-link="https://map.kakao.com/link/roadview/35.175228,129.087352"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.175228,129.087352" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m72" data-n="72" data-dep="1100040" data-rent="40" data-excl="53.78" data-supply="76.35" data-ktx="35" data-sj="53" data-built="20161129" data-distance="9.088942" data-city="부산" data-gu="연제구" data-rooms="2" data-new="0" data-mark="0" data-rid="619939cbe9bb4107a173bbd8edf5c00b">
+</section><section class="card m" id="m72" data-n="72" data-dep="1100040" data-rent="40" data-excl="53.78" data-supply="76.35" data-ktx="35" data-sj="53" data-built="20161129" data-distance="9.088942" data-city="부산" data-gu="연제구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="619939cbe9bb4107a173bbd8edf5c00b">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d72"><span class="price"><span class="nb">보증금 1억 1,000만</span> <span class="nb"><span class="dot">· </span>월세 40만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 16.3평</span><span>방 2개</span><span>저층/15층</span><span>2016년 사용승인</span></p>
@@ -1859,7 +1861,7 @@ https://naver.me/xy7aY62r
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1890564078482" data-lng="129.083521031505" data-link="https://map.kakao.com/link/roadview/35.189056,129.083521"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.189056,129.083521" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m73" data-n="73" data-dep="1100045" data-rent="45" data-excl="71.26" data-supply="86.0" data-ktx="37" data-sj="104" data-built="20200327" data-distance="7.408855" data-city="부산" data-gu="사하구" data-rooms="3" data-new="0" data-mark="0" data-rid="37331a4251eb45f18aaa57252f31c76b">
+</section><section class="card m" id="m73" data-n="73" data-dep="1100045" data-rent="45" data-excl="71.26" data-supply="86.0" data-ktx="37" data-sj="104" data-built="20200327" data-distance="7.408855" data-city="부산" data-gu="사하구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="37331a4251eb45f18aaa57252f31c76b">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d73"><span class="price"><span class="nb">보증금 1억 1,000만</span> <span class="nb"><span class="dot">· </span>월세 45만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 21.6평</span><span>방 3개</span><span>5층/12층</span><span>2020년 사용승인</span></p>
@@ -1879,7 +1881,7 @@ https://naver.me/xy7aY62r
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1044036370185" data-lng="128.961477859843" data-link="https://map.kakao.com/link/roadview/35.104404,128.961478"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.104404,128.961478" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m74" data-n="74" data-dep="1200035" data-rent="35" data-excl="48.25" data-supply="65.8" data-ktx="39" data-sj="62" data-built="20151203" data-distance="11.477058" data-city="부산" data-gu="동래구" data-rooms="2" data-new="0" data-mark="0" data-rid="d40493709eff4feeb7651260c662849b">
+</section><section class="card m" id="m74" data-n="74" data-dep="1200035" data-rent="35" data-excl="48.25" data-supply="65.8" data-ktx="39" data-sj="62" data-built="20151203" data-distance="11.477058" data-city="부산" data-gu="동래구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="d40493709eff4feeb7651260c662849b">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d74"><span class="price"><span class="nb">보증금 1억 2,000만</span> <span class="nb"><span class="dot">· </span>월세 35만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 14.6평</span><span>방 2개</span><span>고층/15층</span><span>2015년 사용승인</span></p>
@@ -1901,7 +1903,7 @@ https://naver.me/xy7aY62r
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.2137228305674" data-lng="129.077655503334" data-link="https://map.kakao.com/link/roadview/35.213723,129.077656"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.213723,129.077656" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m75" data-n="75" data-dep="1200040" data-rent="40" data-excl="71.26" data-supply="84.0" data-ktx="37" data-sj="104" data-built="20200327" data-distance="7.408855" data-city="부산" data-gu="사하구" data-rooms="3" data-new="0" data-mark="0" data-rid="10b30fb66e86445a8522801ee3c398ce">
+</section><section class="card m" id="m75" data-n="75" data-dep="1200040" data-rent="40" data-excl="71.26" data-supply="84.0" data-ktx="37" data-sj="104" data-built="20200327" data-distance="7.408855" data-city="부산" data-gu="사하구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="10b30fb66e86445a8522801ee3c398ce">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d75"><span class="price"><span class="nb">보증금 1억 2,000만</span> <span class="nb"><span class="dot">· </span>월세 40만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 21.6평</span><span>방 3개</span><span>4층/12층</span><span>2020년 사용승인</span></p>
@@ -1921,7 +1923,7 @@ https://naver.me/xy7aY62r
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1044036370185" data-lng="128.961477859843" data-link="https://map.kakao.com/link/roadview/35.104404,128.961478"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.104404,128.961478" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m76" data-n="76" data-dep="1300000" data-rent="0" data-excl="72.51" data-supply="79.18" data-ktx="40" data-sj="46" data-built="20000923" data-distance="7.726071" data-city="부산" data-gu="수영구" data-rooms="3" data-new="1" data-mark="0" data-rid="4cce1c04c26f4018a4f0249fd9b6c05b">
+</section><section class="card m" id="m76" data-n="76" data-dep="1300000" data-rent="0" data-excl="72.51" data-supply="79.18" data-ktx="40" data-sj="46" data-built="20000923" data-distance="7.726071" data-city="부산" data-gu="수영구" data-rooms="3" data-new="1" data-src="lh" data-mark="0" data-rid="4cce1c04c26f4018a4f0249fd9b6c05b">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d76"><span class="price"><span class="nb">전세 1억 3,000만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 21.9평</span><span>방 3개</span><span>저층/4층</span><span>2000년 사용승인</span></p>
@@ -1941,7 +1943,7 @@ https://naver.me/xy7aY62r
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1593281088124" data-lng="129.107088313935" data-link="https://map.kakao.com/link/roadview/35.159328,129.107088"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.159328,129.107088" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m77" data-n="77" data-dep="1300000" data-rent="0" data-excl="48.78" data-supply="65.19" data-ktx="29" data-sj="58" data-built="20140127" data-distance="7.294063" data-city="부산" data-gu="부산진구" data-rooms="2" data-new="0" data-mark="0" data-rid="f95d1285a3784c6dbcdb5ba8de4d3460">
+</section><section class="card m" id="m77" data-n="77" data-dep="1300000" data-rent="0" data-excl="48.78" data-supply="65.19" data-ktx="29" data-sj="58" data-built="20140127" data-distance="7.294063" data-city="부산" data-gu="부산진구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="f95d1285a3784c6dbcdb5ba8de4d3460">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d77"><span class="price"><span class="nb">전세 1억 3,000만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 14.8평</span><span>방 2개</span><span>2층/10층</span><span>2014년 사용승인</span></p>
@@ -1961,7 +1963,7 @@ https://naver.me/xy7aY62r
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1750775517892" data-lng="129.073366392741" data-link="https://map.kakao.com/link/roadview/35.175078,129.073366"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.175078,129.073366" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m78" data-n="78" data-dep="1350000" data-rent="0" data-excl="67.46" data-supply="136.98" data-ktx="22" data-sj="56" data-built="20101112" data-distance="3.311234" data-city="부산" data-gu="동구" data-rooms="2" data-new="0" data-mark="0" data-rid="47b6e02665954c4d92e18aea52e618a8">
+</section><section class="card m" id="m78" data-n="78" data-dep="1350000" data-rent="0" data-excl="67.46" data-supply="136.98" data-ktx="22" data-sj="56" data-built="20101112" data-distance="3.311234" data-city="부산" data-gu="동구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="47b6e02665954c4d92e18aea52e618a8">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d78"><span class="price"><span class="nb">전세 1억 3,500만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 20.4평</span><span>방 2개</span><span>중층/30층</span><span>2010년 사용승인</span></p>
@@ -1981,7 +1983,7 @@ https://naver.me/xy7aY62r
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1373959547621" data-lng="129.065546719655" data-link="https://map.kakao.com/link/roadview/35.137396,129.065547"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.137396,129.065547" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m79" data-n="79" data-dep="1400000" data-rent="0" data-excl="68.14" data-supply="78.52" data-ktx="40" data-sj="53" data-built="20121221" data-distance="8.584300" data-city="부산" data-gu="수영구" data-rooms="3" data-new="0" data-mark="0" data-rid="da7404b085af4a0e9e4c09cb35e34855">
+</section><section class="card m" id="m79" data-n="79" data-dep="1400000" data-rent="0" data-excl="68.14" data-supply="78.52" data-ktx="40" data-sj="53" data-built="20121221" data-distance="8.584300" data-city="부산" data-gu="수영구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="da7404b085af4a0e9e4c09cb35e34855">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d79"><span class="price"><span class="nb">전세 1억 4,000만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 20.6평</span><span>방 3개</span><span>고층/5층</span><span>2012년 사용승인</span></p>
@@ -2002,7 +2004,7 @@ https://naver.me/xy7aY62r
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.169243168976" data-lng="129.108783692567" data-link="https://map.kakao.com/link/roadview/35.169243,129.108784"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.169243,129.108784" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m80" data-n="80" data-dep="1400000" data-rent="0" data-excl="41.2" data-supply="74.67" data-ktx="38" data-sj="72" data-built="20191115" data-distance="4.255758" data-city="부산" data-gu="부산진구" data-rooms="1" data-new="0" data-mark="0" data-rid="0a228f4c27c948cb8715b917034dc6a3">
+</section><section class="card m" id="m80" data-n="80" data-dep="1400000" data-rent="0" data-excl="41.2" data-supply="74.67" data-ktx="38" data-sj="72" data-built="20191115" data-distance="4.255758" data-city="부산" data-gu="부산진구" data-rooms="1" data-new="0" data-src="lh" data-mark="0" data-rid="0a228f4c27c948cb8715b917034dc6a3">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d80"><span class="price"><span class="nb">전세 1억 4,000만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 12.5평</span><span>방 1개</span><span>고층/7층</span><span>2019년 사용승인</span></p>
@@ -2022,7 +2024,7 @@ https://naver.me/xy7aY62r
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1485828252683" data-lng="129.020130293485" data-link="https://map.kakao.com/link/roadview/35.148583,129.020130"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.148583,129.020130" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m81" data-n="81" data-dep="1400020" data-rent="20" data-excl="73.51" data-supply="73.51" data-ktx="44" data-sj="45" data-built="20050615" data-distance="7.926927" data-city="부산" data-gu="수영구" data-rooms="3" data-new="0" data-mark="0" data-rid="f5c171dd7e7d40999f2700cd9bfda6c1">
+</section><section class="card m" id="m81" data-n="81" data-dep="1400020" data-rent="20" data-excl="73.51" data-supply="73.51" data-ktx="44" data-sj="45" data-built="20050615" data-distance="7.926927" data-city="부산" data-gu="수영구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="f5c171dd7e7d40999f2700cd9bfda6c1">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d81"><span class="price"><span class="nb">보증금 1억 4,000만</span> <span class="nb"><span class="dot">· </span>월세 20만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 22.2평</span><span>방 3개</span><span>3층/3층</span><span>2005년 사용검사</span></p>
@@ -2044,7 +2046,7 @@ https://naver.me/xy7aY62r
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1596886629713" data-lng="129.109588195118" data-link="https://map.kakao.com/link/roadview/35.159689,129.109588"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.159689,129.109588" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m82" data-n="82" data-dep="1500000" data-rent="0" data-excl="68.83" data-supply="79.36" data-ktx="43" data-sj="48" data-built="20030403" data-distance="8.351033" data-city="부산" data-gu="수영구" data-rooms="3" data-new="0" data-mark="0" data-rid="67e92c22098f4e7fb2371b97956f1625">
+</section><section class="card m" id="m82" data-n="82" data-dep="1500000" data-rent="0" data-excl="68.83" data-supply="79.36" data-ktx="43" data-sj="48" data-built="20030403" data-distance="8.351033" data-city="부산" data-gu="수영구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="67e92c22098f4e7fb2371b97956f1625">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d82"><span class="price"><span class="nb">전세 1억 5,000만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 20.8평</span><span>방 3개</span><span>1층/4층</span><span>2003년 사용승인</span></p>
@@ -2064,7 +2066,7 @@ https://naver.me/xy7aY62r
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1550828552149" data-lng="129.119390493885" data-link="https://map.kakao.com/link/roadview/35.155083,129.119390"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.155083,129.119390" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m83" data-n="83" data-dep="1500000" data-rent="0" data-excl="49.94" data-supply="61.9" data-ktx="27" data-sj="61" data-built="20151207" data-distance="4.793887" data-city="부산" data-gu="부산진구" data-rooms="2" data-new="0" data-mark="0" data-rid="2409ba2ed50e4421b85c10ecf64e8e86">
+</section><section class="card m" id="m83" data-n="83" data-dep="1500000" data-rent="0" data-excl="49.94" data-supply="61.9" data-ktx="27" data-sj="61" data-built="20151207" data-distance="4.793887" data-city="부산" data-gu="부산진구" data-rooms="2" data-new="0" data-src="lh" data-mark="0" data-rid="2409ba2ed50e4421b85c10ecf64e8e86">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d83"><span class="price"><span class="nb">전세 1억 5,000만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 15.1평</span><span>방 2개</span><span>고층/15층</span><span>2015년 사용검사</span></p>
@@ -2089,7 +2091,7 @@ https://naver.me/xy7aY62r
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1575642820681" data-lng="129.047836821016" data-link="https://map.kakao.com/link/roadview/35.157564,129.047837"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.157564,129.047837" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m84" data-n="84" data-dep="1500015" data-rent="15" data-excl="59.0" data-supply="78.0" data-ktx="25" data-sj="95" data-built="20150113" data-distance="3.933195" data-city="부산" data-gu="사하구" data-rooms="3" data-new="1" data-mark="0" data-rid="a4259e234c444c0ea825971716112f68">
+</section><section class="card m" id="m84" data-n="84" data-dep="1500015" data-rent="15" data-excl="59.0" data-supply="78.0" data-ktx="25" data-sj="95" data-built="20150113" data-distance="3.933195" data-city="부산" data-gu="사하구" data-rooms="3" data-new="1" data-src="lh" data-mark="0" data-rid="a4259e234c444c0ea825971716112f68">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d84"><span class="price"><span class="nb">보증금 1억 5,000만</span> <span class="nb"><span class="dot">· </span>월세 15만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 17.8평</span><span>방 3개</span><span>저층/15층</span><span>2015년 사용승인</span></p>
@@ -2109,7 +2111,7 @@ https://naver.me/xy7aY62r
 <div class="btns"><button type="button" class="btn rv-open" data-lat="35.1051418649857" data-lng="129.000320597226" data-link="https://map.kakao.com/link/roadview/35.105142,129.000321"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>외관 보기(로드뷰)</button><a class="btn" href="https://map.kakao.com/link/roadview/35.105142,129.000321" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg>카카오맵에서 크게</a></div>
 <button type="button" class="fold">접기<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
 </div>
-</section><section class="card m" id="m85" data-n="85" data-dep="1500030" data-rent="30" data-excl="69.88" data-supply="91.84" data-ktx="34" data-sj="68" data-built="20151109" data-distance="4.544123" data-city="부산" data-gu="부산진구" data-rooms="3" data-new="0" data-mark="0" data-rid="d5c557dc25e0450eb18e025eebfd5aa9">
+</section><section class="card m" id="m85" data-n="85" data-dep="1500030" data-rent="30" data-excl="69.88" data-supply="91.84" data-ktx="34" data-sj="68" data-built="20151109" data-distance="4.544123" data-city="부산" data-gu="부산진구" data-rooms="3" data-new="0" data-src="lh" data-mark="0" data-rid="d5c557dc25e0450eb18e025eebfd5aa9">
 <div class="row"><div class="sum">
 <h3><button type="button" class="tog" aria-expanded="false" aria-controls="d85"><span class="price"><span class="nb">보증금 1억 5,000만</span> <span class="nb"><span class="dot">· </span>월세 30만</span></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
 <p class="spec"><span>전용 21.1평</span><span>방 3개</span><span>지하층/9층</span><span>2015년 사용승인</span></p>
@@ -2134,7 +2136,7 @@ https://naver.me/xy7aY62r
 <footer>
 <p>부산광역시 · 보증금 1억 5,000만 원 이하 · 월세 50만 원 이하 · 전용면적 39.66㎡(12평) 이상 85㎡ 이하 · 사용승인(사용검사) 1998년 이후 · 주택 유형 제한 없음(근생주택 포함) · 복층·테라스·옥상·주인세대는 매물에 적힌 경우 표시하고 맨 앞에 보여 줌(없어도 목록에 포함)</p><p>전국 검색 5187건 → 대상 지역 주변 434건 → 경상도 주소 425건 → 부산 334건(부산 334) → 가격·전용면적 충족 210건 → 1998년 전 건물 125건 뺌 → 최종 85건(부산 85) · 그중 복층·테라스·옥상·주인세대 표시 4건 · 근생주택 0건 포함</p>
 <p>대중교통은 KTX 부산역과 송정해수욕장까지 카카오맵 환승 1회 이내 가장 빠른 길 기준이며(없으면 환승이 가장 적은 길) 출발 시각에 따라 달라집니다.</p>
-<p>사진: LH 전세임대포털. 외관: 카카오 로드뷰. 아이콘: Lucide(ISC). 개인 참고용.</p>
+<p>매물: LH 전세임대포털, 네이버 부동산 앱 알림. 사진: LH 전세임대포털. 외관: 카카오 로드뷰. 아이콘: Lucide(ISC). 개인 참고용.</p>
 </footer>
 </main>
 <aside class="mapview" id="mapview" aria-label="매물 위치 지도"><div class="kmap" id="kmap"></div>
@@ -2227,7 +2229,8 @@ https://naver.me/xy7aY62r
            nw: {b: $('f-new'), ok: function(c){ return c.dataset.new === '1'; }},
            mark: {b: $('f-mark'), ok: function(c){ return c.dataset.mark === '1'; }},
            rooms: {b: $('f-rooms'), ok: function(c){ return +c.dataset.rooms >= 2; }},
-           jeonse: {b: $('f-jeonse'), ok: function(c){ return +c.dataset.rent === 0; }}}, ks = Object.keys(F);
+           jeonse: {b: $('f-jeonse'), ok: function(c){ return +c.dataset.rent === 0; }},
+           naver: {b: $('f-naver'), ok: function(c){ return c.dataset.src === 'naver'; }}}, ks = Object.keys(F);
   var gu = $('gu'), sort = $('sort'), forced = '';
   function passes(c){ return (!gu.value || c.dataset.gu === gu.value) && ks.every(function(k){ return !F[k].on || F[k].ok(c); }); }
   function apply(){
